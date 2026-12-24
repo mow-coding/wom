@@ -4,7 +4,7 @@
 
 **One of my four friends ranks above the population median for socioeconomic status. How much contact do I have across class lines?** The same list of friends looks different once we know whom I could have met.
 
-[113 works and 2 correction notices](CATALOGUE.md) · [RIS for reference managers](references.ris) · [Back to wom](../../README.en.md)
+[117 works and 2 correction notices](CATALOGUE.md) · [RIS for reference managers](references.ris) · [Back to wom](../../README.en.md)
 
 ## Start with a question
 
@@ -12,6 +12,7 @@
 | --- | --- |
 | Who could have helped me find work, and who actually did? | [Resources, brokerage and circular explanations](concepts.md#en) |
 | How often do strong ties provide support? How much support comes from strong ties? | [Denominators, friendship choices and change](measurement.md#en) |
+| How do we check group membership, nomination direction and sample size? | [Four ways to read a relationship](readings.md#en) |
 | If the form allows only one name, how do we record other ties? | [Survey questions, nomination limits and missing data](questions.md#en) · [Advice survey](../../README.en.md) |
 | Can we subtract two rankings of moves in Seoul row by row? | [Units of analysis in cities, social roles and health](context.md#en) |
 | Can someone be a source of both help and stress? | [Interviews, network maps and context](interpretation.md#en) |
@@ -59,12 +60,12 @@ We selected works by research question. Health and medical indexes feature heavi
 
 | Label | Material checked | Works |
 | --- | --- | ---: |
-| `body` | Specified passages in the article, chapter or book | 54 |
+| `body` | Specified passages in the article, chapter or book | 58 |
 | `tables` | Tables and figures | 1 |
-| `abstract` | Interpretation restricted to the abstract | 53 |
-| `record` | Bibliographic information only. No results inferred | 5 |
+| `abstract` | Interpretation restricted to the abstract | 51 |
+| `record` | Bibliographic information only. No results inferred | 7 |
 
-[Foundations F](foundations.tsv) · [Relationships R](relationships.tsv) · [Contexts C](contexts.tsv) · [Further studies N](inference.tsv) · [Separate notices X](notices.tsv). The guide includes journal articles, books and chapters. The RIS file contains all 115 entries including the notices. Titles and author names follow the cited records. Our [licenses](../../LICENSING.md#en) grant no rights over third-party works.
+[Foundations F](foundations.tsv) · [Relationships R](relationships.tsv) · [Contexts C](contexts.tsv) · [Further studies N](inference.tsv) · [Separate notices X](notices.tsv). The guide includes journal articles, books and chapters. The RIS file contains all 119 entries including the notices. Titles and author names follow the cited records. Our [licenses](../../LICENSING.md#en) grant no rights over third-party works.
 
 Run these commands from the repository root with Python 3.9+ and Node.js 18+. The first checks for duplicates and stale generated files. The next two check the fictional examples across implementations.
 

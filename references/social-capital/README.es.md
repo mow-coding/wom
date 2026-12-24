@@ -4,7 +4,7 @@
 
 **Tengo cuatro amigos y uno de ellos tiene un nivel socioeconómico superior a la mediana de la población. ¿Eso significa que me relaciono con facilidad con personas de otras clases sociales?** La misma lista de amigos admite interpretaciones distintas según a quiénes tenga ocasión de conocer en el grupo.
 
-[113 obras y 2 avisos de corrección](CATALOGUE.md) · [Archivo RIS para gestores bibliográficos](references.ris) · [Inicio de wom](../../README.es.md)
+[117 obras y 2 avisos de corrección](CATALOGUE.md) · [Archivo RIS para gestores bibliográficos](references.ris) · [Inicio de wom](../../README.es.md)
 
 ## Elige una pregunta
 
@@ -12,6 +12,7 @@
 | --- | --- |
 | Al buscar empleo, ¿qué diferencia hay entre las personas a las que podría pedir ayuda y las que de hecho me ayudaron? | [Recursos, intermediación y razonamiento circular](concepts.md#es) |
 | ¿Qué proporción de los vínculos fuertes brindó apoyo? ¿Por qué cambia el porcentaje al preguntar qué proporción de los vínculos de apoyo era fuerte? | [Denominadores, elección de amistades y cambios en las relaciones](measurement.md#es) |
+| ¿Cómo comprobar grupos, dirección de nominaciones y tamaños de muestra? | [Cuatro formas de interpretar una relación](readings.md#es) |
 | Si la encuesta solo permite escribir un nombre, ¿cómo registramos los demás vínculos? | [Número de preguntas, límite de nombres y datos faltantes](questions.md#es) · [Encuesta sobre a quién pedir consejo](../../README.es.md) |
 | Para comparar cuántas personas se mudaron, ¿podemos restar fila por fila las cifras de dos clasificaciones de Seúl? | [Unidades de análisis en estudios urbanos, de roles y de salud](context.md#es) |
 | ¿Puede una misma persona ser una fuente de apoyo y también una carga? | [Entrevistas, mapas de redes y contexto](interpretation.md#es) |
@@ -59,12 +60,12 @@ Las preguntas guiaron la selección de obras. Una parte importante procede de í
 
 | Código | Alcance | Obras |
 | --- | --- | ---: |
-| `body` | Se cotejaron los pasajes indicados del texto. | 54 |
+| `body` | Se cotejaron los pasajes indicados del texto. | 58 |
 | `tables` | Se cotejaron tablas y figuras. | 1 |
-| `abstract` | La interpretación se limitó al resumen. | 53 |
-| `record` | Solo se comprobó la referencia bibliográfica. No se usó como evidencia de resultados. | 5 |
+| `abstract` | La interpretación se limitó al resumen. | 51 |
+| `record` | Solo se comprobó la referencia bibliográfica. No se usó como evidencia de resultados. | 7 |
 
-[Teoría F](foundations.tsv) · [Relaciones R](relationships.tsv) · [Contexto C](contexts.tsv) · [Estudios complementarios N](inference.tsv) · [Avisos de corrección X](notices.tsv). La selección incluye artículos, libros y capítulos. El archivo RIS contiene 115 entradas, incluidos los avisos. Los títulos y los nombres de los autores siguen la forma utilizada en las fuentes citadas. Las [condiciones de uso](../../LICENSING.md#es) no conceden derechos sobre materiales externos.
+[Teoría F](foundations.tsv) · [Relaciones R](relationships.tsv) · [Contexto C](contexts.tsv) · [Estudios complementarios N](inference.tsv) · [Avisos de corrección X](notices.tsv). La selección incluye artículos, libros y capítulos. El archivo RIS contiene 119 entradas, incluidos los avisos. Los títulos y los nombres de los autores siguen la forma utilizada en las fuentes citadas. Las [condiciones de uso](../../LICENSING.md#es) no conceden derechos sobre materiales externos.
 
 Ejecuta estos comandos desde la raíz del repositorio con Python 3.9 o posterior y Node.js 18 o posterior. El primero comprueba si hay referencias duplicadas y si los archivos generados están al día. Los otros dos comparan cálculos independientes para cada ejemplo ficticio.
 

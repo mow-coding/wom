@@ -30,6 +30,12 @@
 
 **03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
+### 04 · [같은 관계를 다르게 읽는 네 가지 사례](references/social-capital/readings.md#ko)
+
+두 장의 본문을 추가하고, 초록으로만 보던 두 종설의 본문을 확인했다. 종설에서 확인한 인용 두 건은 서지로 분리했다. 출판 전 판본의 지명 방향과 한 장 안의 조사 인원 차이는 판단을 보류했다. OpenAI Codex가 대조·구현·번역·자체 검사를 맡았고 독립 검토는 아직이다.
+
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
+
 [← wom](README.md)
 
 <a name="en"></a>
@@ -59,6 +65,12 @@ The researcher chose the scope. OpenAI Codex selected references, checked passag
 Next we need to check the data and units used to measure tie strength in the connection recommendation experiment. Our reading so far covers its abstract.
 
 **03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+
+### 04 · [Four ways to read a relationship](references/social-capital/readings.md#en)
+
+We added two book chapters and examined passages from two reviews previously covered by abstracts. We recorded two citations from a review as bibliographic evidence. The direction of nominations in an in-press version and a discrepancy in survey counts remain unresolved. OpenAI Codex checked the readings, implemented and translated the examples and ran self-checks. Independent review is pending.
+
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
 
 [← wom](README.en.md)
 
@@ -90,6 +102,12 @@ Next we need to check the data and units used to measure tie strength in the con
 
 **03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
+### 04 · [関係の読み方を問う四つの事例](references/social-capital/readings.md#ja)
+
+本の2章を追加し、以前は要旨だけだった総説2本の本文を確認した。総説から特定した引用2件は書誌情報として記録した。刊行前の版での指名の向きと、章内の調査人数の差は未解決である。OpenAI Codex が照合・実装・翻訳・自己点検を担当した。独立した検討はまだである。
+
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
+
 [← wom](README.ja.md)
 
 <a name="es"></a>
@@ -120,6 +138,12 @@ Queda por comprobar en el texto del experimento de recomendaciones de contactos 
 
 **03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
+### 04 · [Cuatro formas de interpretar una relación](references/social-capital/readings.md#es)
+
+Añadimos dos capítulos y verificamos pasajes de dos revisiones que antes conocíamos por sus resúmenes. Registramos dos citas de una revisión como datos bibliográficos. Quedan abiertas las discrepancias en la dirección de las nominaciones en una versión en prensa y en el número de encuestados. OpenAI Codex cotejó, programó, tradujo y realizó las comprobaciones internas. Falta una revisión independiente.
+
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
+
 [← wom](README.es.md)
 
 <a name="pt-br"></a>
@@ -149,6 +173,12 @@ O pesquisador definiu o escopo. O OpenAI Codex selecionou as referências, confe
 Falta conferir no texto do experimento de recomendação de contatos quais dados e unidades foram usados para medir a força dos laços. Por enquanto, consultamos o resumo.
 
 **03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+
+### 04 · [Quatro maneiras de interpretar uma relação](references/social-capital/readings.md#pt-br)
+
+Acrescentamos dois capítulos e conferimos trechos de duas revisões antes conhecidas pelos resumos. Registramos duas citações de uma revisão como dados bibliográficos. Continuam em aberto as divergências no sentido das indicações na versão no prelo e no número de participantes. O OpenAI Codex conferiu os textos, implementou, traduziu e fez verificações internas. A revisão independente está pendente.
+
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
 
 [← wom](README.pt-BR.md)
 

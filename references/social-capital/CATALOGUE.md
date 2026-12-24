@@ -4,11 +4,11 @@
 
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 
-[F01–F16](#f01) · 사회자본과 중개 · Social capital and brokerage · 社会関係資本と仲介 · Capital social e intermediación · Capital social e intermediação
+[F01–F19](#f01) · 사회자본과 중개 · Social capital and brokerage · 社会関係資本と仲介 · Capital social e intermediación · Capital social e intermediação
 
 [R01–R22](#r01) · 관계와 지지 · Ties and support · つながりと支援 · Vínculos y apoyo · Laços e apoio
 
-[C01–C22](#c01) · 교육, 도시와 건강 · Education, cities and health · 教育・都市・健康 · Educación, ciudades y salud · Educação, cidades e saúde
+[C01–C23](#c01) · 교육, 도시와 건강 · Education, cities and health · 教育・都市・健康 · Educación, ciudades y salud · Educação, cidades e saúde
 
 [N01–N09](#n01) · 영향과 동류성 · Influence and homophily · 影響と同類性 · Influencia y homofilia · Influência e homofilia
 
@@ -34,7 +34,7 @@
 
 ## F
 
-[F01](#f01) · [F02](#f02) · [F03](#f03) · [F04](#f04) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [F12](#f12) · [F13](#f13) · [F14](#f14) · [F15](#f15) · [F16](#f16)
+[F01](#f01) · [F02](#f02) · [F03](#f03) · [F04](#f04) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [F12](#f12) · [F13](#f13) · [F14](#f14) · [F15](#f15) · [F16](#f16) · [F17](#f17) · [F18](#f18) · [F19](#f19)
 
 <a name="f01"></a>
 
@@ -154,7 +154,9 @@ Benjamin Cornwell (2011). *The Journals of Gerontology: Series B 66B(6), 782–7
 
 Katherine Stovel; Lynette Shaw (2012). *Annual Review of Sociology 38, 139–158*
 
-[https://doi.org/10.1146/annurev-soc-081309-150054](<https://doi.org/10.1146/annurev-soc-081309-150054>) · **abstract** · Abstract
+[https://doi.org/10.1146/annurev-soc-081309-150054](<https://doi.org/10.1146/annurev-soc-081309-150054>) · **body** · pp. 141–146, 153–154, 156–157, Figures 1–3, p. 141 n. 1
+
+↳ [F18](#f18) · [F19](#f19)
 
 <a name="f16"></a>
 
@@ -163,6 +165,34 @@ Katherine Stovel; Lynette Shaw (2012). *Annual Review of Sociology 38, 139–158
 M. Hoffman; C. Stadtfeld; T. Elmer (2025). *Social Psychology Quarterly 88(2), 249–270*
 
 [https://doi.org/10.1177/01902725241276407](<https://doi.org/10.1177/01902725241276407>) · **record** · Bibliography
+
+<a name="f17"></a>
+
+### [F17](#group-f) · Thinking about Social Change in America
+
+Robert D. Putnam (2000). *Bowling Alone: The Collapse and Revival of American Community, Simon &amp; Schuster, Chapter 1*
+
+[https://iucat.iu.edu/catalog/18691173](<https://iucat.iu.edu/catalog/18691173>) · **body** · Chapter 1, web edition, ISBN 0-684-83283-6 (bonding and bridging, no print pagination)
+
+<a name="f18"></a>
+
+### [F18](#group-f) · Structures of Mediation: A Formal Approach to Brokerage in Transaction Networks
+
+Roger V. Gould; Roberto M. Fernandez (1989). *Sociological Methodology 19, 89–126*
+
+[https://doi.org/10.2307/270949](<https://doi.org/10.2307/270949>) · **record** · Bibliographic details in F15, p. 156. Typology discussed via F15, pp. 142–143
+
+↳ [F15](#f15)
+
+<a name="f19"></a>
+
+### [F19](#group-f) · The Triad
+
+Georg Simmel (1950). *The Sociology of Georg Simmel, Free Press, 145–169*
+
+**record** · F15, pp. 141–142, 157. Translated and edited by K. H. Wolff. Cited edition not examined directly
+
+↳ [F15](#f15)
 
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 
@@ -346,7 +376,7 @@ Jenny Wagner; Oliver Lüdtke; Brent W. Roberts; Ulrich Trautwein (2014). *Europe
 
 Mary Selden; Adam S. Goodie (2018). *Social Networks 52, 81–99*
 
-[https://doi.org/10.1016/j.socnet.2017.05.007](<https://doi.org/10.1016/j.socnet.2017.05.007>) · **abstract** · Abstract
+[https://doi.org/10.1016/j.socnet.2017.05.007](<https://doi.org/10.1016/j.socnet.2017.05.007>) · **body** · Article in press (2017), pp. 2–8, 10, 12, 14, Tables 1–2. Issue pagination not compared
 
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 
@@ -354,7 +384,7 @@ Mary Selden; Adam S. Goodie (2018). *Social Networks 52, 81–99*
 
 ## C
 
-[C01](#c01) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [C12](#c12) · [C13](#c13) · [C14](#c14) · [C15](#c15) · [C16](#c16) · [C17](#c17) · [C18](#c18) · [C19](#c19) · [C20](#c20) · [C21](#c21) · [C22](#c22)
+[C01](#c01) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [C12](#c12) · [C13](#c13) · [C14](#c14) · [C15](#c15) · [C16](#c16) · [C17](#c17) · [C18](#c18) · [C19](#c19) · [C20](#c20) · [C21](#c21) · [C22](#c22) · [C23](#c23)
 
 <a name="c01"></a>
 
@@ -531,6 +561,14 @@ Ichiro Kawachi; Bruce P. Kennedy; Roberta Glass (1999). *American Journal of Pub
 Ichiro Kawachi; Bruce P. Kennedy; Kimberly Lochner; Deborah Prothrow-Stith (1997). *American Journal of Public Health 87(9), 1491–1498*
 
 [https://doi.org/10.2105/ajph.87.9.1491](<https://doi.org/10.2105/ajph.87.9.1491>) · **body** · pp. 1493-1494, 1496, Tables 1 and 5
+
+<a name="c23"></a>
+
+### [C23](#group-c) · The Theory of Collective Efficacy
+
+Robert J. Sampson (2012). *Great American City: Chicago and the Enduring Neighborhood Effect, University of Chicago Press, Chapter 7, 149–178*
+
+[https://www.bibliovault.org/BV.book.epl?ISBN=9780226733883](<https://www.bibliovault.org/BV.book.epl?ISBN=9780226733883>) · **body** · Chapter 7, pp. 149–178, Figures 7.1–7.6. Bibliographic year from book record. Imprint and endnotes unavailable in copy examined
 
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 

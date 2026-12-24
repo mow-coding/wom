@@ -23,12 +23,14 @@ DOI = "https://doi.org/"
 RECORDS = re.compile(
     r"https://(?:pubmed\.ncbi\.nlm\.nih\.gov/[0-9]+/?"
     r"|scholar\.kyobobook\.co\.kr/article/detail/[0-9]+"
+    r"|iucat\.iu\.edu/catalog/[0-9]+"
+    r"|www\.bibliovault\.org/BV\.book\.epl\?ISBN=[0-9]{13}"
     r"|academic\.oup\.com/book/[0-9]+/chapter-abstract/[0-9]+"
     r"|www\.dbpia\.co\.kr/journal/articleDetail\?nodeId=NODE[0-9]+)"
 )
 PAGES = r"([A-Za-z]*[0-9]+)(?:[-–]([A-Za-z]*[0-9]+))?"
 JOURNAL = re.compile(r"(.+?) ([0-9]+[A-Za-z]*)(?: ?\(([^()]+)\))?, " + PAGES)
-CHAPTER = re.compile(r"(.+), ([^,]+), (Chapter [0-9]+), " + PAGES)
+CHAPTER = re.compile(r"(.+?), ([^,]+)(?:, (Chapter [0-9]+))?(?:, " + PAGES + r")?")
 
 
 def public_url(url):
@@ -47,12 +49,18 @@ def venue_fields(row):
     source = row["venue"]
     if row["id"] == "F07":
         return "BOOK", [("PB", source)]
-    if row["id"] in {"F12", "C09"}:
+    if row["id"] in {"F12", "C09", "F17", "F19", "C23"}:
         match = CHAPTER.fullmatch(source)
         if not match:
             raise ValueError("expected book title, publisher, chapter and pages")
         book, publisher, chapter, first, last = match.groups()
+        if not chapter and not first:
+            raise ValueError("chapter number or pages required")
         fields = [("T2", book), ("PB", publisher), ("SE", chapter)]
+        if row["id"] == "F17":
+            fields.append(("SN", "0-684-83283-6"))
+        if row["id"] == "F19":
+            fields.append(("ED", "Wolff, K. H."))
         kind = "CHAP"
     else:
         match = JOURNAL.fullmatch(source)
@@ -92,7 +100,11 @@ def read_sources(folder):
                 if row["level"] not in LEVELS:
                     raise ValueError(f"{where}: unknown evidence level")
                 try:
-                    url_key = public_url(row["url"])
+                    # A print-only secondary citation must not borrow a different work's DOI.
+                    if row["url"] == "-" and row["level"] == "record" and row["id"] == "F19":
+                        url_key = "print:" + row["id"]
+                    else:
+                        url_key = public_url(row["url"])
                     venue_fields(row)
                 except ValueError as exc:
                     raise ValueError(f"{where}: {exc}") from exc
@@ -118,9 +130,9 @@ def md(text):
 
 
 TOPICS = [
-    ("F01", "F16", "사회자본과 중개 · Social capital and brokerage · 社会関係資本と仲介 · Capital social e intermediación · Capital social e intermediação"),
+    ("F01", "F19", "사회자본과 중개 · Social capital and brokerage · 社会関係資本と仲介 · Capital social e intermediación · Capital social e intermediação"),
     ("R01", "R22", "관계와 지지 · Ties and support · つながりと支援 · Vínculos y apoyo · Laços e apoio"),
-    ("C01", "C22", "교육, 도시와 건강 · Education, cities and health · 教育・都市・健康 · Educación, ciudades y salud · Educação, cidades e saúde"),
+    ("C01", "C23", "교육, 도시와 건강 · Education, cities and health · 教育・都市・健康 · Educación, ciudades y salud · Educação, cidades e saúde"),
     ("N01", "N09", "영향과 동류성 · Influence and homophily · 影響と同類性 · Influencia y homofilia · Influência e homofilia"),
     ("N10", "N12", "선거와 학교 실험 · Elections and schools · 選挙と学校 · Elecciones y escuelas · Eleições e escolas"),
     ("N13", "N17", "신뢰와 건강 · Trust and health · 信頼と健康 · Confianza y salud · Confiança e saúde"),
@@ -151,12 +163,17 @@ def catalogue(rows):
                        " · ".join(f"[{r['id']}](#{r['id'].lower()})" for r in group)])
         for row in group:
             key, url = row["id"], row["url"]
+            link = f"[{md(url)}](<{url}>) · " if url != "-" else ""
             blocks.extend([
                 f'<a name="{key.lower()}"></a>',
                 f'### [{key}](#group-{prefix.lower()}) · {md(row["title"])}',
                 f'{md(row["authors"])} ({row["year"]}). *{md(row["venue"])}*',
-                f'[{md(url)}](<{url}>) · **{row["level"]}** · {md(row["locator"])}',
+                f'{link}**{row["level"]}** · {md(row["locator"])}',
             ])
+            if key in {"F18", "F19"}:
+                blocks.append("↳ [F15](#f15)")
+            if key == "F15":
+                blocks.append("↳ [F18](#f18) · [F19](#f19)")
             if key in ("N29", "N30"):
                 other = "N30" if key == "N29" else "N29"
                 blocks.append(f"↳ [{other}](#{other.lower()})")
@@ -195,7 +212,9 @@ def ris(rows):
         fields.extend(source)
         if row["url"].startswith(DOI):
             fields.append(("DO", unquote(row["url"][len(DOI):])))
-        fields.extend([("UR", row["url"]), ("N1", row["level"] + " | " + row["locator"])])
+        if row["url"] != "-":
+            fields.append(("UR", row["url"]))
+        fields.append(("N1", row["level"] + " | " + row["locator"]))
         if row["id"] == "N12":
             for rec in rows:
                 if rec["id"].startswith("X"):

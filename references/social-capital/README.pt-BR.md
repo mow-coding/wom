@@ -4,7 +4,7 @@
 
 **Tenho quatro amigos. Só um deles tem nível socioeconômico acima da mediana da população. Isso quer dizer que convivo muito ou pouco com pessoas de outra classe social?** A mesma lista de amigos pode ganhar outro sentido quando muda a composição do grupo em que posso conhecer pessoas.
 
-[113 obras e 2 avisos de correção](CATALOGUE.md) · [Arquivo RIS para gerenciadores de referências](references.ris) · [Página inicial de wom](../../README.pt-BR.md)
+[117 obras e 2 avisos de correção](CATALOGUE.md) · [Arquivo RIS para gerenciadores de referências](references.ris) · [Página inicial de wom](../../README.pt-BR.md)
 
 ## Encontre uma leitura pela pergunta
 
@@ -12,6 +12,7 @@
 | --- | --- |
 | Na busca por emprego, qual é a diferença entre as pessoas a quem eu poderia pedir ajuda e as que de fato me ajudaram? | [Recursos, intermediação e raciocínio circular](concepts.md#pt-br) |
 | Por que a proporção de laços fortes que ofereceram ajuda difere da proporção de laços fortes entre os que ofereceram ajuda? | [Denominadores, escolha de amigos e mudanças nos vínculos](measurement.md#pt-br) |
+| Como conferir os grupos, o sentido das indicações e o tamanho da amostra? | [Quatro maneiras de interpretar uma relação](readings.md#pt-br) |
 | Se o questionário só permite citar uma pessoa, como registrar os demais vínculos? | [Número de perguntas, limite de indicações e dados ausentes](questions.md#pt-br) · [Questionário sobre pedidos de conselho](../../README.pt-BR.md) |
 | Para comparar quantas pessoas mudaram de residência, posso subtrair os valores de duas listas de Seul linha por linha, seguindo a ordem de classificação? | [Unidades de análise no estudo de cidades, papéis sociais e saúde](context.md#pt-br) |
 | A mesma pessoa pode oferecer apoio e causar sobrecarga? | [Entrevistas, mapas de rede e contexto](interpretation.md#pt-br) |
@@ -59,12 +60,12 @@ As perguntas orientaram a seleção das obras. Muitas foram encontradas em bases
 
 | Marcador | O que conferimos | Obras |
 | --- | --- | ---: |
-| `body` | Conferimos os trechos indicados do texto. | 54 |
+| `body` | Conferimos os trechos indicados do texto. | 58 |
 | `tables` | Conferimos tabelas e figuras. | 1 |
-| `abstract` | Limitamos a interpretação ao resumo. | 53 |
-| `record` | Conferimos apenas os dados bibliográficos. Não os usamos como evidência de resultados. | 5 |
+| `abstract` | Limitamos a interpretação ao resumo. | 51 |
+| `record` | Conferimos apenas os dados bibliográficos. Não os usamos como evidência de resultados. | 7 |
 
-[Teoria F](foundations.tsv) · [Relações R](relationships.tsv) · [Contextos C](contexts.tsv) · [Estudos complementares N](inference.tsv) · [Avisos de correção X](notices.tsv). A seleção inclui artigos, livros e capítulos. O arquivo RIS contém 115 registros, incluindo os avisos. Os títulos e os nomes dos autores seguem a grafia das fontes citadas. Os [termos de uso](../../LICENSING.md#pt-br) não concedem direitos sobre materiais de terceiros.
+[Teoria F](foundations.tsv) · [Relações R](relationships.tsv) · [Contextos C](contexts.tsv) · [Estudos complementares N](inference.tsv) · [Avisos de correção X](notices.tsv). A seleção inclui artigos, livros e capítulos. O arquivo RIS contém 119 registros, incluindo os avisos. Os títulos e os nomes dos autores seguem a grafia das fontes citadas. Os [termos de uso](../../LICENSING.md#pt-br) não concedem direitos sobre materiais de terceiros.
 
 Na pasta raiz do repositório, use Python 3.9 ou superior e Node.js 18 ou superior. O primeiro comando verifica referências duplicadas e os arquivos gerados. Cada um dos dois seguintes calcula um dos exemplos fictícios de forma independente.
 
