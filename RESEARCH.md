@@ -1,0 +1,120 @@
+# wom · 연구 기록 / Research log · 2026-12-24
+
+[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
+
+<a name="ko"></a>
+
+## 한국어
+
+### 01 · 답하지 않은 사람을 어떻게 셀까?
+
+**결정.** 응답자의 답과 다른 사람이 그 응답자를 지목한 기록을 따로 셉니다. C는 A·B·D 각각을 고르거나 고르지 않을 수 있어 가능한 답이 2 × 2 × 2 = 8가지입니다. 이 중 몇 가지가 더 그럴듯한지에 관한 가정은 두지 않습니다.
+
+**확인.** [검사 코드](examples/01-advice/check.py)는 원래 표, C의 명시적 ‘없음’, A가 B를 두 번 지목한 경우, 자기 자신을 지목한 잘못된 경우를 대조합니다. 마지막 경우는 거부해야 합니다. 4개 언어에서 총 16건이 통과했습니다. 별도의 읽기 전용 검토에서 8가지 답과 추가 3가지 상황을 각 구현에 넣어 예상값과 비교했습니다. 이 추가 검사 44건은 일회성 검토입니다. 그 결과 A와 D의 최댓값 변화까지 설명에 넣었습니다.
+
+**한계.** 가상의 닫힌 명단을 전제로 모든 회원이 한 줄 이상 등장합니다. 각자 명단 안의 다른 회원을 쓰거나, `NONE` 또는 `UNKNOWN` 하나만 씁니다. 형식이 섞이거나 명단 밖 이름이 있어도 예제는 모두 걸러내지 못합니다. 프로그램의 일치만으로 현실의 관계를 확인할 수 없습니다.
+
+**역할.** 연구 방향과 공개 원칙은 프로젝트 제안자가 정했습니다. OpenAI Codex가 사례 제안·구현·번역·검사를 맡았습니다. 별도 Codex 세션이 계산과 설명을 재검토했습니다. 이번 작업에 Claude는 참여하지 않았고 외부 연구자 검토는 아직 없습니다.
+
+**남은 질문.** 한 사람만 고를 수 있게 바꾸면 지목되지 않은 관계를 어떻게 기록할까요? 먼저 같은 상황을 다룬 원문과 기존 통계 패키지의 규칙을 대조합니다.
+
+[← wom](README.md)
+
+<a name="en"></a>
+
+## English
+
+### 01 · How do we count a nonresponse?
+
+**Decision.** Count a member’s answers separately from the times others name them. C may select or skip each of A, B and D. That gives 2 × 2 × 2 = 8 possible answers, with no assumptions about their relative likelihood.
+
+**Checks.** The [runner](examples/01-advice/check.py) compares the original, C explicitly choosing nobody, a duplicate A → B and an invalid self-nomination that must be rejected. All 16 checks passed across four languages. A separate read-only review tested all eight answers and three additional cases against expected results in all four implementations. These 44 checks were a one-time audit. We added the changes to A’s and D’s maxima to the explanation.
+
+**Limits.** Every member of the fixed fictional group has at least one row. List other group members or give a single `NONE` or `UNKNOWN` marker. The examples do not catch all mixtures of names and markers or names outside the group. Program agreement cannot establish real relationships.
+
+**Roles.** The initiator set the research direction and publication rules. OpenAI Codex proposed the case, implemented, translated and tested it. A separate Codex session reviewed the reasoning and calculations. Claude did not participate. External scholarly review is pending.
+
+**Open question.** How should we record an unmentioned tie if only one choice is allowed? Compare original sources and existing statistical packages first.
+
+[← wom](README.en.md)
+
+<a name="ja"></a>
+
+## 日本語
+
+### 01 · 無回答をどう扱うか
+
+**判断。** 本人の回答と、ほかの人がその人を挙げた回数を分けます。CさんはA・B・Dさんをそれぞれ選ぶか選ばないかの計8通りです。どの答えが出やすいかは仮定しません。
+
+**確認。** [比較プログラム](examples/01-advice/check.py) では元の表、Cさんが「誰もいない」と回答、AさんからBさんへの重複、本人を挙げた無効な回答の拒否を確認しました。4言語で計16件が通りました。別の読み取り専用の検証では8通りと追加3例を各実装で照合しました。この44件は今回限りの検証です。AさんとDさんの上限の変化も説明に加えました。
+
+**限界。** 架空の全会員に少なくとも1行が必要です。ほかの会員の名前を挙げるか、`NONE` または `UNKNOWN` を単独で記録します。名前と記号の混在や名簿外の名前は必ずしも検出できません。結果の一致だけでは実際の関係を確かめられません。
+
+**分担。** 発案者が研究と公開の方針を決め、OpenAI Codex が事例の提案、実装、翻訳、検査を担当しました。別の Codex セッションで論理と計算を点検しました。Claude の参加はなく、外部研究者の査読はまだです。
+
+**未解決の問い。** 1人しか選べないとき、挙がらなかった関係をどう記録するか。まず原典と既存の統計パッケージを比較します。
+
+[← wom](README.ja.md)
+
+<a name="es"></a>
+
+## Español
+
+### 01 · ¿Cómo contamos una respuesta ausente?
+
+**Decisión.** Separamos las respuestas de cada persona de las menciones que recibe. C puede elegir o no a cada integrante entre A, B y D. Hay ocho respuestas posibles. No suponemos que unas sean más probables que otras.
+
+**Pruebas.** El [programa](examples/01-advice/check.py) compara el caso original, la respuesta explícita «a nadie» de C, una mención duplicada de A a B y el rechazo de una automención. Pasaron las 16 pruebas en cuatro lenguajes. Otra revisión de solo lectura contrastó las ocho respuestas y tres casos más con los resultados esperados en cada implementación. Estas 44 comprobaciones fueron puntuales. Añadimos la explicación del cambio en los máximos de A y D.
+
+**Límites.** Cada integrante del grupo ficticio debe tener al menos una fila. Se indican otras personas del grupo o un único marcador `NONE` o `UNKNOWN`. Los ejemplos no detectan todas las mezclas de marcadores y nombres ni todos los nombres ajenos al grupo. La coincidencia entre programas no demuestra relaciones reales.
+
+**Participación.** Quien inició el proyecto definió el rumbo y las reglas de publicación. OpenAI Codex propuso el caso, lo implementó, lo tradujo y lo probó. Otra sesión de Codex revisó los cálculos y el razonamiento. Claude no participó. Falta una evaluación académica externa.
+
+**Pregunta pendiente.** Si solo se permite una elección, ¿cómo registrar un vínculo sin mención? Primero compararemos las fuentes originales y los paquetes estadísticos existentes.
+
+[← wom](README.es.md)
+
+<a name="pt-br"></a>
+
+## Português (Brasil)
+
+### 01 · Como contar uma resposta ausente?
+
+**Decisão.** Separamos as respostas de cada pessoa das menções que recebe. C pode escolher ou não cada integrante entre A, B e D. São oito respostas possíveis. Não fazemos suposições sobre a probabilidade de cada uma.
+
+**Verificação.** O [programa](examples/01-advice/check.py) compara o caso original, a resposta explícita “ninguém” de C, uma menção repetida de A a B e a rejeição de uma pessoa que cita a si mesma. Os 16 testes passaram nas quatro linguagens. Uma revisão separada, somente para leitura, comparou as oito respostas e mais três casos com os resultados esperados em cada implementação. Essas 44 verificações foram pontuais. Incluímos a mudança dos máximos de A e D na explicação.
+
+**Limites.** Cada integrante do grupo fictício precisa de pelo menos uma linha. Indique outras pessoas do grupo ou use um único marcador `NONE` ou `UNKNOWN`. Os exemplos não detectam todas as misturas de nomes e marcadores nem todos os nomes de fora do grupo. A concordância dos programas não comprova relações reais.
+
+**Participação.** Quem iniciou o projeto definiu a direção da pesquisa e as regras de publicação. O OpenAI Codex propôs o caso, implementou, traduziu e testou. Outra sessão do Codex revisou o raciocínio e os cálculos. Claude não participou. Ainda falta avaliação acadêmica externa.
+
+**Questão em aberto.** Se apenas uma escolha for permitida, como registrar um vínculo sem menção? Primeiro vamos comparar as fontes originais e os pacotes estatísticos existentes.
+
+[← wom](README.pt-BR.md)
+
+---
+
+### 비교 자료 / Tools / 比較資料 / Herramientas / Ferramentas
+
+- [NetworkX · directed adjacency matrix](https://networkx.org/documentation/stable/reference/generated/networkx.convert_matrix.to_numpy_array.html) · [centrality](https://networkx.org/documentation/stable/reference/algorithms/centrality.html) · [optional check](examples/01-advice/compare_networkx.py)
+- [igraph for R · degree](https://r.igraph.org/reference/degree.html) · [UCINET · Analytic Technologies](https://sites.google.com/site/ucinetsoftware/home)
+
+| | NetworkX 3.6.1 | igraph / UCINET |
+| --- | --- | --- |
+| 한국어 | C의 가능한 응답 8가지 검산 완료 | 공식 문서만 확인, 실행 전 |
+| English | Checked all 8 possible responses by C | Documentation only, no runs |
+| 日本語 | Cさんの回答8通りを検算済み | 公式資料のみ、未実行 |
+| Español | Se comprobaron las 8 respuestas posibles de C | Solo documentación, sin ejecutar |
+| Português | As 8 respostas possíveis de C foram verificadas | Apenas documentação, sem execução |
+
+`python examples/01-advice/compare_networkx.py` (optional · requires NetworkX)
+
+### 실행 기록 / Run record / 実行記録 / Registro de ejecución / Registro de execução
+
+| Component | Observed |
+| --- | --- |
+| OpenAI Codex · lead session | `gpt-6.3-astra` · reasoning `ultra` (session metadata) |
+| OpenAI Codex · implementation, translation and separate review sessions | Exact per-session settings and billing not captured |
+| Python / SQLite | 3.12.10 / 3.49.1 |
+| Node.js / Perl | 24.14.0 / 5.38.2 |
+| Windows PowerShell · Git for Windows with bundled Perl | `python examples/01-advice/check.py --perl "C:\Program Files\Git\usr\bin\perl.exe"` |

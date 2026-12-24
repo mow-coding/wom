@@ -1,0 +1,14 @@
+# Local settings and generated files
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Keep local notes and research material out of the public tree.
+private/
+scratch/

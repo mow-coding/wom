@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the revision you used. Identify the example and commit in your methods."
+title: "wom: Comparing social science research decisions across programming languages"
+type: software
+authors:
+  - name: "wom contributors"
+repository-code: "https://github.com/mow-coding/wom"
+license: Apache-2.0
+keywords:
+  - social science
+  - social networks
+  - missing data
+  - reproducibility
