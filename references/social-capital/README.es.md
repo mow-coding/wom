@@ -1,12 +1,37 @@
-# Capital social y redes
+# Medición e inferencia en redes sociales
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-**Tengo cuatro amigos y uno de ellos tiene un nivel socioeconómico superior a la mediana de la población. ¿Eso significa que me relaciono con facilidad con personas de otras clases sociales?** La misma lista de amigos admite interpretaciones distintas según a quiénes tenga ocasión de conocer en el grupo.
+Esta colección examina en qué condiciones los vínculos observados sirven como indicadores de recursos sociales, oportunidades de intermediación o contactos entre grupos. Se distinguen las afirmaciones de las obras originales de los supuestos añadidos para el cálculo.
 
 [128 obras y 3 avisos de corrección](CATALOGUE.md) · [Archivo RIS para gestores bibliográficos](references.ris) · [Inicio de wom](../../README.es.md)
 
-## ¿Cómo se cuenta el capital social?
+## [Argumentos y contraejemplos ejecutables](studies/claims/README.es.md)
+
+[Fuerza de los vínculos, restricción, recursos movilizables y homofilia](studies/core/README.es.md) compara las proposiciones centrales de cuatro obras. Si la mitad de las amistades pertenece al mismo grupo, una proporción de referencia del 25% o del 75% entre los contactos posibles arroja una diferencia de +25 o −25 puntos porcentuales.
+
+[Ediciones y alcance de la revisión](studies/review-05.tsv) · [Alcance de la revisión y participación de la IA](studies/claims/README.es.md#coverage)
+
+De las 28 obras principales del catálogo, Claude cotejó 19 con los textos originales u otras ediciones para la versión 05. Quedan 9 sin cotejo textual. También se aplazó el dictamen sobre 4 de los 11 ejemplos adicionales. La versión 06 está pendiente de revisión.
+
+La concordancia entre implementaciones y la fidelidad de la transcripción se comprueban por separado. Se cotejan 7 campos de 5 obras con dos registros de lectura. En 3 pruebas se introduce el mismo error en ambas implementaciones.
+
+[TSV](studies/calculations/source-values.tsv) · [Python](studies/calculations/check.py) · [JavaScript](studies/core/rules.mjs) · [SQLite](studies/core/homophily.sql)
+
+```sh
+python -B references/social-capital/studies/core/check.py
+python -B references/social-capital/studies/calculations/test_mutations.py
+```
+
+Para comparar tipos de entrada y precisión se implementó R08 también en Rust. La prueba opcional requiere un compilador compatible con la edición 2021 y un enlazador.
+
+[Rust](studies/ports/homophily.rs) · [R08](studies/core/README.es.md#r08) · [JSON](studies/core/cases.json)
+
+```sh
+python -B references/social-capital/studies/ports/check.py
+```
+
+## Unidades de análisis y evidencia
 
 Varios contactos pueden comunicar la misma oferta de empleo. Una lista puede conservar su tamaño aunque cambien todos los nombres. Contamos por separado personas, vínculos y recursos y registramos el momento de la observación.
 
@@ -32,7 +57,7 @@ python -B references/social-capital/studies/comparisons/check.py
 | Al buscar empleo, ¿qué diferencia hay entre las personas a las que podría pedir ayuda y las que de hecho me ayudaron? | [Recursos, intermediación y razonamiento circular](concepts.md#es) |
 | ¿Qué proporción de los vínculos fuertes brindó apoyo? ¿Por qué cambia el porcentaje al preguntar qué proporción de los vínculos de apoyo era fuerte? | [Denominadores, elección de amistades y cambios en las relaciones](measurement.md#es) |
 | ¿Cómo comprobar grupos, dirección de nominaciones y tamaños de muestra? | [Cuatro formas de interpretar una relación](readings.md#es) |
-| Si la encuesta solo permite escribir un nombre, ¿cómo registramos los demás vínculos? | [Número de preguntas, límite de nombres y datos faltantes](questions.md#es) · [Encuesta sobre a quién pedir consejo](../../README.es.md) |
+| Si la encuesta solo permite escribir un nombre, ¿cómo registramos los demás vínculos? | [Número de preguntas, límite de nombres y datos faltantes](questions.md#es) · [Encuesta sobre a quién pedir consejo](../../examples/01-advice/README.es.md) |
 | Para comparar cuántas personas se mudaron, ¿podemos restar fila por fila las cifras de dos clasificaciones de Seúl? | [Unidades de análisis en estudios urbanos, de roles y de salud](context.md#es) |
 | ¿Puede una misma persona ser una fuente de apoyo y también una carga? | [Entrevistas, mapas de redes y contexto](interpretation.md#es) |
 | ¿Cambió la conducta de toda una aldea según a quiénes se eligió como primeros destinatarios? | [Experimentos de campo, efectos indirectos y avisos de corrección](trials.md#es) |
@@ -96,4 +121,4 @@ python references/social-capital/twins.py
 
 Tras modificar las referencias, ejecuta el [generador](build.py) sin `--check`. Esta comprobación no evalúa las conclusiones de las obras ni verifica la disponibilidad actual de los enlaces externos.
 
-La persona que dirige la investigación eligió el tema y decidió qué se haría público. OpenAI Codex seleccionó las obras, cotejó las fuentes, diseñó los ejemplos, escribió el código, tradujo los textos y realizó sus propias comprobaciones. Queda pendiente la revisión independiente por parte de Claude y de investigadores externos. [Registro de investigación y configuración de la IA](../../RESEARCH.md#es)
+La persona responsable de la investigación definió el tema y delimitó el alcance del estudio. Tanto la sesión principal de OpenAI Codex como las tres sesiones de apoyo utilizaron `gpt-6.3-astra` con el nivel de razonamiento `ultra`. Se repartieron la selección de la bibliografía, el cotejo de las afirmaciones con las fuentes, el diseño de los ejemplos, la programación, la traducción y la revisión de su propio trabajo. En el momento de la publicación inicial de la versión 05, las revisiones independientes de Claude y de especialistas externos seguían pendientes. [Registro de investigación y configuración de la IA](../../RESEARCH.md#es)

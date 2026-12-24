@@ -1,8 +1,8 @@
-# Quem indicou quem e quem permaneceu na lista?
+# Direção das indicações e mudanças na composição da rede
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guia de leituras sobre capital social e redes](../../README.pt-BR.md)
+[← Mensuração e inferência em redes sociais](../../README.pt-BR.md)
 
 Indiquei uma pessoa e três me indicaram. Se eu anotar o mesmo número de nomes na próxima pesquisa, meus laços continuam iguais? Dois experimentos separam a direção das indicações, o tamanho da lista e sua composição.
 
@@ -14,7 +14,7 @@ Indiquei uma pessoa e três me indicaram. Se eu anotar o mesmo número de nomes 
 
 Emery, Calvard & Pierce (2013) · [10.1177/1368430212461835](https://doi.org/10.1177/1368430212461835)
 
-**Evidência do resumo.** Um grupo de 41 estudantes indicou líderes 3 vezes em 3 meses. Maior extroversão e abertura se associaram a receber mais indicações para liderar tanto as tarefas quanto as relações. Pessoas com menor abertura indicaram menos líderes voltados às relações. Lida no sentido de maior abertura, essa última associação é positiva para as indicações feitas.
+**Evidência do resumo.** Um grupo de 41 estudantes indicou líderes 3 vezes em 3 meses. Maior extroversão e abertura se associaram a receber mais indicações para liderar tanto as tarefas quanto as relações. Pessoas com menor abertura indicaram menos líderes voltados às relações. Lida no sentido de maior abertura, essa última associação é positiva para as indicações feitas. O resumo também menciona a conscienciosidade e descreve padrões de indicações feitas em função da amabilidade e do neuroticismo. A comparação se concentra em dois traços para os quais se pode cotejar a direção das indicações com a revisão.
 
 **Comparação com a revisão.** Na versão no prelo de 2017 de [R22](../../CATALOGUE.md#r22), a tabela 2 da p. 6 e a p. 8 concordam com o resumo quanto às indicações recebidas para extroversão. A síntese da p. 10 inverte o sentido. Para abertura, a p. 14 coincide nas recebidas e a tabela nas feitas. O resumo não permite verificar os coeficientes nem a significância da extroversão para as indicações feitas. Segundo a nota c da p. 7, [R27](../../CATALOGUE.md#r27) usa os mesmos dados. O estudo das habilidades emocionais não constitui uma replicação independente.
 
@@ -71,4 +71,6 @@ python -B check.py
 
 Para liderança, `true` indica concordância com o resumo em direção e sinal, `false` discordância e `null` evidência insuficiente. Para extroversão e depois abertura, leia as indicações recebidas por tarefas, as recebidas por relações e as feitas por relações.
 
-[Python](check.py) compara a estrutura e os valores dos quatro resultados com a saída de [JavaScript](claims.mjs). A tolerância absoluta para decimais é de 10⁻¹². Um valor desconhecido é diferente de 0. Os quatro coincidiram. A comparação começa com os sinais atribuídos ao ler as fontes. Não estimamos os modelos novamente nem fizemos revisão independente.
+[Python](check.py) compara a estrutura e os valores dos quatro resultados com a saída de [JavaScript](claims.mjs). A tolerância absoluta para decimais é de 10⁻¹². Um valor desconhecido é diferente de 0. Os quatro coincidiram. A comparação começa com os sinais atribuídos ao ler as fontes. Os modelos não foram reestimados com os dados originais.
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Escopo da revisão e participação da IA](../../../../RESEARCH.md#pt-br)

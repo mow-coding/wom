@@ -1,12 +1,37 @@
-# 社会関係資本とネットワーク
+# 社会ネットワークの測定と推論
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-**私には友人が4人います。そのうち1人の社会経済的地位が人口全体の中央値を上回っています。私は社会階層を越えてよく交流していると言えるでしょうか。** 友人の顔ぶれが同じでも、その集まりでどんな人に出会えるかによって、数字の意味は変わります。
+この資料では、観測された紐帯が社会的資源、仲介機会、集団間の接触をどのような条件で捉えられるかを検討する。原著の主張と計算のために追加した仮定を区別する。
 
 [文献128件と訂正のお知らせ3件](CATALOGUE.md) · [文献管理ソフト用のRISファイル](references.ris) · [womのトップへ](../../README.ja.md)
 
-## 社会関係資本をどう数えるか
+## [論文の主張と実行可能な反例](studies/claims/README.ja.md)
+
+[紐帯の強さ、制約、動員可能な資源、同類性](studies/core/README.ja.md)では4編の中心命題を比較する。友人の半数が同じ集団に属する場合、接触可能な人のうち同じ集団の割合が25%か75%かによって、基準との差は+25ポイントまたは−25ポイントになる。
+
+[版と検証範囲](studies/review-05.tsv) · [版ごとの検証範囲とAIの担当](studies/claims/README.ja.md#coverage)
+
+目録から選んだ主要文献28件のうち、Claude は05版の19件について原文または異版と照合した。9件は原文との照合が未了で、追加事例11件のうち4件も判断を保留した。06版の再検証は未実施である。
+
+実装間の一致と原文の読み取りの正確さを別々に検証する。5編の7項目を2組の判読記録と照合する。両実装に同じ誤りを入れる試験も3件用意した。
+
+[TSV](studies/calculations/source-values.tsv) · [Python](studies/calculations/check.py) · [JavaScript](studies/core/rules.mjs) · [SQLite](studies/core/homophily.sql)
+
+```sh
+python -B references/social-capital/studies/core/check.py
+python -B references/social-capital/studies/calculations/test_mutations.py
+```
+
+入力の型と計算精度を比較するため、R08はRustでも実装した。追加試験にはRust 2021に対応するコンパイラとリンカーが必要である。
+
+[Rust](studies/ports/homophily.rs) · [R08](studies/core/README.ja.md#r08) · [JSON](studies/core/cases.json)
+
+```sh
+python -B references/social-capital/studies/ports/check.py
+```
+
+## 分析単位と根拠
 
 複数の知人から同じ求人を紹介されることがある。人数が変わらなくても全員が入れ替わることもある。人、関係、資源を区別して数え、いつ観察したかを示した。
 
@@ -32,7 +57,7 @@ python -B references/social-capital/studies/comparisons/check.py
 | 仕事を探すとき、助けを求められる人と実際に助けてくれた人はどう違うのでしょうか。 | [資源、仲介、循環論法](concepts.md#ja) |
 | つながりの強い人のうち何割が助けてくれたか。助けてくれた人のうち何割と強いつながりがあったか。この二つの割合はなぜ違うのでしょうか。 | [分母、友人の選択、関係の変化](measurement.md#ja) |
 | 所属、指名の向き、標本数をどう確認するか | [関係の読み方を問う四つの事例](readings.md#ja) |
-| 調査票に1人の名前しか書けないとき、ほかの人との関係をどう記録すればよいでしょうか。 | [質問数、指名できる人数の上限、欠測](questions.md#ja) · [相談相手の調査](../../README.ja.md) |
+| 調査票に1人の名前しか書けないとき、ほかの人との関係をどう記録すればよいでしょうか。 | [質問数、指名できる人数の上限、欠測](questions.md#ja) · [相談相手の調査](../../examples/01-advice/README.ja.md) |
 | 転居した人数を比較するとき、ソウルの二つの順位表で同じ行の数値を引き算してよいでしょうか。 | [都市、社会的役割、健康を研究するときの分析単位](context.md#ja) |
 | 同じ人との関係が支えにも負担にもなるのでしょうか。 | [聞き取り、ネットワーク図、関係の背景](interpretation.md#ja) |
 | 最初に誰に勧めたかによって、村全体の行動は変わったのでしょうか。 | [フィールド実験、波及効果、訂正のお知らせ](trials.md#ja) |
@@ -96,4 +121,4 @@ python references/social-capital/twins.py
 
 書誌情報を修正したら、[生成プログラム](build.py) を `--check` なしで実行します。この検査では、論文の結論が妥当かどうかや、外部リンクが現在も開けるかどうかは判定しません。
 
-研究者がテーマと公開範囲を決めました。OpenAI Codexが文献の選定、根拠の照合、事例の設計、実装、翻訳、自己点検を担当しました。今回の資料については、Claudeおよび外部研究者による独立した検討はまだ行われていません。[研究記録とAIの設定](../../RESEARCH.md#ja)
+研究者が研究課題と対象範囲を定めた。OpenAI Codex の主セッションと3つの補助セッションは、いずれも `gpt-6.3-astra`（推論レベル `ultra`）を使用し、文献の選定、各主張と出典の照合、事例の設計、実装、翻訳および自己検証を分担した。 05の初回公開時点では、Claude および外部の研究者による独立した検証は完了していなかった。 [研究記録とAIの設定](../../RESEARCH.md#ja)

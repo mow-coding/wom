@@ -1,8 +1,8 @@
-# ¿Quién nombró a quién y quién siguió en la lista?
+# Dirección de las nominaciones y cambios en la composición de la red
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guía de lecturas sobre capital social y redes](../../README.es.md)
+[← Medición e inferencia en redes sociales](../../README.es.md)
 
 Nombré a una persona y tres me nombraron a mí. Si la próxima vez anoto la misma cantidad de nombres, ¿siguen iguales mis vínculos? Dos experimentos separan la dirección de las nominaciones, el tamaño de la lista y su composición.
 
@@ -14,7 +14,7 @@ Nombré a una persona y tres me nombraron a mí. Si la próxima vez anoto la mis
 
 Emery, Calvard & Pierce (2013) · [10.1177/1368430212461835](https://doi.org/10.1177/1368430212461835)
 
-**Evidencia del resumen.** Un grupo de 41 estudiantes nombró líderes 3 veces en 3 meses. Una mayor extraversión y apertura se asociaron con recibir más nominaciones para liderar tanto las tareas como las relaciones. Quienes mostraron menor apertura nombraron menos líderes orientados a las relaciones. Expresada en el sentido de una apertura mayor, esta última asociación es positiva en las nominaciones emitidas.
+**Evidencia del resumen.** Un grupo de 41 estudiantes nombró líderes 3 veces en 3 meses. Una mayor extraversión y apertura se asociaron con recibir más nominaciones para liderar tanto las tareas como las relaciones. Quienes mostraron menor apertura nombraron menos líderes orientados a las relaciones. Expresada en el sentido de una apertura mayor, esta última asociación es positiva en las nominaciones emitidas. El resumen también menciona la responsabilidad y describe patrones de nominaciones emitidas en relación con la amabilidad y el neuroticismo. Aquí se comparan dos rasgos cuya dirección se puede cotejar con la revisión.
 
 **Comparación con la revisión.** En la versión en prensa de 2017 de [R22](../../CATALOGUE.md#r22), la tabla 2 de la p. 6 y la p. 8 coinciden con el resumen en las nominaciones recibidas para extraversión. La síntesis de la p. 10 invierte la dirección. Para apertura coinciden la p. 14 en las recibidas y la tabla en las emitidas. El resumen no permite verificar los coeficientes ni la significación de la extraversión para las emitidas. Según la nota c de la p. 7, [R27](../../CATALOGUE.md#r27) comparte los datos. Su análisis de capacidades emocionales no aporta una réplica independiente.
 
@@ -71,4 +71,6 @@ python -B check.py
 
 Para el liderazgo, `true` indica coincidencia con el resumen en dirección y signo, `false` discrepancia y `null` evidencia insuficiente. Para extraversión y luego apertura, se leen las nominaciones recibidas por tareas, las recibidas por relaciones y las emitidas por relaciones.
 
-[Python](check.py) compara la estructura y los valores de los cuatro resultados con la salida de [JavaScript](claims.mjs). La tolerancia absoluta para decimales es de 10⁻¹². Un valor desconocido se distingue de 0. Los cuatro coincidieron. La comparación parte de los signos asignados al leer las fuentes. No se volvieron a estimar los modelos ni se hizo una revisión independiente.
+[Python](check.py) compara la estructura y los valores de los cuatro resultados con la salida de [JavaScript](claims.mjs). La tolerancia absoluta para decimales es de 10⁻¹². Un valor desconocido se distingue de 0. Los cuatro coincidieron. La comparación parte de los signos asignados al leer las fuentes. No se volvieron a estimar los modelos con los datos originales.
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Alcance de la revisión y participación de la IA](../../../../RESEARCH.md#es)

@@ -2,10 +2,16 @@
 """Compare seven Python calculations directly with the JSON from claims.mjs."""
 from fractions import Fraction as F
 from itertools import combinations, permutations
-from math import ceil, exp, sqrt
+from math import ceil, exp
 
 
 # F15 - Stovel and Shaw, pp. 141-146. Synthetic requests in strict chronological order.
+def open_pairs(contacts, direct):
+    """Unordered pairs lacking direct ties among the broker's contacts."""
+    available = set(combinations(sorted(set(contacts)), 2))
+    return len(available - {tuple(sorted(pair)) for pair in direct})
+
+
 def brokerage():
     # Fictional introductions. The broker gets two requests. Recipient identities
     # are known, but the linkage from each referral to its request is missing.
@@ -25,32 +31,25 @@ def brokerage():
     loose = possible([(3, "B"), (4, "C")])
     early = possible([(2, "B"), (4, "C")])
     assert loose == [0, 2] and early == [2]
-    return {"example": {"followups": loose}, "earlier": early}
+    # One direct introduction need not end the broker's other opportunities.
+    remaining = [open_pairs("ABCD", links) for links in ([], ["AB"])]
+    assert remaining == [6, 5]
+    return {"example": {"followups": loose, "open_pairs": remaining}, "earlier": early}
 
 
-# C01 - Film distributors, pp. 276-277, Table 6. Printed statistics and hypothetical corrections.
+# C01 - Film distributors, pp. 276-277, Table 6, model 3.
+def ratio_bounds(coef, se, half_step):
+    """Conservative limits when both positive inputs have the same precision."""
+    if half_step < 0 or min(coef, se) <= half_step:
+        raise ValueError("Positive intervals required")
+    return [(coef-half_step)/(se+half_step), (coef+half_step)/(se-half_step)]
+
+
 def film():
-    # 276-277, model 3. Bounds using the last printed decimal, inclusive
-    # outer endpoints. Test scalar variance corrections, not new regressions.
     b, se, t = map(F, ("2.58", "1.96", "2.364"))
-    d, dt = F(1, 200), F(1, 2000)
-    low = ((se - d) * (t - dt) / (b + d)) ** 2
-    high = ((se + d) * (t + dt) / (b - d)) ** 2
-    n, g = 46, 13
-    simple = [k for k in range(1, n) if low <= F(n, n-k) <= high]
-    joint = [k for k in range(1, n)
-             if low <= F(g, g-1)*F(n-1, n-k) <= high]
-    assert simple == [] and joint == [31]
-    # Fictional unrounded values showing numerical compatibility only.
-    b0 = 2.576
-    raw = b0 / float(t)
-    enlarged = raw * sqrt(F(g, g-1)*F(n-1, n-joint[0]))
-    assert f"{b0:.2f}" == "2.58" and f"{enlarged:.2f}" == "1.96"
-    t_range = [(b-d)/(se+d), (b+d)/(se-d)]
-    assert t_range[1] < t-dt and round(float(b/se), 3) == 1.316
-    return {"example": {"ratio": b/se, "range": t_range, "reported_t": t},
-            "bounds": [low, high], "simple": simple, "joint": joint,
-            "exampleSE": enlarged}
+    t_range = ratio_bounds(b, se, F(1, 200))
+    assert t_range[1] < t-F(1, 2000) and round(float(b/se), 3) == 1.316
+    return {"example": {"ratio": b/se, "range": t_range, "reported_t": t}}
 
 
 # C02 - Rossman et al., pp. 36-39, 43. Synthetic credits and Table 3 log-odds contrast.
@@ -116,16 +115,15 @@ def retention():
         states = upcoming
     assert {r for r, _ in final} == set(range(6, 17))
     assert {f for _, f in final} == set(range(13, 25))
-    # Which hypothetical relative weight would yield the exact printed percent?
-    rate = F("0.301")
-    weight = rate * (105 - 32) / ((1 - rate) * 32)
-    assert 32 * weight / (32 * weight + 73) == rate
-    assert F(32, 105) > F("0.3015")
-    # Figure 1 markers and Table 2 hazard ratio. Definitions may differ.
+    # Page 41 reports all three numbers together. Rounding cannot reconcile them.
+    numerator, denominator, printed = 32, 105, F("30.1")
+    pct = F(100 * numerator, denominator)
+    assert pct > printed + F(".05") and round(pct, 1) == F("30.5")
     hazard = exp(-.103)
-    assert round(hazard, 3) == .902 and round(float(F(3200, 105)), 1) == 30.5
-    return {"example": {"marked_pct": F(3200, 105), "hazard_ratio": hazard},
-            "pairs": sorted(final), "weight": weight, "unweighted": F(32, 105)}
+    assert round(hazard, 3) == .902
+    return {"example": {"calculated_pct": pct, "reported_pct": printed,
+                        "hazard_ratio": hazard},
+            "source_counts": [numerator, denominator], "pairs": sorted(final)}
 
 
 # C05 - Help networks, pp. 926-927, 930-931. Synthetic nominations and alternative tie rules.
@@ -170,6 +168,18 @@ def help_network():
 
 
 # C06 - Student flows, pp. 75-76, 82-83. Published cutoff applied to invented flows.
+def inflow_bounds(reported, suppressed, threshold=5):
+    """Known positive records and cells known to be below the reporting limit."""
+    counts = list(reported)
+    if (type(threshold) is not int or threshold < 1 or type(suppressed) is not int
+            or suppressed < 0 or any(type(n) is not int or n < threshold for n in counts)):
+        raise ValueError("Invalid flow or suppression count")
+    total = sum(counts)
+    return {"origins_at_threshold": len(counts),
+            "origins_with_arrivals": [len(counts), len(counts) + (suppressed if threshold > 1 else 0)],
+            "students": [total, total + suppressed * (threshold - 1)]}
+
+
 def student_flow():
     # Percentage threshold from pp. 76, 82-83. Hypothetical total and precision.
     total = 10000
@@ -195,42 +205,41 @@ def student_flow():
     assert outgoing == [0, 0]
     counts = [sum(n >= 5 for n in row) for row in ([12], [4, 4, 4])]
     assert counts == [1, 0]
-    return {"example": {"qualifying_origins": counts},
+    bounds = inflow_bounds([12], 2)
+    possibilities = [(12, i, j) for i in range(5) for j in range(5)]
+    assert bounds["origins_with_arrivals"] == [1, 3]
+    assert bounds["students"] == [12, 20]
+    for key, measure in (("students", sum), ("origins_with_arrivals", lambda row: sum(x > 0 for x in row))):
+        lo, hi = bounds[key]
+        assert {measure(row) for row in possibilities} == set(range(lo, hi+1))
+    assert inflow_bounds([], 0)["students"] == [0, 0]
+    for args in (([4], 0), ([5], -1), ([], 1, 0)):
+        try:
+            inflow_bounds(*args)
+        except ValueError:
+            continue
+        raise AssertionError(args)
+    return {"example": {"qualifying_origins": counts, "bounds": bounds},
             "minimum": cutoff, "incoming": pairs, "outgoing": outgoing}
 
 
-# C07 - Residential mobility, pp. 103-105. One published pair of totals and a synthetic network.
+# C07 - Residential mobility, pp. 103-105, Table 4. Match by district name.
+def net_flow(arrivals, departures):
+    if any(type(n) is not int or n < 0 for n in (arrivals, departures)):
+        raise ValueError("Expected two nonnegative event counts")
+    return arrivals - departures
+
+
 def mobility():
-    # 25 fictional nodes. For 97 unordered peripheral pairs the two directions
-    # have weight 2. All other peripheral pairs have 4. The hub has 6.
-    nodes = range(25)
-    weak = set(list(combinations(range(1, 25), 2))[:97])
-    def weight(i, j):
-        if 0 in (i, j):
-            return 6
-        return 2 if tuple(sorted((i, j))) in weak else 4
-
-    def raw(length):
-        dist = [[0 if i == j else length(weight(i, j)) for j in nodes] for i in nodes]
-        # First allow only peripheral intermediaries. Compare paths via 0 last.
-        for k in range(1, 25):
-            for i, j in permutations(nodes, 2):
-                dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])
-        count = 0
-        for i, j in permutations(range(1, 25), 2):
-            via = dist[i][0] + dist[0][j]
-            assert via != dist[i][j]  # No split paths in these three examples.
-            count += via < dist[i][j]
-        return count
-
-    results = [raw(fn) for fn in (lambda w: 1, lambda w: w, lambda w: 12 // w)]
-    assert results == [0, 0, 194]
-    assert results[-1] // 2 == 97
-    # Table 4: one district paired by name, not by position in the two rankings.
-    net = 11784 - 12397
-    assert net == -613
-    return {"example": {"net_flow": net, "synthetic_directed": results},
-            "undirected": F(results[-1], 2)}
+    net = net_flow(11784, 12397)
+    assert net == -613 and net_flow(0, 0) == 0 and net_flow(1, 0) == 1
+    try:
+        net_flow(None, 1)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("A missing flow was silently counted")
+    return {"example": {"net_flow": net}}
 
 
 CLAIMS = {

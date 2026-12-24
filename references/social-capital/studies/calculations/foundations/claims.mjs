@@ -23,7 +23,7 @@ function coleman() {
   });
   const pct = [11.8, 16.7, 23.1];
   const changes_pp = pct.slice(1).map((v, i) => v - pct[i]);
-  return {example: {changes_pp}, profiles};
+  return {example: {changes_pp}, profiles, logit_intercept: intercept, move_coefficient: slope};
 }
 
 // F02 - Granovetter, pp. 1371-1372. Rounded shares and hypothetical pairings.
@@ -78,11 +78,15 @@ function burt() {
   });
   if (!excluded.every(Boolean)) throw Error("Check exponent intervals");
   const points = b => targets.map(([n]) => 8.40 / Math.pow(n, b));
+  // Approximate readings digitized from Figure 6.
+  const readings = [[50,.4289], [100,.2554], [150,.1880], [200,.1506]];
+  const deviations = readings.map(([n, v]) =>
+    [.76,.78].map(b => Math.abs(8.4 / Math.pow(n,b) - v)));
   return {example: {power_minus_076: points(.76), power_minus_078: points(.78)},
-          bounds: [bounds, low, high], curves};
+          bounds: [bounds, low, high], curves, figure_6_absolute_deviations: deviations};
 }
 
-// F20 - Bourdieu, pp. 248-250. Synthetic job openings and recognition rules.
+// F20 - Bourdieu, 2004 reprint, pp. 21-22. Synthetic job openings and recognition rules.
 function bourdieu() {
   // Each respondent selects a subset of {acquaintance, recognition}.
   // Bits 2 and 1 stand for the two answers. A and B get two bits each.
@@ -106,19 +110,21 @@ function putnam() {
   // Examine all six unordered pairs of four people using adjacency masks.
   // Bit positions 0, 1, 2, 3 correspond to A, B, X, Y.
   const neighbors = [0b1100, 0b0100, 0b1011, 0b0101];
-  const assignments = [2, 3].map(k => {
+  function counts(k, areas) {
     const crossings = range(k*k).map(index => {
       const jobs = [0, 1, Math.floor(index/k), index%k];
       let cut = 0;
       for (const i of range(jobs.length)) for (const j of range(i)) {
-        if ((neighbors[i] & (1<<j)) && jobs[i] !== jobs[j]) cut++;
+        if ((neighbors[i] & (1<<j)) && areas[i] === areas[j] && jobs[i] !== jobs[j]) cut++;
       }
       return cut;
     });
     return crossings;
-  });
+  }
+  const assignments = [2,3].map(k => counts(k, [0,0,0,0]));
+  const separate_areas = [...new Set(counts(2, [0,0,1,2]))].sort(ascending);
   const [two_jobs, three_jobs] = assignments.map(vals => [...new Set(vals)].sort(ascending));
-  return {example: {two_jobs, three_jobs}, assignments};
+  return {example: {two_jobs, three_jobs, separate_areas}, assignments};
 }
 
 // F10 - Portes, pp. 15-21. Synthetic approvals with changing applicant shares.
@@ -136,9 +142,19 @@ function portes() {
                     standardized: rates[1][1]}, alternatives: rates};
 }
 
-// F11 - Lin, Table 1. Published margins. Pairings are possibilities, not reconstructed records.
+// F11 - Lin, p. 474 Table 1. Jointly reported position and tie effects.
+// 2 = yes, 1 = conditional, 0 = no. The p. 479 reading is a sensitivity check.
+function jointSupport(rows) {
+  const lower = rows.map(([,position,tie]) => Math.min(position, tie));
+  return [2,1].map(minimum => lower.filter(v => v >= minimum).length);
+}
+
 function lin1999() {
-  // Each block has two margins in order: yes / conditional / no / unreported.
+  const paired = [[1,2,2], [2,2,0], [10,2,0], [12,1,0],
+                  [15,2,1], [21,2,1], [23,2,2], [31,2,2]];
+  const observed = jointSupport(paired);
+  const row_23_as_no = jointSupport(paired.map(r => r[0] === 23 ? [23,2,0] : r));
+  // Margins counted from 31 printed rows: yes / conditional / no / unreported.
   // Enumerate complete 4x4 contingency tables satisfying the observed overlap.
   const groups = [
     [[5, 1, 0, 7], [1, 1, 4, 7], 4],
@@ -176,7 +192,7 @@ function lin1999() {
   const totals = blocks.reduce((previous, next) => unique(previous.flatMap(
     ([s, q]) => next.map(([x, y]) => [s+x, q+y]))), [[0, 0]]);
   const values = i => [...new Set(totals.map(row => row[i]))].sort(ascending);
-  return {example: {both_reported: sum(groups.map(g => g[2])),
+  return {example: {both_reported: sum(groups.map(g => g[2])), observed, row_23_as_no,
                     strict: values(0), inclusive: values(1)}, blocks, totals};
 }
 

@@ -1,8 +1,8 @@
-# Who named whom, and who stayed on the list?
+# Nomination direction and roster turnover
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guide to social capital and network research](../../README.en.md)
+[← Measurement and inference in social networks](../../README.en.md)
 
 I named one person and three people named me. If I list the same number next time, have my ties stayed the same? Two experiments separate the direction of a nomination from the size and membership of a list.
 
@@ -14,7 +14,7 @@ I named one person and three people named me. If I list the same number next tim
 
 Emery, Calvard & Pierce (2013) · [10.1177/1368430212461835](https://doi.org/10.1177/1368430212461835)
 
-**Evidence from the abstract.** A group of 41 students nominated leaders 3 times over 3 months. Higher extraversion and openness went with more nominations received for both task and relationship leadership. Less open students made fewer relationship leader nominations. Expressed in the direction of higher openness, this last association is positive for outgoing nominations.
+**Evidence from the abstract.** A group of 41 students nominated leaders 3 times over 3 months. Higher extraversion and openness went with more nominations received for both task and relationship leadership. Less open students made fewer relationship leader nominations. Expressed in the direction of higher openness, this last association is positive for outgoing nominations. The abstract also addresses conscientiousness and reports patterns in nominations made in relation to agreeableness and neuroticism. This comparison focuses on two traits for which the direction can be checked against the review.
 
 **Comparison with the review.** In the 2017 article in press of [R22](../../CATALOGUE.md#r22), Table 2 on p. 6 and p. 8 agree with the abstract on nominations received for extraversion. The summary on p. 10 reverses the direction. For openness, p. 14 agrees on incoming nominations and the table on outgoing ones. The abstract cannot establish coefficients or significance for outgoing extraversion. Note c on p. 7 says [R27](../../CATALOGUE.md#r27) shares the data. Its focus on emotional abilities provides no independent replication.
 
@@ -71,4 +71,6 @@ python -B check.py
 
 For leadership, `true` means agreement with the abstract on direction and sign, `false` means disagreement and `null` means insufficient evidence. Read task nominations received, relationship nominations received and relationship nominations made, first for extraversion and then for openness.
 
-[Python](check.py) compares the structure and values of all four results with the output of [JavaScript](claims.mjs). The absolute tolerance for decimals is 10⁻¹². Unknown is distinct from 0. All four matched. The comparison starts with signs assigned from reading the sources. We did not refit models or conduct an independent review.
+[Python](check.py) compares the structure and values of all four results with the output of [JavaScript](claims.mjs). The absolute tolerance for decimals is 10⁻¹². Unknown is distinct from 0. All four matched. The comparison starts with signs assigned from reading the sources. The models were not refitted to the original data.
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Review scope and AI contributions](../../../../RESEARCH.md#en)

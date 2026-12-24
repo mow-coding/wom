@@ -1,20 +1,20 @@
-# ¿Cómo ayudan las redes a explicar la intermediación, la movilidad y la salud?
+# Intermediación, movilidad y salud
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guía de lecturas sobre capital social y redes](../../README.es.md)
+[← Medición e inferencia en redes sociales](../../README.es.md)
 
 ¿Quién está conectado con quién y qué circula por esos vínculos? El primer párrafo de cada apartado expone la evidencia y la interpretación de los autores en las páginas indicadas. El siguiente presenta nuestro cálculo o un caso hipotético. Salvo indicación expresa, las comparaciones con otras obras son nuestras.
 
 <a name="f15"></a>
 
-## [F15](../../CATALOGUE.md#f15) · ¿Qué pasa con quien consigue poner a dos personas en contacto?
+## [F15](../../CATALOGUE.md#f15) · La oportunidad de intermediación y el papel de quien intermedia
 
 Katherine Stovel · Lynette Shaw (2012) · *Brokerage* · pp. 139–158
 
-Incluso dos conocidos pueden necesitar una presentación para un fin nuevo (p. 141, nota 1). La figura 2 de la p. 143 distingue posiciones por la pertenencia a grupos y la dirección del intercambio. Si las partes ya se comunican directamente, el intermediario puede desaparecer de la siguiente observación (pp. 145–146).
+Quien ejerce la intermediación puede reunir con un nuevo propósito a personas que ya se conocen (p. 141, nota 1). La figura 2 distingue las posiciones de intermediación según la pertenencia a grupos y la dirección de los flujos de recursos (p. 143). Cuando concluye una intervención que facilita el contacto directo entre las partes, se agota esa oportunidad concreta de intermediación. Los autores distinguen el acto de intermediar del papel social de quien lo realiza (pp. 145–146).
 
-**Caso hipotético** · A envía a M los temas X e Y. M envía uno a B y otro a C. Luego A habla de X con B y de Y con C. Según el reparto, coinciden 2 o 0 temas. Para distinguir las funciones del tercero que estudia [F01](../../CATALOGUE.md#f01), hacen falta los temas, las horas y los posibles planes previos de contacto directo.
+**Casos hipotéticos** · M conoce a 4 personas que no se conocen entre sí. Forman 6 pares sin vínculo directo. Si la intermediación de M da lugar a 1 vínculo, quedan 5 pares sin conectar. En otro ejemplo, A comunica a M los asuntos X e Y. M transmite uno a B y otro a C. Después, A trata X con B e Y con C. Según el reparto, hay 2 o 0 coincidencias entre los asuntos transmitidos y los tratados. Para distinguir los papeles que puede desempeñar una tercera persona según [F01](../../CATALOGUE.md#f01), se necesita saber cuándo se transmitió cada asunto y si ya estaba previsto el contacto directo.
 
 <a name="c01"></a>
 
@@ -44,7 +44,7 @@ Para medir el estatus se trazan flechas de quienes figuran después en los créd
 
 Cada estudiante nombró hasta 5 personas de su carrera. Se sumaron las valoraciones de cercanía recibidas. Si el evento es la primera interrupción, el coeficiente −0,103 de la tabla 2 implica una razón de riesgos instantáneos condicional de aproximadamente 0,902 por punto adicional (pp. 36–41).
 
-**Nuevo cálculo** · Los símbolos de interrupción en la figura 1 dan 32/105 ≈ 30,5%. El 30,1% de bajas temporales del texto podría corresponder a otra categoría. Hace falta saber si se incluyeron el abandono, el cambio de carrera y la expulsión y cómo se codificó el primer evento. Como sugiere la homofilia en [R08](../../CATALOGUE.md#r08), estudiantes con planes parecidos podrían hacerse amigos.
+**Nuevo cálculo** · En la p. 41 se indica que 32 de los 105 estudiantes de la red de amistad habían interrumpido temporalmente sus estudios. El porcentaje publicado es del 30,1 %. Los recuentos de esa misma oración dan 32/105 ≈ 30,5 %. Se desconoce el motivo de la discrepancia. La homofilia descrita en [R08](../../CATALOGUE.md#r08) también podría generar una asociación entre la cercanía y la permanencia en los estudios si se hacen amigos quienes tienen planes académicos similares.
 
 <a name="c05"></a>
 
@@ -62,9 +62,9 @@ En una clase, 26 alumnas nombraron hasta 5 personas por pregunta. Las flechas va
 
 김안나 · 함자영 (2019) · *국제학생이동의 확산을 통해 본 세계 지식네트워크의 구조적 특성* · pp. 67–92
 
-El estudio toma la movilidad estudiantil de 2016 como indicio de intercambio de conocimientos. Para la centralidad beta, un flujo de al menos 5 estudiantes se codifica como 1 (p. 75, nota 2). De los 46 países de la tabla 1, 4 solo comunicaron salidas (pp. 73–77).
+El estudio utiliza la movilidad estudiantil de 2016 como indicador del intercambio de conocimientos. En los datos de origen, los flujos de menos de 5 estudiantes figuran como valores perdidos. Para calcular la centralidad beta, se codificaron los flujos de menos de 5 estudiantes como 0 y los de al menos 5 estudiantes como 1 (p. 75, nota 2). La fórmula del grado en la p. 75 cuenta países, mientras que las columnas de grado de entrada de las tablas 1 y 2 indican el número de estudiantes. De los 46 países de la tabla 1, 4 solo informaron de las salidas (pp. 77, 79).
 
-**Caso hipotético** · Con 12 llegadas de un país, 1 origen cumple el criterio. Con 4 de cada uno de tres países, lo cumplen 0. Contamos vínculos entrantes. La centralidad también exige definir dirección y pesos. Las entradas sin informar son datos faltantes y los totales por disciplina carecen de origen (pp. 82–83). Como con el acceso a recursos en [F05](../../CATALOGUE.md#f05), la transferencia efectiva de conocimientos requiere evidencia adicional.
+**Caso hipotético** · Llegan 12 estudiantes de un país y menos de 5 de cada uno de otros 2 países. Si las dos últimas celdas admiten entre 0 y 4 estudiantes cada una, el total oscila entre 12 y 20, y el número de países con al menos 1 llegada, entre 1 y 3. Solo 1 país alcanza el umbral de 5. Estos límites no son aplicables cuando faltan todos los datos de entrada. Los totales por área de estudio no desglosan el país de origen (pp. 82–83). Como ocurre con el acceso a recursos en [F05](../../CATALOGUE.md#f05), comprobar la transferencia efectiva de conocimientos exige pruebas adicionales.
 
 <a name="c07"></a>
 
@@ -92,7 +92,7 @@ El capítulo propone que los vínculos locales pueden alcanzar incluso a quienes
 
 Robert J. Sampson (2012) · *The Theory of Collective Efficacy* · cap. 7, pp. 149–178
 
-La eficacia colectiva une la confianza mutua y la expectativa compartida de actuar ante problemas locales. Se hicieron 5 preguntas sobre la expectativa de intervención vecinal y 5 sobre cohesión y confianza. El autor compara 343 zonas y considera si la violencia también podría cambiar las expectativas (pp. 155–157, 173–178).
+Para Sampson, la eficacia colectiva combina la confianza mutua entre vecinos y las expectativas compartidas de actuación ante problemas locales. El propio autor señala que, si no es necesario intervenir, puede no observarse intervención alguna incluso cuando la eficacia colectiva es alta (p. 156). Comparó 343 barrios mediante 5 ítems sobre las expectativas de intervención y 5 sobre cohesión y confianza. También examinó la posibilidad de que la violencia modificara esas expectativas (pp. 155–157, 173–178).
 
 **Cifras y supuestos** · Un día sin ocasiones y otro con 4 ocasiones desaprovechadas dan 0 intervenciones. En el primero no se puede definir una tasa. Ninguno mide directamente las expectativas. La muestra de 1995 tiene 8782 personas en la p. 156 y 8732 en la p. 168, una diferencia de 50. Las 7729 con información suficiente para el análisis de [C08](../../CATALOGUE.md#c08) no explican la diferencia. Faltan los criterios de inclusión por etapa.
 
@@ -114,7 +114,7 @@ Nicholas A. Christakis · James H. Fowler (2008) · *The Collective Dynamics of 
 
 Se distinguió la agrupación de fumadores de los cambios conjuntos en las parejas durante 1971–2003. Tras tener en cuenta el tabaquismo previo y otros factores, el abandono del tabaco por el cónyuge se asoció con una reducción relativa del 67% en la probabilidad de fumar (pp. 2251, 2255, figura 4).
 
-**Cifras y supuestos** · Un índice inicial de 100 baja a 33. Volver de 33 a 100 exige un aumento aproximado del 203,03%. El código de análisis permitiría aclarar el sentido de la comparación en los métodos y la figura. Como advierte [N03](../../CATALOGUE.md#n03), elegir parejas similares y compartir exposiciones también puede producir cambios conjuntos.
+**Sentido de la comparación** · En el [manuscrito de los autores](https://pmc.ncbi.nlm.nih.gov/articles/PMC2822344/), el pie de la figura 4 describe la diferencia entre las probabilidades predichas al cambiar el estado actual de la otra persona de 1 (fuma) a 0 (no fuma). El apartado de análisis estadístico describe el cambio inverso, 0→1. La reducción relativa del 67 % asociada al abandono del tabaco por el cónyuge (intervalo de confianza del 95 %, 59–73 %) lleva un índice de 100 a 33. Para pasar de 33 a 100 hace falta un aumento aproximado del 203,03 %. No se ha reproducido el procedimiento de estimación original. Como señala [N03](../../CATALOGUE.md#n03), la elección de personas similares y las exposiciones compartidas también pueden generar cambios simultáneos de conducta.
 
 <a name="c16"></a>
 
@@ -124,7 +124,9 @@ Juyeon Kim · Jungtaek Lee (2024) · *Age-Specific Changes in the Effects of Soc
 
 Se midieron por separado la frecuencia de contacto y la soledad. En el modelo de efectos fijos individuales de la tabla 2, el cambio en los síntomas depresivos en 2014–2020 fue menor a partir de los 75 años que en el grupo de referencia de 45–64 años (pp. 477–481).
 
-**Nuevo cálculo** · En igualdad de condiciones, el cambio estimado para el grupo mayor es de 0,4819 − 0,4440 = +0,0379 puntos. Leer solo la interacción invierte el signo. Para evaluar la significación se necesita la covarianza de los coeficientes. Como en [N26](../../CATALOGUE.md#n26), las observaciones ausentes pueden cambiar la composición de quienes responden. Hacen falta registros individuales de seguimiento y no cabe atribuir todo el cambio a la pandemia.
+**Nuevo cálculo** · Con los valores publicados en la tabla 2, el cambio estimado para las personas de 75 años o más es de 0,4819 − 0,4440 = +0,0379 puntos. Los errores estándar son 0,0560 y 0,0859. El error estándar de la suma de los coeficientes queda entre la diferencia absoluta y la suma de ambos errores, de 0,0299 a 0,1419. Para cualquier covarianza admisible, |z| ≤ 1,27. En una prueba bilateral al 5 % no se rechaza la hipótesis nula de cambio igual a 0. El error estándar exacto requiere conocer la covarianza.
+
+**Grupo de referencia** · En la p. 481 se interpreta −0,4440 como una diferencia de puntuación respecto al grupo de 45–64 años en 2014. Sin embargo, el coeficiente de interacción mide la diferencia entre los cambios de ambos grupos. El contraste entre las personas de 75 años o más en 2020 y las de 45–64 años en 2014 corresponde a la suma 0,3596 + 0,0379 = +0,3975. La falta de observaciones en distintas rondas, como se analiza en [N26](../../CATALOGUE.md#n26), puede modificar la composición de la muestra. Esta comparación por sí sola no permite identificar el efecto causal de la pandemia.
 
 <a name="c15"></a>
 
@@ -155,4 +157,6 @@ Busca el mismo código bibliográfico en las dos implementaciones para comparar 
 
 ---
 
-La persona a cargo de la investigación definió el alcance. OpenAI Codex redactó y tradujo estas notas y comprobó los cálculos y las cifras en los distintos idiomas. No volvimos a estimar los modelos con los datos originales. Queda pendiente una revisión independiente.
+No se volvieron a estimar los modelos con los datos originales.
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Alcance de la revisión y participación de la IA](../../../../RESEARCH.md#es)

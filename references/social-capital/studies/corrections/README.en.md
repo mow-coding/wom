@@ -1,8 +1,8 @@
-# What does a reported number measure?
+# Corrections and interpretation of estimates
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guide to social capital and network research](../../README.en.md)
+[← Measurement and inference in social networks](../../README.en.md)
 
 Before citing a number, check which variables explain the outcome, whose time is measured and which groups and adjustments define a comparison.
 
@@ -36,8 +36,10 @@ For Tecumseh women the figure gives 1.97. Subtracting this from the reported ran
 
 ## Repeat the calculations
 
-Run in this directory with Python 3.9 or later and Node.js 18 or later. [Python](check.py) compares its results with [JavaScript](claims.mjs). All three sets agreed within an absolute tolerance of 10⁻¹². Both programs rejected 10 invalid inputs each. We did not refit the published models or conduct an independent review.
+Run in this directory with Python 3.9 or later and Node.js 18 or later. [Python](check.py) compares its results with [JavaScript](claims.mjs). All three sets agreed within an absolute tolerance of 10⁻¹². Both programs rejected 10 invalid inputs each. The models were not refitted to the original data.
 
 ```sh
 python -B check.py
 ```
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Review scope and AI contributions](../../../../RESEARCH.md#en)

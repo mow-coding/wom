@@ -1,8 +1,8 @@
-# 숫자가 같아도 결론이 달라지는 이유
+# 정정과 수치 해석
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← 사회적 자본과 네트워크 문헌 안내](../../README.md)
+[← 사회연결망의 측정과 추론](../../README.md)
 
 무엇을 설명한 수치인지, 언제부터 얼마나 기다렸는지, 누구와 어떤 조건에서 비교했는지 확인하면 인용할 수 있는 범위가 달라진다.
 
@@ -36,8 +36,10 @@ Tecumseh 여성은 그림에서 1.97이다. 본문 범위 1.5–2.0에서 이 �
 
 ## 검산하기
 
-이 폴더에서 Python 3.9 이상과 Node.js 18 이상으로 실행한다. [Python](check.py)이 [JavaScript](claims.mjs)의 결과와 비교한다. 계산 세 묶음이 절대 오차 10⁻¹² 안에서 일치했다. 두 프로그램 모두 잘못된 입력 10개를 거부했다. 인용문헌의 원자료 재추정과 독립 검토는 수행하지 않았다.
+이 폴더에서 Python 3.9 이상과 Node.js 18 이상으로 실행한다. [Python](check.py)이 [JavaScript](claims.mjs)의 결과와 비교한다. 계산 세 묶음이 절대 오차 10⁻¹² 안에서 일치했다. 두 프로그램 모두 잘못된 입력 10개를 거부했다. 원자료에서 모형을 재추정하지 않았다.
 
 ```sh
 python -B check.py
 ```
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · 판본별 검토와 AI 기여](../../../../RESEARCH.md#ko)

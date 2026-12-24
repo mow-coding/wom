@@ -1,8 +1,8 @@
-# Caminhos diferentes para a mesma observação
+# Processos compatíveis com as mesmas observações
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guia de leituras sobre capital social e redes](../../README.pt-BR.md)
+[← Mensuração e inferência em redes sociais](../../README.pt-BR.md)
 
 Usamos exemplos fictícios para testar como as hipóteses afetam as conclusões.
 
@@ -22,7 +22,9 @@ O resumo trata dos laços e da percepção de segurança psicológica em uma equ
 
 ## [R29](../../CATALOGUE.md#r29)
 
-Seguindo a seção sobre a distribuição da renda domiciliar, formamos pares de cada unidade de renda com as demais. A unidade pode reunir várias pessoas. Para cada uma calculamos a média das suas participações na renda de cada par. Elevamos ao quadrado a distância dessa média até 0,5 e calculamos a média entre as unidades. Rendas de 10, 20 e 40 dão cerca de 0,03630, assim como o dobro de cada uma. Com 0, 0 e 10 o índice fica indefinido por causa de 0/0. Ele não demonstra uma troca de moradia por cuidados.
+Uma unidade de renda pode reunir várias pessoas. Para cada unidade, calcula-se sua participação na renda conjunta de cada par que ela forma com as demais unidades. Calcula-se a média dessas participações e eleva-se ao quadrado a diferença entre essa média e 0,5. A média desses quadrados entre todas as unidades é Q. A seção sobre a distribuição da renda domiciliar explicita que Q = 0,25 quando uma única unidade recebe toda a renda.
+
+**Exemplo hipotético** · Para as rendas (10, 20, 40), Q é aproximadamente 0,03630 e permanece igual quando todas as rendas dobram. Para (0, 0, 10), Q = 0,25. Se pelo menos uma unidade tiver renda positiva, a participação média de cada unidade sem renda será 0 tanto ao se excluírem os pares que resultam em 0/0 quanto ao se atribuir participação 0 a ambas as unidades desses pares. Quando todas as rendas são 0, este exemplo deixa Q indefinido. O índice por si só não permite determinar se houve troca de cuidados por moradia.
 
 <a name="r30"></a>
 
@@ -37,3 +39,5 @@ Compare as duas implementações com os mesmos valores esperados. Execute o coma
 ```sh
 python -B check.py
 ```
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Escopo da revisão e participação da IA](../../../../RESEARCH.md#pt-br)

@@ -161,7 +161,44 @@ TOPICS = [
 ]
 
 
-def catalogue(rows):
+
+def read_review(folder, rows):
+    """Independent review of c83327f, distinct from the authors' original reading."""
+    records = {}
+    with (folder / "studies/review-05.tsv").open(encoding="utf-8", newline="") as f:
+        table = csv.DictReader(f, delimiter="\t")
+        if table.fieldnames != "id scope level version locator method comparison status".split():
+            raise ValueError("invalid review schema")
+        for record in table:
+            key = record["id"]
+            if (key in records or key not in {r["id"] for r in rows}
+                    or None in record or not all(record.values())
+                    or record["scope"] not in ("core", "additional")
+                    or record["level"] not in tuple("ABCDEF")
+                    or record["comparison"] not in ("Fable", "Opus", "none")
+                    or record["status"] not in ("compared", "pending", "limited")):
+                raise ValueError(f"invalid review row {key}")
+            compared = record["status"] == "compared"
+            if (compared != (record["level"] in "ABC")
+                    or compared != (record["comparison"] != "none")):
+                raise ValueError(f"invalid review scope for {key}")
+            records[key] = record
+    for group, counts in [("core", (19, 9, 0)), ("additional", (3, 4, 4))]:
+        group_status = [r["status"] for r in records.values() if r["scope"] == group]
+        if tuple(group_status.count(s) for s in ("compared", "pending", "limited")) != counts:
+            raise ValueError("Check changes against the review of c83327f")
+    return records
+
+
+# Retain the existing links to the corresponding records when adding DOIs.
+ALSO = {
+    "C05": "https://scholar.kyobobook.co.kr/article/detail/4010028081460",
+    "R29": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3258516/",
+    "R32": "https://pubmed.ncbi.nlm.nih.gov/3399889/",
+}
+
+
+def catalogue(rows, review):
     nav = " · ".join(f"[{key}](#group-{key.lower()})" for key in SOURCES)
     blocks = ["# wom", LANGUAGES, nav]
     covered = []
@@ -185,6 +222,13 @@ def catalogue(rows):
                 f'{md(row["authors"])} ({row["year"]}). *{md(row["venue"])}*',
                 f'{link}**{row["level"]}** · {md(row["locator"])}',
             ])
+            if key in ALSO:
+                blocks.append(f"↳ [Record]({ALSO[key]})")
+            if key in review:
+                check = review[key]
+                blocks.append(f"[05 · {check['level']} · {check['status']}](studies/review-05.tsv) · "
+                              f"{md(check['version'])} · {md(check['locator'])} · "
+                              f"{md(check['method'])} · [scope](studies/claims/README.en.md#coverage)")
             if key in {"F18", "F19"}:
                 blocks.append("↳ [F15](#f15)")
             if key == "F15":
@@ -230,6 +274,8 @@ def ris(rows):
             fields.append(("DO", unquote(row["url"][len(DOI):])))
         if row["url"] != "-":
             fields.append(("UR", row["url"]))
+        if row["id"] in ALSO:
+            fields.append(("UR", ALSO[row["id"]]))
         fields.append(("N1", row["level"] + " | " + row["locator"]))
         for key in related(row["id"]):
             rec = next(r for r in rows if r["id"] == key)
@@ -241,7 +287,7 @@ def ris(rows):
 
 def build(folder, check):
     rows = read_sources(folder)
-    outputs = {"CATALOGUE.md": catalogue(rows), "references.ris": ris(rows)}
+    outputs = {"CATALOGUE.md": catalogue(rows, read_review(folder, rows)), "references.ris": ris(rows)}
     stale = []
     for name, content in outputs.items():
         path = folder / name

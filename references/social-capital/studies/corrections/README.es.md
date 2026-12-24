@@ -1,8 +1,8 @@
-# ¿Qué mide la cifra publicada?
+# Correcciones e interpretación de estimaciones
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guía de lecturas sobre capital social y redes](../../README.es.md)
+[← Medición e inferencia en redes sociales](../../README.es.md)
 
 Antes de citar una cifra, conviene identificar qué variables explican el resultado, de quién se mide el tiempo y qué grupos y ajustes definen la comparación.
 
@@ -36,8 +36,10 @@ Para las mujeres de Tecumseh la figura da 1,97. Restarlo de los extremos del ran
 
 ## Cómo repetir los cálculos
 
-Ejecuta en esta carpeta con Python 3.9 o posterior y Node.js 18 o posterior. [Python](check.py) compara sus resultados con [JavaScript](claims.mjs). Los tres conjuntos coincidieron con una tolerancia absoluta de 10⁻¹². Cada programa rechazó 10 entradas inválidas. No volvimos a estimar los modelos ni hicimos una revisión independiente.
+Ejecuta en esta carpeta con Python 3.9 o posterior y Node.js 18 o posterior. [Python](check.py) compara sus resultados con [JavaScript](claims.mjs). Los tres conjuntos coincidieron con una tolerancia absoluta de 10⁻¹². Cada programa rechazó 10 entradas inválidas. No se volvieron a estimar los modelos con los datos originales.
 
 ```sh
 python -B check.py
 ```
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Alcance de la revisión y participación de la IA](../../../../RESEARCH.md#es)

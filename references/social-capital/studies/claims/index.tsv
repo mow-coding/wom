@@ -1,0 +1,29 @@
+id	module	rule	unit	contrast	limit
+F02	../core	bridge	undirected dyad	tie strength, alternative paths and reach after edge removal	closure does not order mean overlap or identify diffusion probabilities
+F08	../core	constraint	person and job category	constraint at equal degree and two peer curves	no individual causal effect
+F20	../core	capital	mobilizable contacts	accessible amounts at equal degree	no aggregation rule attributed to the author
+R08	../core	homophily	candidate pool	change opportunities at fixed ties	no identified preference
+F06	theory	closure	parent dyad	open and closed intergenerational networks	neither sanctions nor educational outcomes measured
+R05	theory	support	tie by resource	provider given strong tie versus strong tie given provider	resource-specific association
+F10	theory	loan	potential transfer	willingness versus means and receipt	no inference from receipt back to prior capacity
+F11	theory	resources	job search	accessible and mobilized resources	status scale chosen for the example
+F12	theory	attainment	search channel	between-channel and within-channel contrasts	selection into channels
+F17	theory	dimensions	dyad	co-location and occupational difference	binary indicators for dimensions
+R13	theory	change	student and named friend	turnover versus behavior versus perception	informant reports alone cannot distinguish them
+R07	theory	exchange	ordered encounters	reciprocity versus withdrawal and censoring	no rule for all temporary ties
+R22	theory	perception	directed nomination	observed and reported ties under transposition	no inference of effects from marginal counts
+R03	theory	composition	personal network	alter heterogeneity versus difference from ego	one categorical attribute
+F15	networks	opportunities	pair and task	closing one opportunity leaves other domains open	no inference of intent
+C01	networks	support	observed covariate interval	turning point inside or outside support	no extrapolation or estimation
+C02	networks	billing	film credits	prior cast network versus outcome roster	billing order as a proxy
+C04	networks	retention	student by term	incoming ratings and first recorded interruption	censoring and later returns
+C05	networks	nominations	student pair by network layer	role-specific ranks and ties	no cross-layer equivalence assumed
+C06	networks	destinations	country pair	student volume versus number of origins	mobility does not measure knowledge transfer
+C07	networks	moves	migration record	boundary and gross versus net flows	observed filings only
+C09	health	nonmembers	population subgroup	bounds from aggregate margins	no subgroup point estimate
+C23	health	efficacy	neighbourhood and occasion	collective expectations versus actual response	no occasion is distinct from non-intervention
+C10	health	groups	group participation	weighting and classification threshold	one component only
+C12	health	cessation	social dyad	shared conditions versus influence	observational equivalence in two constructed worlds
+C16	health	ageing	person and wave	changing membership versus within-person change	constructed panel
+C15	health	roles	contact role by wave	role thresholds and diversity	illustrative trajectory
+C11	health	community	person within area	composition versus standardized contrast	no causal interpretation

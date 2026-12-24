@@ -56,16 +56,15 @@ function desmond() {
   const through = 6;
   const intervals = [[4, 6], [6, 7], [7, 8]].map(([start, stop]) =>
     start > through ? "compatible" : stop <= through ? "conflict" : "unknown");
-  const earlierStay = "A>B";
-  const request = "A>B";
-  const requestedStay = request.split(">").reverse().join(">");
-  const later = ["meet", "ask:A>B", "promise:B>A", "withdraw:B>A"];
-  const checks = [[], ["stay:B>A"], ["stay:A>B"]].map(extra => {
-    const stays = later.concat(extra).filter(x => x.startsWith("stay:")).map(x => x.slice(5));
-    return [stays.includes(earlierStay), stays.includes(requestedStay)];
-  });
-  return {example: {new_stays: checks[1].filter(Boolean).length,
-                    original_direction: Number(checks[1][0])},
+  // In the prior period A hosted B. Later events are fictional.
+  const later = ["transfer:expenses:A>B", "request:stay:A>B", "promise:stay:B>A", "withdraw:stay:B>A"];
+  const count = (events, types, direction) =>
+    events.filter(event => types.some(type => event === `transfer:${type}:${direction}`)).length;
+  const checks = [[], ["transfer:stay:B>A"], ["transfer:stay:A>B"]].map(extra =>
+    ["A>B","B>A"].map(d => count(later.concat(extra), ["stay"], d) > 0));
+  return {example: {original_direction_stays: count(later, ["stay"], "A>B"),
+                    original_direction_all_resources: count(later, ["stay","expenses"], "A>B"),
+                    new_stays_if_reciprocated: checks[1].filter(Boolean).length},
           fictional_intervals: intervals, stays_by_direction: checks};
 }
 
@@ -131,7 +130,11 @@ function worldview() {
   const shifted = total(a.map((v, i) => Math.max(0, v - b[i])));
   const maxAdjusted = 100 * (1 - (10000 - 6650) / (10000 - 5255));
   const adjustedPct = 100 * (a[0] + a[3] - byChance) / (base - byChance);
+  // Column-wise significance indicators across the four worldview terms.
+  const marked = [[1,0,1,0], [1,0,1,0], [1,1,0,0]];
   return {example: {adjusted_agreement_pct: adjustedPct,
+                    from_33_pct_changed: 100*(1 - .33*base/(base-byChance)),
+                    marked_contrasts: total(marked.map(total)),
                     volunteer_count_change_pct: 100*Math.expm1(-305/1000)},
           conditional_mass: [a, b], shifted, p2: second / base,
           max_adjusted_pct: Number(maxAdjusted.toFixed(6))};
@@ -140,8 +143,9 @@ function worldview() {
 // R22 - Selden and Goodie, article in press, pp. 6-8, 10, 14. Hypothetical direction swap.
 function direction() {
   // First letter: extraversion/openness. Second: relational/task leader.
-  // Last: incoming/outgoing. A zero codes no reported increase here.
-  const table = {ERI: 1, ERO: 0, ETI: 1, ETO: 0, ORI: -1, ORO: 1, OTI: -1};
+  // Last: incoming/outgoing. OTO is 8T on the ns line of Table 2, p. 6.
+  // Zero encodes a category for comparison, not a coefficient.
+  const table = {ERI: 1, ERO: 0, ETI: 1, ETO: 0, ORI: -1, ORO: 1, OTI: -1, OTO: 0};
   const text = {ERI: 0, ERO: 1, ETI: 0, ETO: 1, ORI: 1, ORO: -1, OTI: 1};
   const checks = [];
   for (const swap of [false, true]) {
@@ -157,6 +161,7 @@ function direction() {
     }
   }
   return {example: {matches_conflicts_unknown_after_swap: checks[2]},
+          source_out_openness_task: ({"-1": "-", 0: "ns", 1: "+"})[table.OTO] ?? "?",
           hypothetical_reversal_sign: checks};
 }
 

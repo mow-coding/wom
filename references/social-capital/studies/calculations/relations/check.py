@@ -59,6 +59,12 @@ def support():
 
 
 # R07 - Desmond, pp. 1316-1321. Fictional events. A stay is distinct from a promise.
+def resource_flows(events, resources, sender, recipient):
+    return sum(action == "transfer" and resource in resources and
+               (source, target) == (sender, recipient)
+               for action, resource, source, target in events)
+
+
 def desmond():
     # Fictional. A retrospective report refers to event time, not receipt time.
     # Last confirmed conversation was day 3. Claim covers days 4 through 6.
@@ -72,17 +78,21 @@ def desmond():
     states = [status(*span) for span in ((4, 6), (6, 7), (7, 8))]
     require(states, ["conflict", "unknown", "compatible"])
 
-    # A new request from A to B would require a B-to-A transfer.
-    initial = ("stay", "A", "B")
-    later = [("meet", "A", "B"), ("ask", "A", "B"),
-             ("promise", "B", "A"), ("withdraw", "B", "A")]
+    # A had hosted B. A later pays an expense for B. B agrees to host A
+    # but withdraws the commitment. A request or a promise is not a transfer.
+    later = [("transfer", "expenses", "A", "B"), ("request", "stay", "A", "B"),
+             ("promise", "stay", "B", "A"), ("withdraw", "stay", "B", "A")]
     outcomes = []
-    for extra in ([], [("stay", "B", "A")], [("stay", "A", "B")]):
-        record = later + extra
-        outcomes.append((initial in record, ("stay", "B", "A") in record))
+    for extra in ([], [("transfer", "stay", "B", "A")], [("transfer", "stay", "A", "B")]):
+        outcomes.append(tuple(resource_flows(later + extra, {"stay"}, u, v) > 0
+                              for u, v in [("A", "B"), ("B", "A")]))
     require(outcomes, [(False, False), (False, True), (True, False)])
-    stay = outcomes[1]
-    return {"example": {"new_stays": sum(stay), "original_direction": int(stay[0])},
+    specific = resource_flows(later, {"stay"}, "A", "B")
+    broad = resource_flows(later, {"stay", "expenses"}, "A", "B")
+    require((specific, broad), (0, 1))
+    return {"example": {"original_direction_stays": specific,
+                        "original_direction_all_resources": broad,
+                        "new_stays_if_reciprocated": sum(outcomes[1])},
             "fictional_intervals": states, "stays_by_direction": outcomes}
 
 
@@ -119,6 +129,12 @@ def homophily():
 
 
 # R13 - Vaisey and Lizardo, Table 1 and note 6. Model contrast and conditional agreement.
+def adjusted_agreement(observed, chance):
+    if not (0 <= observed <= 1 and 0 <= chance < 1):
+        raise ValueError("Expected probabilities with chance agreement below one")
+    return (observed - chance) / (1 - chance)
+
+
 def worldview():
     # Conditional reconstruction from published margins, not survey counts.
     p1, chance = Q(26 + 11, 100), Q(526, 1000)
@@ -142,11 +158,19 @@ def worldview():
     # Even the most favorable rounding cannot give 31.5% from 66 and 52.6.
     kappa_upper = (Q(665, 1000) - Q(5255, 10000))/(1 - Q(5255, 10000))
     require(kappa_upper < Q(315, 1000), True)
-    adjusted = (Q(66, 100) - chance) / (1 - chance)
+    adjusted = adjusted_agreement(Q(66, 100), chance)
+    alternative = adjusted_agreement(1 - Q(33, 100), chance)
+    require(round(float(100 * alternative), 1), 30.4)
+    # Table 1, p. 1606. Model columns for substance use, trouble, volunteering.
+    # Count printed significance marks across the four non-reference rows.
+    marked = [(1, 1, 1), (0, 0, 1), (1, 1, 0), (0, 0, 0)]
+    require((sum(map(sum, marked)), sum(marked[-1])), (6, 0))
     change = 100 * (exp(-.305) - 1)
     require(round(float(100 * adjusted), 2), 28.27)
     require(round(change, 1), -26.3)
     return {"example": {"adjusted_agreement_pct": 100 * adjusted,
+                        "from_33_pct_changed": 100 * alternative,
+                        "marked_contrasts": sum(map(sum, marked)),
                         "volunteer_count_change_pct": change},
             "conditional_mass": [a, b], "shifted": moved, "p2": p2,
             "max_adjusted_pct": round(kappa_upper*100, 6)}
@@ -154,11 +178,22 @@ def worldview():
 
 # R22 - Selden and Goodie, article in press, pp. 6-8, 10, 14. Hypothetical direction swap.
 def direction():
-    # Incoming, outgoing for relational/task leadership by trait. '?' marks
-    # an unverified cell. 'ns' pools two descriptions, not a zero coefficient.
-    # R23's abstract supports positive incoming signs, not an outgoing sign.
-    table = [("+", "ns"), ("+", "ns"), ("-", "+"), ("-", "?")]
+    # Table 2 p. 6 and note c p. 7. Out-degree / openness / 8T is ns.
+    # Only the prose lacks that outgoing cell. For the comparison 'ns' groups
+    # non-significance and no support for an increase. It is not a zero effect.
+    table = [("+", "ns"), ("+", "ns"), ("-", "+"), ("-", "ns")]
     prose = [("ns", "+"), ("ns", "+"), ("+", "-"), ("+", "?")]
+    checks = compare_directions(table, prose)
+    require(checks, {(False, False): (0, 7, 0), (False, True): (3, 4, 0),
+                     (True, False): (6, 1, 0), (True, True): (2, 5, 0)})
+    return {"example": {"matches_conflicts_unknown_after_swap": checks[True, False]},
+            "source_out_openness_task": table[-1][1],
+            "hypothetical_reversal_sign": list(checks.values())}
+
+
+def compare_directions(table, prose):
+    if len(table) != len(prose) or any(len(r) != 2 for seq in (table, prose) for r in seq):
+        raise ValueError("Expected aligned pairs of incoming and outgoing entries")
     flipped = {"+": "-", "-": "+", "ns": "ns", "?": "?"}
     checks = {}
     for reverse, invert in product((False, True), repeat=2):
@@ -170,10 +205,7 @@ def direction():
                 if y != "?":
                     counts["unknown" if x == "?" else "match" if x == y else "conflict"] += 1
         checks[reverse, invert] = tuple(counts[k] for k in ("match", "conflict", "unknown"))
-    require(checks, {(False, False): (0, 7, 0), (False, True): (3, 4, 0),
-                     (True, False): (6, 0, 1), (True, True): (2, 4, 1)})
-    return {"example": {"matches_conflicts_unknown_after_swap": checks[True, False]},
-            "hypothetical_reversal_sign": list(checks.values())}
+    return checks
 
 
 # R03 - Brashears et al., pp. 367-369, 375. Published weights applied to synthetic lists.

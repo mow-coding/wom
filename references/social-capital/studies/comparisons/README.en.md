@@ -1,8 +1,8 @@
-# Different paths to the same observation
+# Processes compatible with the same observations
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guide to social capital and network research](../../README.en.md)
+[← Measurement and inference in social networks](../../README.en.md)
 
 We invented these examples to test how conclusions depend on assumptions.
 
@@ -22,7 +22,9 @@ The abstract studies ties and perceived team psychological safety. Suppose frien
 
 ## [R29](../../CATALOGUE.md#r29)
 
-Following the section on intrahousehold income distribution, pair each income unit with each other unit. Units need not be individuals. Average the unit’s shares of each pair’s combined income. Square the distance of that average from 0.5 and average across units. Incomes of 10, 20 and 40 give about 0.03630, as does doubling every income. For 0, 0 and 10 we leave the index undefined because of 0/0. These shares cannot establish an exchange of housing for care.
+An income unit may include several people. For each unit, take the mean of its share of combined income across pairings with every other unit. Square the difference between that mean and 0.5, then average across units to obtain Q. The authors explicitly assign Q = 0.25 when one unit earns all the income (section on intrahousehold income distribution).
+
+**Hypothetical case** · Q is about 0.03630 for incomes of (10, 20, 40) and remains the same if all incomes double. For (0, 0, 10), Q = 0.25. If any income is positive, a unit with no income has a mean share of 0 whether we omit pairs that yield 0/0 or assign both units a share of 0 in those pairs. We leave Q undefined when all incomes are 0. The index alone cannot establish whether care was exchanged for housing.
 
 <a name="r30"></a>
 
@@ -37,3 +39,5 @@ Compare both implementations against the same expectations. Run in this folder.
 ```sh
 python -B check.py
 ```
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Review scope and AI contributions](../../../../RESEARCH.md#en)

@@ -1,8 +1,8 @@
-# O que o número publicado mede?
+# Correções e interpretação das estimativas
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guia de leituras sobre capital social e redes](../../README.pt-BR.md)
+[← Mensuração e inferência em redes sociais](../../README.pt-BR.md)
 
 Antes de citar um número, confira quais variáveis explicam o resultado, de quem se mede o tempo e quais grupos e ajustes definem a comparação.
 
@@ -36,8 +36,10 @@ Para as mulheres de Tecumseh a figura dá 1,97. Subtrair esse valor dos extremos
 
 ## Como repetir os cálculos
 
-Execute nesta pasta com Python 3.9 ou superior e Node.js 18 ou superior. [Python](check.py) compara seus resultados com os do [JavaScript](claims.mjs). Os três conjuntos coincidiram com tolerância absoluta de 10⁻¹². Cada programa rejeitou 10 entradas inválidas. Não estimamos os modelos novamente nem fizemos revisão independente.
+Execute nesta pasta com Python 3.9 ou superior e Node.js 18 ou superior. [Python](check.py) compara seus resultados com os do [JavaScript](claims.mjs). Os três conjuntos coincidiram com tolerância absoluta de 10⁻¹². Cada programa rejeitou 10 entradas inválidas. Os modelos não foram reestimados com os dados originais.
 
 ```sh
 python -B check.py
 ```
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Escopo da revisão e participação da IA](../../../../RESEARCH.md#pt-br)

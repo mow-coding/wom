@@ -17,7 +17,7 @@ function surveys() {
   // No fixed frame limiting overlap between the samples.
   return {example: {printed_gap: Math.max(...first)-Math.min(...first),
                     intervention_rates: rates},
-          size_ratios: first.map(n => later/n), possible_overlap: [0, Math.min(...first, later)]};
+          source_sizes: [...first, later], size_ratios: first.map(n => later/n), possible_overlap: [0, Math.min(...first, later)]};
 }
 
 // C10 - Kim et al., Table 5. Published coefficients. Assumed estimator correlations.
@@ -31,18 +31,48 @@ function contrast() {
 }
 
 // C12 - Christakis and Fowler, Figure 4. Reverse the reference under a relative-change reading.
+function reversedChange(remaining) {
+  if (!Number.isFinite(remaining) || remaining <= 0)
+    throw new RangeError("Reversal requires a positive denominator");
+  return (100 / remaining - 1) * 100;
+}
+
 function swapBase() {
-  const remaining = [[67,59,73],[15,-35,50]].map(row => row.map(d => 100-d));
-  const reversed = remaining.map(row => row.map(end => (100/end - 1)*100));
+  const data = [[67,59,73],[15,-35,50]];
+  const remaining = data.map(row => row.map(d => 100-d));
+  const reversed = remaining.map(row => row.map(reversedChange));
+  let rejected = false;
+  try { reversedChange(0); }
+  catch (err) { rejected = err instanceof RangeError; }
+  if (!rejected || reversedChange(100) !== 0 || reversedChange(200) !== -50)
+    throw new Error("Bad reversal boundary");
   return {example: {remaining: remaining[0][0], reverse_pct: reversed[0][0]},
-          reversed_endpoints: reversed};
+          source_spouse_pct: data[0], reversed_endpoints: reversed};
 }
 
 // C16 - Kim and Lee, Table 2. Published coefficients and hypothetical panel membership.
+function sumBounds(change, seA, seB) {
+  if (![change, seA, seB].every(Number.isFinite) || Math.min(seA, seB) < 0)
+    throw new RangeError("Finite estimate and nonnegative standard errors required");
+  const se = [-1, 1].map(rho =>
+    Math.sqrt(Math.max(0, seA**2 + seB**2 + 2 * rho * seA * seB)));
+  return [se, se[0] === 0 ? null : Math.abs(change) / se[0]];
+}
+
 function panel() {
   const n = 3642, b = 2816, a = 9746 - 2*n;
   const worlds = [Math.min(a,b), Math.max(0,a+b-n)].map(x => [x,a-x,b-x]);
-  return {example: {within_group_change: (4819-4440)/10000}, synthetic_overlap: worlds};
+  const change = 4819-4440;
+  const [limits, cap] = sumBounds(change, 560, 859);
+  const [, rounding_cap] = sumBounds(change + 1, 560.5, 858.5);
+  let rejected = false;
+  try { sumBounds(1, 0, -1); }
+  catch (err) { rejected = err instanceof RangeError; }
+  if (!rejected || sumBounds(1, 1, 1)[1] !== null)
+    throw new Error("Bad SE boundary");
+  return {example: {within_group_change: change/10000, reference_contrast: (3596+change)/10000,
+                    se_bounds: limits.map(x => x/10000), maximum_abs_z: cap},
+          rounding_cap, synthetic_overlap: worlds};
 }
 
 // C15 - Network diversity, pp. 9-10, 15-16. Reported cutoffs, hypothetical contacts and scores.

@@ -16,6 +16,10 @@ PATTERNS = {
 
 
 def classify(groups):
+    if len(groups) != 3:
+        raise ValueError("Expected a sender, a broker and a receiver")
+    if None in groups:
+        return "unknown"
     labels = {}
     pattern = "".join(str(labels.setdefault(x, len(labels))) for x in groups)
     return PATTERNS[pattern]
@@ -23,8 +27,8 @@ def classify(groups):
 
 def check():
     expected = {}
-    for triple in product("XYZ", repeat=3):
-        expected["F15", "".join(triple)] = classify(triple)
+    for triple in product(("X", "Y", "Z", None), repeat=3):
+        expected["F15", "".join(x if x is not None else "?" for x in triple)] = classify(triple)
 
     # F17. The same two pairs satisfy both conditions.
     pairs = [(("East", "cook"), ("East", "driver")),
@@ -32,6 +36,10 @@ def check():
              (("West", "driver"), ("East", "driver"))]
     expected["F17", "same_area"] = sum(a[0] == b[0] for a, b in pairs) / len(pairs)
     expected["F17", "different_job"] = sum(a[1] != b[1] for a, b in pairs) / len(pairs)
+
+    expected["F17", "both"] = sum(
+        a[0] == b[0] and a[1] != b[1] for a, b in pairs
+    ) / len(pairs)
 
     # R22. Rows name people, columns receive nominations. Order: M, A, B, C.
     nominations = [[0, 1, 1, 0], [0, 0, 0, 0], [0, 0, 0, 0], [1, 0, 0, 0]]
@@ -50,10 +58,16 @@ def check():
     if len(rows) != len(actual) or actual != expected:
         raise ValueError("Different or duplicate results in Python and SQLite")
     role_counts = Counter(v for (topic, _), v in actual.items() if topic == "F15")
-    if role_counts != {v: 3 if k == "000" else 6 for k, v in PATTERNS.items()}:
-        raise ValueError("Check the 27 group assignments")
+    examples = {"XXX": "coordinator", "XXY": "representative", "XYX": "itinerant",
+                "XYY": "gatekeeper", "XYZ": "liaison", "?XX": "unknown",
+                "X?Y": "unknown", "XX?": "unknown", "???": "unknown"}
+    if any(actual["F15", key] != value for key, value in examples.items()):
+        raise ValueError("Unexpected brokerage role")
+    if role_counts != {"coordinator": 3, "representative": 6, "itinerant": 6,
+                        "gatekeeper": 6, "liaison": 6, "unknown": 37}:
+        raise ValueError("Check all assignments, including missing affiliations")
     small = {k: v for k, v in actual.items() if k[0] != "F15"}
-    if small != {("F17", "same_area"): 2/3, ("F17", "different_job"): 2/3, ("R22", "M.in"): 1,
+    if small != {("F17", "both"): 2/3, ("F17", "same_area"): 2/3, ("F17", "different_job"): 2/3, ("R22", "M.in"): 1,
                  ("R22", "M.out"): 2, ("C23", "survey"): 50}:
         raise ValueError("Unexpected category, direction or sample comparison")
     print(f"{len(actual)} results agree across Python and SQLite")

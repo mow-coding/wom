@@ -1,11 +1,12 @@
 -- SPDX-License-Identifier: Apache-2.0
 -- The first three inputs are fictional. The last consists of published counts.
 -- Open triad: sender -> broker -> receiver. One group per person.
-WITH label(g) AS (VALUES ('X'), ('Y'), ('Z')),
+WITH label(g) AS (VALUES ('X'), ('Y'), ('Z'), (NULL)),
 triples(a,b,c) AS (SELECT x.g,y.g,z.g FROM label x, label y, label z),
 roles AS (
-    SELECT a||b||c AS pattern,
-           CASE WHEN a=b AND b=c THEN 'coordinator'
+    SELECT coalesce(a,'?')||coalesce(b,'?')||coalesce(c,'?') AS pattern,
+           CASE WHEN a IS NULL OR b IS NULL OR c IS NULL THEN 'unknown'
+                WHEN a=b AND b=c THEN 'coordinator'
                 WHEN a=b THEN 'representative'
                 WHEN b=c THEN 'gatekeeper'
                 WHEN a=c THEN 'itinerant'
@@ -27,6 +28,7 @@ counts(place,claim,n) AS (
 SELECT 'F15' AS topic, pattern AS item, role AS result FROM roles
 UNION ALL SELECT 'F17','same_area', AVG(area1=area2) FROM pairs
 UNION ALL SELECT 'F17','different_job', AVG(job1<>job2) FROM pairs
+UNION ALL SELECT 'F17','both', AVG(area1=area2 AND job1<>job2) FROM pairs
 UNION ALL SELECT 'R22','M.in', COUNT(*) FROM votes WHERE dst='M'
 UNION ALL SELECT 'R22','M.out', COUNT(*) FROM votes WHERE src='M'
 UNION ALL SELECT 'C23',claim, MAX(n)-MIN(n) FROM counts

@@ -1,8 +1,8 @@
-# Can a network identify the person who tried to settle a dispute?
+# Reported attempts to mediate and betweenness centrality
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-A and B disagree. Both know C. Imagine that A and B also know each other, and C helps them talk. In this triangle C’s **betweenness centrality is zero**. C can still be reported as having tried to mediate.
+A, B and C all know one another. In this three-person network, C’s betweenness centrality is zero. When a dispute arose between A and B, C reportedly tried to help them reach an agreement on their own. Whether they reached an agreement is unknown.
 
 This is a constructed example. We test one proposed rule for interpreting a number. We have no observations about the prevalence or success of mediation.
 

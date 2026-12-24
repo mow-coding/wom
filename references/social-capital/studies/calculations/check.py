@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Run all four suites with Python and Node.js. No network or packages required."""
 from fractions import Fraction
+import csv
 import json
 from math import isclose, isfinite
 from pathlib import Path
@@ -36,6 +37,47 @@ def compare(a, b, path):
     return 1
 
 
+
+# These values are a small, deliberately separate body of source evidence.
+# A changed transcription must be reconciled before updating the expected result.
+def reference_values():
+    required = {
+        "F06": {"logit_intercept", "move_coefficient"},
+        "R22": {"source_out_openness_task"},
+        "C04": {"source_counts", "example.reported_pct"},
+        "C23": {"source_sizes"},
+        "C12": {"source_spouse_pct"},
+    }
+    evidence = {}
+    with (ROOT / "source-values.tsv").open(encoding="utf-8", newline="") as stream:
+        rows = csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE)
+        if rows.fieldnames != "id key edition locator codex claude".split():
+            raise ValueError("Changed source schema")
+        for row in rows:
+            ref, key = row["id"], row["key"]
+            if None in row or not all(row.values()) or key in evidence.get(ref, {}):
+                raise ValueError(f"Incomplete or duplicate reading for {ref} {key}")
+            path = f"source {ref}.{key} ({row['locator']})"
+            first, second = json.loads(row["codex"]), json.loads(row["claude"])
+            compare(first, second, path)
+            evidence.setdefault(ref, {})[key] = first
+    if {ref: set(group) for ref, group in evidence.items()} != required:
+        raise ValueError("Missing or unexpected source fields")
+    return evidence
+
+
+def check_evidence(ref, result, evidence):
+    for key, expected in evidence.get(ref, {}).items():
+        actual = result
+        for component in key.split("."):
+            actual = actual[component]
+        try:
+            compare(actual, expected, key)
+        except ValueError as exc:
+            raise ValueError(f"Source mismatch {ref}.{key}: got {actual!r}, "
+                             f"expected {expected!r} from source-values.tsv") from exc
+
+
 def run_group(group, checks):
     if not __debug__:
         raise SystemExit("Run without Python -O so expectations remain enabled.")
@@ -46,10 +88,13 @@ def run_group(group, checks):
         raise SystemExit("Node.js is required. Check that node is on PATH.") from exc
     if list(checks) != GROUPS[group] or list(js) != GROUPS[group]:
         raise ValueError(f"{group}: missing, extra or out-of-order reference IDs")
+    evidence = reference_values()
     count = 0
     for ref, calculate in checks.items():
         py = calculate()
         count += compare(py, js[ref], ref)
+        # The two outputs now agree. Check their interpretation separately.
+        check_evidence(ref, py, evidence)
         # Display the result used by the guide. Additional scenarios are checked too.
         result = json.dumps(py["example"], default=float, allow_nan=False, separators=(",", ":"))
         print(ref, "OK", result)
@@ -66,3 +111,4 @@ if __name__ == "__main__":
         module = run_path(str(ROOT / name / "check.py"))
         total += run_group(name, module["CLAIMS"])
     print(f"PASS: {len(ids)} works in {len(GROUPS)} groups. {total} scalar comparisons.")
+    print("Cross-language comparisons only. Source checks cover 7 fields in 5 works.")

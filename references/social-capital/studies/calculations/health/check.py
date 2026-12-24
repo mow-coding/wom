@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Compare selected aggregates and fictional scenarios. No original model is refitted."""
 from fractions import Fraction as Q
-from math import exp, log, sqrt
+from math import exp, isfinite, log, sqrt
 
 
 # C09 - Kawachi and Berkman, Table 8-2. Compare C21 Table 3 and C22 Table 5.
@@ -35,7 +35,7 @@ def neighborhood():
     rates = [0/n if n else None for n in (0, 4)]
     assert rates == [None, 0]
     return {"example": {"printed_gap": gap, "intervention_rates": rates},
-            "size_ratios": ratios, "possible_overlap": overlaps}
+            "source_sizes": [*first, second], "size_ratios": ratios, "possible_overlap": overlaps}
 
 
 # C10 - Kim et al., Table 5. Published coefficients. Assumed estimator correlations.
@@ -51,21 +51,56 @@ def contrast():
 
 
 # C12 - Christakis and Fowler, Figure 4. Reverse the reference under a relative-change reading.
+def reversed_change(reduction_pct):
+    """Percent change back to the original reference, given a relative reduction."""
+    if not isfinite(reduction_pct) or reduction_pct >= 100:
+        raise ValueError("Reversal requires a positive denominator")
+    return 100 * Q(reduction_pct) / (100 - Q(reduction_pct))
+
+
 def smoking():
     # Reported reductions and endpoints, spouse and one nomination direction.
     # Swap comparison groups, without reversing the social tie.
     data = ((67, 59, 73), (15, -35, 50))
-    increases = [[Q(100*x, 100-x) for x in row] for row in data]
+    increases = [[reversed_change(x) for x in row] for row in data]
+    assert reversed_change(0) == 0 and reversed_change(-100) == -50
+    try:
+        reversed_change(100)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Reversal from zero must be rejected")
     assert round(float(increases[0][0]), 2) == 203.03 and increases[1][-1] == 100
     return {"example": {"remaining": 100-data[0][0], "reverse_pct": increases[0][0]},
-            "reversed_endpoints": increases}
+            "source_spouse_pct": data[0], "reversed_endpoints": increases}
 
 
 # C16 - Kim and Lee, Table 2. Published coefficients and hypothetical panel membership.
+def sum_bounds(change, se_a, se_b):
+    """SE limits for a coefficient sum. A zero lower bound gives no finite z cap."""
+    if not all(map(isfinite, (change, se_a, se_b))) or min(se_a, se_b) < 0:
+        raise ValueError("Finite estimate and nonnegative standard errors required")
+    lo, hi = abs(se_a - se_b), se_a + se_b
+    return [lo, hi], abs(change) / lo if lo else None
+
+
 def panel():
     # The older group's within-group contrast combines time and interaction.
     change = Q(".4819") + Q("-.4440")
-    assert change == Q(".0379")
+    reference = Q(".3596") + change
+    limits, cap = sum_bounds(change, Q(".0560"), Q(".0859"))
+    assert change == Q(".0379") and reference == Q(".3975")
+    assert limits == [Q(".0299"), Q(".1419")] and cap == Q(379, 299) < Q("1.27")
+    # Rounding each printed coefficient and SE to four decimals cannot reach 1.96.
+    _, rounded_cap = sum_bounds(change + Q(".0001"), Q(".05605"), Q(".08585"))
+    assert rounded_cap == Q(190, 149) < Q("1.96")
+    assert sum_bounds(1, 1, 1) == ([0, 2], None)
+    try:
+        sum_bounds(1, 0, -1)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Negative standard error accepted")
     # Synthetic four-wave allocations with the same totals at every wave.
     population = set(range(3642))
     last = set(range(2816))
@@ -76,7 +111,9 @@ def panel():
         assert [sum(map(len, waves[:3])), len(last), len(set.union(*waves))] == [9746, 2816, 3642]
         worlds.append([len(third & last), len(third-last), len(last-third)])
     assert worlds == [[2462, 0, 354], [1636, 826, 1180]]
-    return {"example": {"within_group_change": change}, "synthetic_overlap": worlds}
+    return {"example": {"within_group_change": change, "reference_contrast": reference,
+                        "se_bounds": limits, "maximum_abs_z": cap},
+            "rounding_cap": rounded_cap, "synthetic_overlap": worlds}
 
 
 # C15 - Network diversity, pp. 9-10, 15-16. Reported cutoffs, hypothetical contacts and scores.

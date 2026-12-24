@@ -1,8 +1,8 @@
-# 報告された数値は何を測っているのか
+# 訂正と数値の解釈
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← 社会関係資本とネットワークの文献案内](../../README.ja.md)
+[← 社会ネットワークの測定と推論](../../README.ja.md)
 
 どの変数で結果を説明したか、誰の時間を測ったか、どの集団を何について調整して比べたかで、引用できる範囲が変わる。
 
@@ -36,8 +36,10 @@ Tecumsehの女性は図では1.97だ。本文の範囲1.5–2.0から引くと�
 
 ## 計算してみる
 
-このフォルダでPython 3.9以上とNode.js 18以上を使う。[Python](check.py)が[JavaScript](claims.mjs)の結果と照合する。三組とも絶対誤差10⁻¹²以内で一致し、両方が不正な入力を各10件拒否した。元データからの再推定や独立した検討は行っていない。
+このフォルダでPython 3.9以上とNode.js 18以上を使う。[Python](check.py)が[JavaScript](claims.mjs)の結果と照合する。三組とも絶対誤差10⁻¹²以内で一致し、両方が不正な入力を各10件拒否した。元データによるモデルの再推定は行っていない。
 
 ```sh
 python -B check.py
 ```
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · 版ごとの検証範囲とAIの担当](../../../../RESEARCH.md#ja)

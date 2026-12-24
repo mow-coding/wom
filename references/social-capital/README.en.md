@@ -1,12 +1,37 @@
-# Social capital and networks
+# Measurement and inference in social networks
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-**One of my four friends ranks above the population median for socioeconomic status. How much contact do I have across class lines?** The same list of friends looks different once we know whom I could have met.
+This collection examines when observed ties can indicate social resources, brokerage opportunities or contact between groups. The examples distinguish claims in the literature from assumptions added for computation.
 
 [128 works and 3 correction notices](CATALOGUE.md) · [RIS for reference managers](references.ris) · [Back to wom](../../README.en.md)
 
-## How do we count social capital?
+## [Arguments and executable counterexamples](studies/claims/README.en.md)
+
+[Tie strength, constraint, mobilizable resources and homophily](studies/core/README.en.md) compares central claims in four works. If half of one’s friends are in the same group, a baseline of 25% or 75% among eligible contacts yields a gap of +25 or −25 percentage points.
+
+[Editions and review coverage](studies/review-05.tsv) · [Review scope and AI contributions](studies/claims/README.en.md#coverage)
+
+Of 28 core works selected from the catalogue, 19 were compared with source passages or other editions by Claude for revision 05. Source comparison is pending for 9. Judgement was also deferred on 4 of 11 additional examples. Revision 06 awaits a new review.
+
+Cross-language agreement and transcription accuracy are checked separately. Seven fields from 5 works are compared against two sets of readings. Three tests introduce the same error in both implementations.
+
+[TSV](studies/calculations/source-values.tsv) · [Python](studies/calculations/check.py) · [JavaScript](studies/core/rules.mjs) · [SQLite](studies/core/homophily.sql)
+
+```sh
+python -B references/social-capital/studies/core/check.py
+python -B references/social-capital/studies/calculations/test_mutations.py
+```
+
+R08 has a Rust implementation to compare input types and precision. The optional test requires a Rust compiler supporting the 2021 edition and a linker.
+
+[Rust](studies/ports/homophily.rs) · [R08](studies/core/README.en.md#r08) · [JSON](studies/core/cases.json)
+
+```sh
+python -B references/social-capital/studies/ports/check.py
+```
+
+## Units and evidence
 
 Several contacts can pass on the same job opening. A list can keep its length even if every name changes. We count people, ties and resources separately and specify the time of observation.
 
@@ -32,7 +57,7 @@ python -B references/social-capital/studies/comparisons/check.py
 | Who could have helped me find work, and who actually did? | [Resources, brokerage and circular explanations](concepts.md#en) |
 | How often do strong ties provide support? How much support comes from strong ties? | [Denominators, friendship choices and change](measurement.md#en) |
 | How do we check group membership, nomination direction and sample size? | [Four ways to read a relationship](readings.md#en) |
-| If the form allows only one name, how do we record other ties? | [Survey questions, nomination limits and missing data](questions.md#en) · [Advice survey](../../README.en.md) |
+| If the form allows only one name, how do we record other ties? | [Survey questions, nomination limits and missing data](questions.md#en) · [Advice survey](../../examples/01-advice/README.en.md) |
 | Can we subtract two rankings of moves in Seoul row by row? | [Units of analysis in cities, social roles and health](context.md#en) |
 | Can someone be a source of both help and stress? | [Interviews, network maps and context](interpretation.md#en) |
 | Did the choice of the first recipients change behavior across a village? | [Field experiments, spillovers and corrections](trials.md#en) |
@@ -96,4 +121,4 @@ python references/social-capital/twins.py
 
 After editing the source tables, run the [builder](build.py) without `--check`. It cannot establish whether a paper’s conclusions hold or external links currently resolve.
 
-The researcher chose the topic and publication scope. OpenAI Codex selected and checked sources, designed and implemented the examples, translated the guide and ran self-checks. Independent review by Claude or external researchers is pending. [Research log and AI settings](../../RESEARCH.md#en)
+The researcher defined the topic and scope. The lead OpenAI Codex session and three supporting sessions all used `gpt-6.3-astra` with reasoning effort set to `ultra`. They shared responsibility for selecting studies, checking claims against sources, designing examples, writing code, translating the text and checking their own work. At the time of the initial release of 05, independent reviews by Claude and by external researchers were still pending. [Research log and AI settings](../../RESEARCH.md#en)

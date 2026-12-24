@@ -1,8 +1,8 @@
-# Dá para saber pela rede quem tentou mediar um conflito?
+# Relatos de tentativas de mediação e centralidade de intermediação
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-A e B estão em desacordo. As duas pessoas conhecem C. Imagine que A e B também se conheçam e que C ajude as duas a conversar. Nesse triângulo, **a centralidade de intermediação de C é zero**. Ainda assim, alguém pode relatar que C tentou mediar o conflito.
+A, B e C se conhecem entre si. Nessa rede de três pessoas, a centralidade de intermediação de C é zero. Segundo o relato, quando surgiu um conflito entre A e B, C tentou ajudar as duas partes a chegar a um acordo por conta própria. Não se sabe se houve acordo.
 
 O exemplo é fictício. Vamos testar uma regra que propomos para interpretar um número. Não temos dados observados sobre a frequência das tentativas de mediação nem sobre o sucesso delas.
 

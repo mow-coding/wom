@@ -1,10 +1,12 @@
-# How can we measure social capital and networks?
+# Measuring social capital and social networks
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guide to social capital and network research](../../README.en.md)
+[← Research on social networks](../../README.en.md)
 
 If two contacts tell you about the same job opening, you have two sources and one opening. The answer depends on what you count. These questions draw on selected passages. We distinguish published figures from our hypothetical examples. Connections between works are our comparisons unless otherwise indicated.
+
+[Core propositions and counterexamples](../core/README.en.md) · F02, F08, F20, R08
 
 <a name="f02"></a>
 
@@ -12,15 +14,15 @@ If two contacts tell you about the same job opening, you have two sources and on
 
 Granovetter (1973) · *The Strength of Weak Ties* · pp. 1361–1365, 1371–1372
 
-When close friends share acquaintances, a person you rarely see may bring information from another circle. In the job study, 54 people reported how often they saw their source. The question about the length of the information chain had 64 responses. Of those answering the frequency question, 27.8% saw their source at most 1 time a year. That would be 15 people under unweighted, rounded percentages.
+When close friends share acquaintances, a person you rarely see may bring information from another circle. In the job study, 54 people reported how often they saw their source. The question about the length of the information chain had 64 responses. Of those answering the frequency question, 27.8% saw their source at most 1 time a year. That would be 15 people under unweighted, rounded percentages. The most frequent answer was “occasionally” (55.6%).
 
-**Successful routes alone cannot tell us the success rate per contact.** We need opportunities, failed attempts and linked answers to both questions. A former colleague may still be trusted despite infrequent meetings. The abstract of [N05](../../CATALOGUE.md#n05), an experiment varying recommendations at random, distinguishes mutual contacts from interaction intensity.
+**Successful routes alone cannot tell us the success rate per contact.** We need opportunities, failed attempts and linked answers to both questions. A former colleague may still be trusted despite infrequent meetings. The abstract of [N05](../../CATALOGUE.md#n05), an experiment varying recommendations at random, distinguishes mutual contacts from interaction intensity. Granovetter himself notes the lack of baseline data on acquaintanceship networks (p. 1372, note 18). Weighting all contacts equally and weighting them by time spent together yield different predictions.
 
 <a name="f20"></a>
 
 ## [F20](../../CATALOGUE.md#f20) · Does knowing more people mean having more resources?
 
-Pierre Bourdieu (1986) · *The Forms of Capital* · Translated by Richard Nice. In J. G. Richardson (ed.), *Handbook of Theory and Research for the Sociology of Education*, Greenwood Press, pp. 241–258 · Examined pp. 248–250, 252–253
+Pierre Bourdieu (1986) · *The Forms of Capital* · Translated by Richard Nice. In J. G. Richardson (ed.), *Handbook of Theory and Research for the Sociology of Education*, Greenwood Press, pp. 241–258 · For this check we used pp. 21–22 in the 2004 reprint in S. J. Ball (ed.), *The RoutledgeFalmer Reader in Sociology of Education*. The corresponding pages in the first edition have not been rechecked.
 
 Durable ties of mutual acquaintance and recognition may open access to resources held by group members. Maintaining ties takes time. Suppose 2 contacts share the same opening. That gives a job seeker 1 opportunity, versus 2 if the vacancies differ. A second recommendation for the same job might still add credibility.
 
@@ -32,7 +34,7 @@ Durable ties of mutual acquaintance and recognition may open access to resources
 
 Coleman (1988) · *Social Capital in the Creation of Human Capital* · pp. S106–S107, S111–S115, S119
 
-Parents of friends can coordinate supervision if they stay in touch. Moving home and changing schools might interrupt this. For 0, 1 and 2 school changes due to moves since grade 5, predicted dropout rates were 11.8%, 16.7% and 23.1%. The increases were 4.9 and 6.4 percentage points.
+When children are friends, their parents may stay in touch and coordinate supervision. Changing schools after a move may reduce opportunities to do so. For the US public high school sample, the logistic regression model predicted dropout rates of 11.8%, 16.7% and 23.1% for 0, 1 and 2 changes of school due to residential moves since grade 5. The increases were 4.9 and 6.4 percentage points.
 
 **Transfer counts leave contact between parents unobserved.** A student could face a different curriculum even if parents stayed in touch. We need measures of contact and cooperation before and after the move. Distinguishing kinds of help as in [R05](../../CATALOGUE.md#r05) would narrow down what changed.
 
@@ -54,7 +56,7 @@ Burt (1997) · *The Contingent Value of Social Capital* · pp. 341–342, 347–
 
 Linking groups with distinct information sources may help managers coordinate where they have discretion. Both people in Figure 1 have 5 direct contacts. Their constraint scores, reflecting concentration in direct and indirect ties, are 20.0 and 53.6. Among manufacturing managers, higher constraint was associated with a smaller lead over the expected age at promotion. Promotion itself could reshape ties.
 
-**We need ties measured before promotion and the original fitted equation.** Curve C in Figure 6 (p. 358) uses −0.78, while the calculation on p. 359 uses −0.76. We checked both against the two values on p. 361. For a separate group, the curve `8.40 × N^b` with b = −0.76 gives predicted correlation magnitudes of about 0.75 and 0.12 at job group sizes N of 24 and 276. The alternative −0.78 fails the same rounding check. The abstract of [N40](../../CATALOGUE.md#n40) relates constraint to physicians’ self-reported practice, a different outcome.
+**We need ties measured before promotion and the original fitted equation.** Curve C in Figure 6 (p. 358) uses −0.78, while the calculation on p. 359 uses −0.76. We checked both against the two values on p. 361. For a separate group, the curve `8.40 × N^b` with b = −0.76 gives predicted correlation magnitudes of about 0.75 and 0.12 at job group sizes N of 24 and 276. The alternative −0.78 fails the same rounding check. The abstract of [N40](../../CATALOGUE.md#n40) relates constraint to physicians’ self-reported practice, a different outcome. At N = 50, 100, 150 and 200, the heights of curve C read from the axes of Figure 6 were all closer to the predictions for −0.76. A misprint in the exponent is plausible. Readings from the graph cannot establish the original estimate.
 
 <a name="f10"></a>
 
@@ -70,11 +72,11 @@ A cooperative group may help insiders while limiting entry. Suppose it approves 
 
 ## [F11](../../CATALOGUE.md#f11) · Does reporting results for two propositions imply support for both?
 
-Lin (1999) · *Social Networks and Status Attainment* · pp. 471–474, 481–483
+Lin (1999) · *Social Networks and Status Attainment* · pp. 471–474, 479, 481–483, 487
 
-Only some resources accessible before a job search are used. Starting position and tie strength may each shape which resources a person can reach. Of the 31 rows in Table 1 of this review, 8 report results for both propositions.
+Job seekers mobilize a subset of the resources they can access. Of the 31 rows in Table 1 (p. 474), 8 report both position and tie effects. Of these, 3 support both propositions unconditionally and 5 do so if conditional findings count. If we knew only the subtotals by model and the number of joint reports, the possible counts would be 1–3 and 3–6, respectively.
 
-**Joint reporting leaves joint support uncertain.** Holding the subtotals and overlap within each model family fixed, alternative pairings yield 1–3 rows supporting both without qualification, or 3–6 if qualified support counts. We need the row-level matches for the actual count. Adding the table in [F12](../../CATALOGUE.md#f12) could count the same survey again.
+**Sensitivity to coding.** Row 23, an East German position-generator study attributed to Volker and Flap (1997), reports support for the tie effect. On p. 479 the text reports no weak-tie effect for the highest occupational prestige accessed. The text and bibliography (p. 487) give 1996. If both entries concern the same study and outcome, recoding that cell as unsupported yields 2 and 4. We did not pool these counts with [F12](../../CATALOGUE.md#f12) because the same study can appear more than once.
 
 <a name="f17"></a>
 
@@ -82,9 +84,9 @@ Only some resources accessible before a job search are used. Starting position a
 
 Putnam (2000) · *Thinking about Social Change in America* · *Bowling Alone*, online excerpt of chapter 1 · ISBN 0-684-83283-6
 
-The same tie can serve both purposes across different boundaries. Suppose neighbors A and B work in different occupations and the occupations of X and Y are unknown. The pairs in contact are AX, XB, XY and YA. Each person has a single occupation.
+Putnam treats bonding and bridging as dimensions of degree and reports finding no reliable, comprehensive national measures that distinguish them (web edition, p. 14). In a hypothetical example, **all four people live in the same neighborhood**. The ties are AX, XB, XY and YA. Each person has one occupation. A and B have different occupations, and those of X and Y are unknown.
 
-**With just 2 occupations,** 1–3 pairs cross the divide. X must share an occupation with either A or B. With 3 occupations all 4 pairs could cross. As in [R08](../../CATALOGUE.md#r08), consider who could meet, then ask separately about actual information exchange. We could not check the printed pagination or endnotes.
+**With just 2 occupations,** 1–3 pairs cross the divide. X must share an occupation with either A or B. With 3 occupations all 4 pairs could cross. As in [R08](../../CATALOGUE.md#r08), consider who could meet, then ask separately about actual information exchange. We could not check the printed pagination or endnotes. If A and B share a neighborhood and X and Y each live in a different neighborhood from them and from one another, 0 pairs both share a neighborhood and cross occupational boundaries. This is one illustrative operationalization.
 
 <a name="f12"></a>
 
@@ -112,9 +114,9 @@ Opportunities to meet and the rate at which ties dissolve also shape friendship.
 
 Vaisey & Lizardo (2010) · *Can Cultural Worldviews Influence Network Composition?* · pp. 1602–1608, 1611–1613
 
-Value conflicts could reduce contact. Respondents initially choosing happiness as a moral guide had an expected count of friends the respondents said volunteered regularly about 26.3% lower at follow-up than those choosing a respected adult’s advice. This converts the adjusted coefficient −0.305 in Table 1. We need to track individual friends to distinguish behavioral change from replacement. [N03](../../CATALOGUE.md#n03) also examines selection and influence.
+In the US adolescent sample, 6 of the 12 worldview coefficients in Table 1 (p. 1606) were significant at the 5% level. Moral relativism was nonsignificant in all three models. The largest coefficient in absolute value was −0.305. Compared with adolescents who relied on a respected adult’s advice for moral judgments, those who chose happiness as their guide had a 26.3% lower expected count of friends they reported as regular volunteers at follow-up. Even if the same friends were followed over time, these reports could reflect either a change in the friends’ behavior or a change in respondents’ perceptions. [N03](../../CATALOGUE.md#n03) also examines selection and influence.
 
-**Agreement in worldview responses is a separate question.** In note 6, subtracting chance agreement of 52.6% from observed two-category agreement of 66% and dividing by the difference between 100% and chance agreement gives 28.27%. With the same sample and weights, rounding cannot explain the printed 32% under that formula. We need the transition table and adjustment method.
+**Agreement in worldview responses is a separate question.** In note 6, subtracting chance agreement of 52.6% from observed two-category agreement of 66% and dividing by the difference between 100% and chance agreement gives 28.27%. With the same sample and weights, rounding cannot explain the printed 32% under that formula. We need the transition table and adjustment method. The text on p. 1608 reports 33% switching categories. This implies 67% agreement, or about 30.4% after the same adjustment.
 
 <a name="r07"></a>
 
@@ -122,9 +124,9 @@ Value conflicts could reduce contact. Respondents initially choosing happiness a
 
 Desmond (2012) · *Disposable Ties and the Urban Poor* · pp. 1300–1303, 1316–1321, 1328–1330
 
-Urgent housing needs can lead people who barely know one another to share substantial resources. The ethnography describes renewed contact and a withdrawn offer of lodging. Alongside the types of help in [R05](../../CATALOGUE.md#r05), the timing and direction matter.
+In Desmond’s field observations, the person who had provided lodging paid expenses for both parties at a later meeting. The other person agreed to a request for lodging and then withdrew that commitment (pp. 1316–1318). As in [R05](../../CATALOGUE.md#r05), resource type matters, as do timing and direction.
 
-**Suppose A housed B, then stopped.** If B later houses A, there is 1 new stay but 0 resumptions in the original direction. Motives for meeting again may have changed. We need separate records of requests and actual stays. The end of observation cannot establish permanent separation.
+**Hypothetical example.** A hosted B and later stopped. When they meet again, A pays an expense for B. Subsequent transfers from A to B number 0 if only lodging counts and 1 if expenses count too. B’s withdrawn promise to host A does not entail a stay. If B actually hosts A, that adds 1 stay in the reverse direction. The end of observation cannot establish permanent dissolution.
 
 <a name="r22"></a>
 
@@ -134,7 +136,7 @@ Selden & Goodie (2018) · *Review of the effects of Five Factor Model personalit
 
 Initiating ties and being chosen may reflect different tendencies. Table 2 and p. 8 link extraversion positively with receiving leadership nominations and report no clear association with giving them. The summary on p. 10 reverses the direction. These measures also differ from personal network size in [R03](../../CATALOGUE.md#r03).
 
-**Reversing direction is a diagnostic exercise.** We applied the summary to both leader types and grouped nonsignificance with lack of evidence for an increase. Across 7 entries including openness, reversing direction aligns 6 and leaves 1 unresolved. In the abstract of their original study [R23](../../CATALOGUE.md#r23), Emery, Calvard and Pierce (2013) report more nominations received for both relationship-oriented and task-oriented leadership with higher extraversion and also with higher openness. This supports the incoming direction. Lower openness was also associated with sending fewer relationship-oriented nominations. The [direction check](../bridges/README.en.md#r23) leaves outgoing nominations for extraversion and outgoing task nominations for openness unresolved. We checked the abstract of [R27](../../CATALOGUE.md#r27). Neither study’s coefficient tables nor the review’s issue version were available for comparison.
+**Reversing direction as a diagnostic.** We applied one summary to both leadership types and grouped nonsignificance with lack of evidence for an increase. Table 2 of the proof (p. 6) shows a nonsignificant association between openness and outgoing task leader nominations (out-degree, `8T` under `ns`, p. 7, note c). On p. 14 the review describes a positive association with incoming task leader nominations. Reversing direction brings 6 of 7 entries into agreement and leaves this 1 in conflict. In the abstract of their original study [R23](../../CATALOGUE.md#r23), Emery, Calvard and Pierce (2013) report more nominations received for both relationship-oriented and task-oriented leadership with higher extraversion and also with higher openness. This supports the incoming direction. Lower openness was also associated with sending fewer relationship-oriented nominations. The [direction check](../bridges/README.en.md#r23) leaves outgoing nominations for extraversion and outgoing task nominations for openness unresolved. We checked the abstract of [R27](../../CATALOGUE.md#r27). Neither study’s coefficient tables nor the review’s issue version were available for comparison.
 
 <a name="r03"></a>
 
@@ -155,4 +157,4 @@ Look up a reference ID in each implementation to compare the calculations.
 
 ---
 
-The researcher selected the topic. OpenAI Codex prepared the explanations and translations from source notes, implemented the calculations and ran its own checks. The calculations agreed across two programming languages. No independent review or reanalysis of the original data took place.
+The researcher set the scope. OpenAI Codex (`gpt-6.3-astra`, reasoning effort `ultra`) prepared the analysis, translations, implementations and internal checks. Agreement across languages does not amount to a reanalysis of the original data. [Reviewers, settings and source coverage](../../../../RESEARCH.md#en).

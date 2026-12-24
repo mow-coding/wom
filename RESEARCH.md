@@ -28,17 +28,17 @@
 
 다음 확인 대상은 인맥 추천 실험에서 관계의 강도를 어떤 자료와 단위로 측정했는지입니다. 초록으로 확인한 범위를 본문까지 확대하겠습니다.
 
-**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
 ### 04 · [같은 관계를 다르게 읽는 네 가지 사례](references/social-capital/readings.md#ko)
 
 두 장의 본문을 추가하고, 초록으로만 보던 두 종설의 본문을 확인했다. 종설에서 확인한 인용 두 건은 서지로 분리했다. 출판 전 판본의 지명 방향과 한 장 안의 조사 인원 차이는 판단을 보류했다. OpenAI Codex가 대조·구현·번역·자체 검사를 맡았고 독립 검토는 아직이다.
 
-**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 / SQLite 3.49.1 · 32/32
 
 ### 05 · [28편의 주장과 계산을 나란히 읽기](references/social-capital/README.md)
 
-연구자가 주제와 범위를 정했다. OpenAI Codex와 같은 환경의 보조 세션이 근거를 대조하고 해설·번역과 Python 및 JavaScript 코드를 작성해 자체 검사했다. 28편의 계산과 지명·정정 등 추가 사례를 대조했다. 본문 확인 범위는 서지에 표시했다. 이번 작업의 정확한 모델 버전·설정은 기록되지 않았다. Claude와 외부 연구자의 독립 검토는 아직 받지 않았다.
+연구자가 주제와 범위를 정했다. OpenAI Codex의 주 세션과 보조 세션 3개가 모두 `gpt-6.3-astra`(추론 수준 `ultra`)를 사용해 문헌 선정, 근거 대조, 사례 설계, 구현, 번역과 자체 검사를 분담했다. 28편의 문헌과 지명·정정에 관한 추가 사례를 Python과 JavaScript로 검산했다. 본문 확인 범위는 서지에 표시했다. 05 최초 공개 시점에는 Claude와 외부 연구자의 독립 검토가 완료되지 않았다.
 
 [← wom](README.md)
 
@@ -68,17 +68,17 @@ The researcher chose the scope. OpenAI Codex selected references, checked passag
 
 Next we need to check the data and units used to measure tie strength in the connection recommendation experiment. Our reading so far covers its abstract.
 
-**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
 ### 04 · [Four ways to read a relationship](references/social-capital/readings.md#en)
 
 We added two book chapters and examined passages from two reviews previously covered by abstracts. We recorded two citations from a review as bibliographic evidence. The direction of nominations in an in-press version and a discrepancy in survey counts remain unresolved. OpenAI Codex checked the readings, implemented and translated the examples and ran self-checks. Independent review is pending.
 
-**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 / SQLite 3.49.1 · 32/32
 
 ### 05 · [Reading 28 studies alongside the calculations](references/social-capital/README.en.md)
 
-The researcher chose the topic and scope. OpenAI Codex and its supporting sessions checked the sources, wrote and translated the guides, implemented Python and JavaScript examples and compared the results for 28 works and additional cases on nominations and corrections. The catalogue identifies the passages checked. Exact model version and settings for this work were not captured. Claude and external researchers have not reviewed this work.
+The researcher defined the topic and scope. The lead OpenAI Codex session and three supporting sessions all used `gpt-6.3-astra` with reasoning effort set to `ultra`. They shared responsibility for selecting studies, checking claims against sources, designing examples, writing code, translating the text and checking their own work. The team compared calculations in Python and JavaScript for 28 studies and additional examples involving nominations and corrections. The catalogue identifies the passages checked. At the time of the initial release of 05, independent reviews by Claude and by external researchers were still pending.
 
 [← wom](README.en.md)
 
@@ -108,17 +108,17 @@ The researcher chose the topic and scope. OpenAI Codex and its supporting sessio
 
 次は、つながりの推薦実験で関係の強さを測ったデータと単位を本文で確認します。今の段階で確認したのは要旨です。
 
-**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
 ### 04 · [関係の読み方を問う四つの事例](references/social-capital/readings.md#ja)
 
 本の2章を追加し、以前は要旨だけだった総説2本の本文を確認した。総説から特定した引用2件は書誌情報として記録した。刊行前の版での指名の向きと、章内の調査人数の差は未解決である。OpenAI Codex が照合・実装・翻訳・自己点検を担当した。独立した検討はまだである。
 
-**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 / SQLite 3.49.1 · 32/32
 
 ### 05 · [28編の研究と計算を照らし合わせる](references/social-capital/README.ja.md)
 
-研究者がテーマと範囲を決めた。OpenAI Codex とその補助セッションが出典の照合、解説と翻訳、Python と JavaScript の実装と自己検査を担当した。28編に加え指名や訂正の事例も検算した。確認箇所は目録に記載した。今回のモデルの正確な版と設定は記録されていない。Claude および外部研究者による独立レビューは未実施。
+研究者が研究課題と対象範囲を定めた。OpenAI Codex の主セッションと3つの補助セッションは、いずれも `gpt-6.3-astra`（推論レベル `ultra`）を使用し、文献の選定、各主張と出典の照合、事例の設計、実装、翻訳および自己検証を分担した。 28編の文献と、指名や訂正に関する追加事例について、Python と JavaScript で計算結果を照合した。本文の確認範囲は文献目録に記載した。 05の初回公開時点では、Claude および外部の研究者による独立した検証は完了していなかった。
 
 [← wom](README.ja.md)
 
@@ -148,17 +148,17 @@ El investigador definió el alcance. OpenAI Codex seleccionó las referencias, c
 
 Queda por comprobar en el texto del experimento de recomendaciones de contactos con qué datos y unidades se midió la fuerza del vínculo. Por ahora se consultó el resumen.
 
-**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
 ### 04 · [Cuatro formas de interpretar una relación](references/social-capital/readings.md#es)
 
 Añadimos dos capítulos y verificamos pasajes de dos revisiones que antes conocíamos por sus resúmenes. Registramos dos citas de una revisión como datos bibliográficos. Quedan abiertas las discrepancias en la dirección de las nominaciones en una versión en prensa y en el número de encuestados. OpenAI Codex cotejó, programó, tradujo y realizó las comprobaciones internas. Falta una revisión independiente.
 
-**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 / SQLite 3.49.1 · 32/32
 
 ### 05 · [28 estudios y sus cálculos](references/social-capital/README.es.md)
 
-La persona responsable de la investigación eligió el tema y el alcance. OpenAI Codex y sus sesiones auxiliares cotejaron las fuentes, redactaron y tradujeron las guías e implementaron y compararon ejemplos en Python y JavaScript para 28 obras y casos adicionales de nominaciones y correcciones. El catálogo indica los pasajes consultados. No quedaron registradas la versión exacta del modelo ni su configuración. Claude y especialistas externos aún no han revisado este trabajo.
+La persona responsable de la investigación definió el tema y delimitó el alcance del estudio. Tanto la sesión principal de OpenAI Codex como las tres sesiones de apoyo utilizaron `gpt-6.3-astra` con el nivel de razonamiento `ultra`. Se repartieron la selección de la bibliografía, el cotejo de las afirmaciones con las fuentes, el diseño de los ejemplos, la programación, la traducción y la revisión de su propio trabajo. Se compararon los resultados de los cálculos en Python y JavaScript para 28 estudios y otros ejemplos sobre nominaciones y correcciones. El catálogo indica los pasajes consultados. En el momento de la publicación inicial de la versión 05, las revisiones independientes de Claude y de especialistas externos seguían pendientes.
 
 [← wom](README.es.md)
 
@@ -188,17 +188,17 @@ O pesquisador definiu o escopo. O OpenAI Codex selecionou as referências, confe
 
 Falta conferir no texto do experimento de recomendação de contatos quais dados e unidades foram usados para medir a força dos laços. Por enquanto, consultamos o resumo.
 
-**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
 ### 04 · [Quatro maneiras de interpretar uma relação](references/social-capital/readings.md#pt-br)
 
 Acrescentamos dois capítulos e conferimos trechos de duas revisões antes conhecidas pelos resumos. Registramos duas citações de uma revisão como dados bibliográficos. Continuam em aberto as divergências no sentido das indicações na versão no prelo e no número de participantes. O OpenAI Codex conferiu os textos, implementou, traduziu e fez verificações internas. A revisão independente está pendente.
 
-**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 / SQLite 3.49.1 · 32/32
+**04** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead and three supporting sessions, verified from session metadata) · Python 3.12.10 / SQLite 3.49.1 · 32/32
 
 ### 05 · [28 estudos e seus cálculos](references/social-capital/README.pt-BR.md)
 
-A pessoa responsável pela pesquisa definiu o tema e o escopo. O OpenAI Codex e suas sessões auxiliares conferiram as fontes, redigiram e traduziram os guias, implementaram e compararam exemplos em Python e JavaScript para 28 obras e casos adicionais de indicações e correções. O catálogo registra os trechos consultados. A versão exata do modelo e as configurações desta etapa não foram registradas. O trabalho ainda não passou por revisão independente do Claude ou de pesquisadores externos.
+A pessoa responsável pela pesquisa definiu o tema e delimitou o escopo do estudo. A sessão principal do OpenAI Codex e as três sessões de apoio utilizaram `gpt-6.3-astra` com o nível de esforço de raciocínio definido como `ultra`. As tarefas foram distribuídas entre as quatro sessões e incluíram a seleção da bibliografia, o cotejo das afirmações com as fontes, a elaboração dos exemplos, a implementação do código, a tradução e a revisão do próprio trabalho. Foram comparados os resultados dos cálculos em Python e JavaScript para 28 estudos e exemplos adicionais sobre indicações e correções. O catálogo identifica os trechos consultados. Na data da publicação inicial da versão 05, as revisões independentes do Claude e de pesquisadores externos ainda estavam pendentes.
 
 [← wom](README.pt-BR.md)
 
@@ -223,9 +223,12 @@ A pessoa responsável pela pesquisa definiu o tema e o escopo. O OpenAI Codex e 
 
 | Component | Observed |
 | --- | --- |
-| OpenAI Codex · 05 · lead and supporting sessions | Exact model version and settings not captured. No independent review |
-| OpenAI Codex · earlier lead session | `gpt-6.3-astra` · reasoning `ultra` (session metadata) |
-| OpenAI Codex · implementation, translation and separate review sessions | Exact per-session settings and billing not captured |
+| OpenAI Codex · 01 · lead | `gpt-6.3-astra` · reasoning effort `high` at the start, then `ultra` |
+| OpenAI Codex · 01 · three supporting sessions | `gpt-6.3-astra` · reasoning effort `ultra` |
+| OpenAI Codex · 02 · lead and five supporting sessions | `gpt-6.3-astra` · reasoning effort `ultra` |
+| OpenAI Codex · 03, 04, 05 · lead and three supporting sessions in each period | `gpt-6.3-astra` · reasoning effort `ultra` |
+| OpenAI Codex · 05 · source checks, examples, implementation, translation and internal checks | `gpt-6.3-astra` · reasoning effort `ultra` in all four sessions |
+| Evidence | Provider, model ID and reasoning effort in session metadata for each period. Inherited copies of parent records excluded. The table describes sessions, not individual lines of code. |
 | Python / SQLite | 3.12.10 / 3.49.1 |
 | Node.js / Perl | 24.14.0 / 5.38.2 |
 | Windows PowerShell · Git for Windows with bundled Perl | `python examples/01-advice/check.py --perl "C:\Program Files\Git\usr\bin\perl.exe"` |

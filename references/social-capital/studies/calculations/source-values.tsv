@@ -1,0 +1,8 @@
+id	key	edition	locator	codex	claude
+F06	logit_intercept	1988 journal	S119 Table A1 / intercept / b	-2.305	-2.305
+F06	move_coefficient	1988 journal	S119 Table A1 / moves since grade 5 / b	0.407	0.407
+R22	source_out_openness_task	2017 proof	6 Table 2 / out-degree / openness / 8T and 7 note c	"ns"	"ns"
+C04	source_counts	journal	41 text / interrupted and in friendship network / all network members	[32,105]	[32,105]
+C04	example.reported_pct	journal	41 text / percentage printed next to the counts	30.1	30.1
+C23	source_sizes	chapter 7, edition unconfirmed	156 / 1995 and 168 / 1995, 2002 in year order	[8782,8732,3105]	[8782,8732,3105]
+C12	source_spouse_pct	published results and author manuscript	Fig. 4 and results / spouse reduction in percent / estimate, lower, upper	[67,59,73]	[67,59,73]

@@ -25,7 +25,7 @@ SP  - 1360
 EP  - 1380
 DO  - 10.1086/225469
 UR  - https://doi.org/10.1086/225469
-N1  - body | pp. 1361-1365, 1371-1375
+N1  - body | pp. 1361-1366, 1371-1375
 ER  -
 
 TY  - JOUR
@@ -157,7 +157,7 @@ SP  - 467
 EP  - 487
 DO  - 10.1146/annurev.soc.25.1.467
 UR  - https://doi.org/10.1146/annurev.soc.25.1.467
-N1  - body | pp. 471-474, Table 1, pp. 481-483
+N1  - body | pp. 471–474, Table 1, pp. 479, 481–483
 ER  -
 
 TY  - CHAP
@@ -290,7 +290,7 @@ PB  - Greenwood Press
 ED  - Richardson, J. G.
 SP  - 241
 EP  - 258
-N1  - body | pp. 248–250, 252–253. Edited by J. G. Richardson, translated by Richard Nice. Re-edited text p. 21 compared separately
+N1  - body | Reprint, pp. 21–22. The entry cites the 1986 chapter edited by J. G. Richardson, translated by Richard Nice. Page correspondence with the first edition remains unverified.
 ER  -
 
 TY  - JOUR
@@ -760,8 +760,10 @@ VL  - 73
 IS  - 5
 SP  - 1149
 EP  - 1164
+DO  - 10.1111/j.1741-3737.2011.00869.x
+UR  - https://doi.org/10.1111/j.1741-3737.2011.00869.x
 UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC3258516/
-N1  - body | Abstract and discussion of household income distribution
+N1  - body | Intrahousehold income distribution, including the one-earner example
 ER  -
 
 TY  - JOUR
@@ -809,6 +811,8 @@ VL  - 241
 IS  - 4865
 SP  - 540
 EP  - 545
+DO  - 10.1126/science.3399889
+UR  - https://doi.org/10.1126/science.3399889
 UR  - https://pubmed.ncbi.nlm.nih.gov/3399889/
 N1  - body | pp. 540–544, Figures 1–2 and references 20–26
 ER  -
@@ -889,6 +893,8 @@ VL  - 21
 IS  - 2
 SP  - 921
 EP  - 942
+DO  - 10.22251/jlcci.2021.21.2.921
+UR  - https://doi.org/10.22251/jlcci.2021.21.2.921
 UR  - https://scholar.kyobobook.co.kr/article/detail/4010028081460
 N1  - body | pp. 926-927, 930-931, Table 2
 ER  -
@@ -1002,7 +1008,7 @@ SP  - 2249
 EP  - 2258
 DO  - 10.1056/NEJMsa0706154
 UR  - https://doi.org/10.1056/NEJMsa0706154
-N1  - body | pp. 2251, 2255, Figure 4
+N1  - body | pp. 2251, 2255. Figure 4 caption separately checked in the author manuscript
 ER  -
 
 TY  - JOUR

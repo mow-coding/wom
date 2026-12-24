@@ -15,10 +15,10 @@ def expect(actual, expected):
 
 
 # F06 - Coleman, pp. S111-S115, S119. Printed predictions and synthetic calibrations.
-def coleman():
+def coleman(intercept=-2.305, slope=0.407):
     # S119 Table A1. Link S113, S114 n. 6 and S115 Table 2 only as a hypothesis.
     def mean_risk(center, spread, transfers):
-        eta = -2.305 + center + 0.407 * transfers
+        eta = intercept + center + slope * transfers
         return sum(1 / (1 + exp(-eta - d)) for d in (-spread, spread)) / 2
 
     profiles = []
@@ -44,7 +44,8 @@ def coleman():
     printed = [118, 167, 231]
     steps = [(b-a)/10 for a, b in zip(printed, printed[1:])]
     expect(steps, [4.9, 6.4])
-    return {"example": {"changes_pp": steps}, "profiles": profiles}
+    return {"example": {"changes_pp": steps}, "profiles": profiles,
+            "logit_intercept": intercept, "move_coefficient": slope}
 
 
 # F02 - Granovetter, pp. 1371-1372. Rounded shares and hypothetical pairings.
@@ -95,11 +96,16 @@ def burt():
 
     points = [[8.4 * n**(-b) for n, _ in targets] for b in (.76, .78)]
     expect([[round(y, 2) for y in row] for row in points], [[.75, .12], [.70, .10]])
+    # Figure 6 at N=50,100,150,200. Approximate digitization, not observations.
+    readings = [(50, .4289), (100, .2554), (150, .1880), (200, .1506)]
+    deviations = [[abs(v - 8.4*n**(-b)) for b in (.76, .78)] for n, v in readings]
+    expect(all(x < y for x, y in deviations), True)
     return {"example": {"power_minus_076": points[0], "power_minus_078": points[1]},
-            "bounds": [bounds, low, high], "curves": curves}
+            "bounds": [bounds, low, high], "curves": curves,
+            "figure_6_absolute_deviations": deviations}
 
 
-# F20 - Bourdieu, pp. 248-250. Synthetic job openings and recognition rules.
+# F20 - Bourdieu, 2004 reprint, pp. 21-22. Synthetic job openings and recognition rules.
 def bourdieu():
     # Synthetic binary reports by A and B about acquaintance and recognition.
     def rules(ka, ra, kb, rb):
@@ -126,22 +132,27 @@ def bourdieu():
 
 
 # F17 - Putnam, chapter 1. Synthetic contacts. Each person has one occupation.
-def putnam():
-    # Synthetic group. A and B are in different occupations (0 and 1).
-    # X and Y's unknown occupations must be consistent across incident edges.
-    edges = ((0, 2), (2, 1), (2, 3), (3, 0))
-    results = []
-    for categories, expected in [(2, {1, 2, 3}), (3, {1, 2, 3, 4})]:
-        crossings = []
-        for x, y in product(range(categories), repeat=2):
-            jobs = (0, 1, x, y)
-            crossings.append(sum(jobs[i] != jobs[j] for i, j in edges))
-        possible = set(crossings)
-        expect(possible, expected)
-        results.append([crossings, sorted(possible)])
+def within_area_across_jobs(edges, jobs, areas):
+    if len(jobs) != len(areas) or None in jobs or None in areas:
+        raise ValueError("Supply one known occupation and area per person")
+    return sum(areas[i] == areas[j] and jobs[i] != jobs[j] for i, j in edges)
 
-    return {"example": {"two_jobs": results[0][1], "three_jobs": results[1][1]},
-            "assignments": [row[0] for row in results]}
+
+def putnam():
+    edges = ((0, 2), (2, 1), (2, 3), (3, 0))
+    # Order A, B, X, Y. Jobs of X and Y are unknown but consistent across ties.
+    def count_assignments(categories, areas):
+        return [within_area_across_jobs(edges, (0, 1, x, y), areas)
+                for x, y in product(range(categories), repeat=2)]
+
+    results = [count_assignments(k, (0, 0, 0, 0)) for k in (2, 3)]
+    possibilities = [sorted(set(xs)) for xs in results]
+    expect(possibilities, [[1, 2, 3], [1, 2, 3, 4]])
+    separate = count_assignments(2, (0, 0, 1, 2))
+    expect(set(separate), {0})
+    return {"example": {"two_jobs": possibilities[0], "three_jobs": possibilities[1],
+                        "separate_areas": sorted(set(separate))},
+            "assignments": results}
 
 
 # F10 - Portes, pp. 15-21. Synthetic approvals with changing applicant shares.
@@ -168,10 +179,24 @@ def portes():
                         "standardized": rates[1][1]}, "alternatives": rates}
 
 
-# F11 - Lin, Table 1. Published margins. Pairings are possibilities, not reconstructed records.
+# F11 - Lin, p. 474 Table 1. Entries numbered in reading order.
+def joint_support(pairs):
+    return (sum(x == y == "yes" for x, y in pairs),
+            sum(x in {"yes", "yes*"} and y in {"yes", "yes*"} for x, y in pairs))
+
+
+
 def lin1999():
-    # p. 474 Table 1. Per block: n, position (yes, qualified, no),
-    # tie (yes, qualified, no), both reported. No individual rows inferred.
+    # Only rows that report both results. The asterisk denotes conditional support.
+    paired = {1: ("yes", "yes"), 2: ("yes", "no"), 10: ("yes", "no"),
+              12: ("yes*", "no"), 15: ("yes", "yes*"), 21: ("yes", "yes*"),
+              23: ("yes", "yes"), 31: ("yes", "yes")}
+    observed = joint_support(paired.values())
+    # Conditional change only. The prose on p. 479 cites 1996, the table 1997.
+    alternate = joint_support({**paired, 23: ("yes", "no")}.values())
+    expect((observed, alternate), ((3, 5), (2, 4)))
+    # Margins counted from the 31 printed rows. What if only the margins
+    # and the number of jointly reported results per block survived?
     groups = [(13, (5, 1, 0), (1, 1, 4), 4), (7, (2, 0, 0), (0, 1, 0), 1),
               (7, (2, 0, 1), (1, 2, 0), 2), (4, (1, 0, 0), (1, 0, 0), 1)]
     expect(sum(n for n, *_ in groups), 31)
@@ -199,7 +224,9 @@ def lin1999():
     expect(totals, set(product(strict, inclusive)) - {(3, 3)})
     count = sum(k for *_, k in groups)
 
-    return {"example": {"both_reported": count, "strict": sorted(strict),
+    expect(observed in totals and count == len(paired), True)
+    return {"example": {"both_reported": count, "observed": observed,
+                        "row_23_as_no": alternate, "strict": sorted(strict),
                         "inclusive": sorted(inclusive)},
             "blocks": blocks, "totals": sorted(totals)}
 

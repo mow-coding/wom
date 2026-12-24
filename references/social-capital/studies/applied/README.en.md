@@ -1,20 +1,20 @@
-# How can networks explain brokerage, mobility and health?
+# Brokerage, mobility and health
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guide to social capital and network research](../../README.en.md)
+[← Measurement and inference in social networks](../../README.en.md)
 
 Who is connected, and what actually passes between them? The first paragraph of each section describes the authors’ evidence and interpretation on the pages indicated. The next gives our calculation or a hypothetical case. Unless otherwise indicated, the comparisons with other studies are ours.
 
 <a name="f15"></a>
 
-## [F15](../../CATALOGUE.md#f15) · Where does a broker go after a successful introduction?
+## [F15](../../CATALOGUE.md#f15) · A brokerage opportunity and the broker’s role
 
 Katherine Stovel · Lynette Shaw (2012) · *Brokerage* · pp. 139–158
 
-Even acquaintances may need an introduction for a new purpose (p. 141, note 1). Figure 2 on p. 143 distinguishes positions by group membership and direction of flow. Once the parties deal directly, the broker may disappear from a later observation (pp. 145–146).
+A broker can bring people who already know each other together for a new purpose (p. 141, note 1). Figure 2 distinguishes brokerage positions by group membership and the direction of resource flows (p. 143). Once an act of catalyst brokerage is complete, that particular opportunity ends. The authors distinguish the act from the broker’s social role (pp. 145–146).
 
-**Hypothetical case** · A sends M topics X and Y. M forwards one to B and one to C. Later A discusses X with B and Y with C. Depending on which topic went to whom, 2 or 0 later discussions match. To distinguish third-party roles as in [F01](../../CATALOGUE.md#f01), we need topic labels, timing and evidence of any plans for direct contact.
+**Hypothetical cases** · M knows 4 people who have no direct ties to one another. They form 6 unconnected pairs. If M introduces 1 pair and they form a tie, 5 pairs remain unconnected. In a separate example, A sends topics X and Y to M, who passes one to B and the other to C. Later, A discusses X with B and Y with C. Depending on the assignment, 2 or 0 follow-up discussions match the referrals. Distinguishing the third-party roles in [F01](../../CATALOGUE.md#f01) requires the timing of each referral and information on any prior plans for direct contact.
 
 <a name="c01"></a>
 
@@ -44,7 +44,7 @@ Status draws on the previous 5 years of credits, with later names pointing to ea
 
 Students named up to 5 people in their major. The score adds up the closeness ratings received. If the event is the first interruption, Table 2’s coefficient of −0.103 implies a conditional hazard ratio of about 0.902 per extra point (pp. 36–41).
 
-**Recalculation** · The symbols for interruptions in Figure 1 give 32/105 ≈ 30.5%. The text’s 30.1% for leave may use a different category. Check whether withdrawal, changing majors and expulsion counted and how the first event was coded. As with homophily in [R08](../../CATALOGUE.md#r08), students with similar study plans might become close.
+**Recalculation** · On p. 41, the authors report that 32 of the 105 students in the friendship network had taken a leave of absence. They give the proportion as 30.1%. The counts in the same sentence yield 32/105 ≈ 30.5%. The discrepancy remains unexplained. Homophily, as discussed in [R08](../../CATALOGUE.md#r08), could also generate an association between closeness and persistence if students with similar study plans become friends.
 
 <a name="c05"></a>
 
@@ -62,9 +62,9 @@ In one class, 26 girls named up to 5 people per question. Arrows run from the pe
 
 김안나 · 함자영 (2019) · *국제학생이동의 확산을 통해 본 세계 지식네트워크의 구조적 특성* · pp. 67–92
 
-The study treats student mobility in 2016 as a clue to knowledge exchange. For beta centrality, a flow of at least 5 students is coded 1 (p. 75, note 2). Of the 46 countries in Table 1, 4 supplied only outflows (pp. 73–77).
+The study uses student mobility in 2016 as an indicator of knowledge exchange. The source data treat flows of fewer than 5 students as missing. To compute beta centrality, the authors code flows of fewer than 5 students as 0 and flows of at least 5 as 1 (p. 75, note 2). The degree formula on p. 75 counts countries, whereas the in-degree columns of Tables 1 and 2 report student counts. Of the 46 countries in Table 1, 4 reported only outflows (pp. 77, 79).
 
-**Hypothetical case** · With 12 arrivals from one country, 1 origin qualifies. With 4 from each of three countries, 0 qualify. This counts incoming ties. Centrality also requires direction and weighting rules. Unreported inflows are missing and field totals lack origins (pp. 82–83). As with access to resources in [F05](../../CATALOGUE.md#f05), actual transfer of knowledge needs separate evidence.
+**Hypothetical case** · One country sends 12 students. Each of 2 others sends fewer than 5. Allowing 0–4 students in each of these cells yields 12–20 arrivals, with 1–3 countries sending at least 1 student. Exactly 1 country meets the threshold of 5. These bounds do not apply where all inflow data are missing. Totals by field of study lack countries of origin (pp. 82–83). As with access to resources in [F05](../../CATALOGUE.md#f05), actual knowledge transfer requires separate evidence.
 
 <a name="c07"></a>
 
@@ -92,7 +92,7 @@ The chapter suggests local ties may reach even nonmembers through behavior, acce
 
 Robert J. Sampson (2012) · *The Theory of Collective Efficacy* · ch. 7, pp. 149–178
 
-Collective efficacy combines mutual trust with shared expectations of action on local problems. Residents answered 5 questions about expected intervention and 5 about cohesion and trust. The author compares 343 areas and considers whether violence might also change expectations (pp. 155–157, 173–178).
+Sampson’s concept of collective efficacy combines mutual trust among neighbors with shared expectations of action on local problems. He explains that where there is no need to intervene, even high collective efficacy may yield no observed intervention (p. 156). He compares 343 neighborhoods using 5 items on expected intervention and 5 on cohesion and trust, and considers how violence might in turn affect expectations (pp. 155–157, 173–178).
 
 **Figures and assumptions** · A day with no opportunity and a day with 4 missed opportunities both yield 0 interventions. The first has no defined rate. Neither measures expectations directly. The 1995 sample is 8782 on p. 156 and 8732 on p. 168, a gap of 50. The 7729 with the information required for analysis in [C08](../../CATALOGUE.md#c08) cannot resolve it. We need inclusion criteria at each stage.
 
@@ -114,7 +114,7 @@ Nicholas A. Christakis · James H. Fowler (2008) · *The Collective Dynamics of 
 
 The authors distinguish clustering of smokers from paired changes in smoking over 1971–2003. Accounting for previous smoking and other factors, they report a relative reduction of 67% in the likelihood of smoking associated with a spouse quitting (pp. 2251, 2255, Figure 4).
 
-**Figures and assumptions** · A baseline index of 100 falls to 33. Going from 33 back to 100 takes an increase of about 203.03%. The analysis code would clarify the direction of comparison in the methods and figure. As [N03](../../CATALOGUE.md#n03) cautions, selection of similar partners and shared exposures can also produce joint changes.
+**Direction of comparison** · In the [author manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC2822344/), the caption to Figure 4 describes the difference in predicted probabilities when the other person’s current smoking status changes from 1 (smoking) to 0 (not smoking). The statistical analysis section describes the reverse change, 0→1. A relative reduction of 67% for spouses (95% confidence interval, 59–73%) takes a baseline index of 100 to 33. Returning from 33 to 100 requires an increase of about 203.03%. We have not reproduced the original estimation procedure. As [N03](../../CATALOGUE.md#n03) notes, selection of similar partners and shared exposures can also produce parallel changes in behavior.
 
 <a name="c16"></a>
 
@@ -124,7 +124,9 @@ Juyeon Kim · Jungtaek Lee (2024) · *Age-Specific Changes in the Effects of Soc
 
 Contact frequency and loneliness were measured separately. In the individual fixed effects model in Table 2, the change in depressive symptoms over 2014–2020 was smaller for ages 75 and over than for the reference group aged 45–64 (pp. 477–481).
 
-**Recalculation** · Holding other conditions fixed, the older group’s fitted change is 0.4819 − 0.4440 = +0.0379 points. Reading the interaction alone reverses the sign. Significance requires the covariance of the coefficients. Missing observations over time, as in [N26](../../CATALOGUE.md#n26), may change who responds. We need individual follow-up records and cannot attribute the change solely to the pandemic.
+**Recalculation** · Using the printed values in Table 2, the fitted change for people aged 75 and over is 0.4819 − 0.4440 = +0.0379 points. The two standard errors are 0.0560 and 0.0859. The standard error of the sum lies between their absolute difference and their sum, 0.0299–0.1419. Thus |z| ≤ 1.27 for any admissible covariance. A two-sided test at the 5% level cannot reject the null hypothesis that the change is 0. The exact standard error still requires the covariance.
+
+**Reference group** · The text on p. 481 describes −0.4440 as a score difference relative to people aged 45–64 in 2014. The interaction coefficient measures the difference between the two groups’ changes. The coefficient contrast for people aged 75 and over in 2020 relative to those aged 45–64 in 2014 is 0.3596 + 0.0379 = +0.3975. Missing observations across waves, as in [N26](../../CATALOGUE.md#n26), can change the composition of the sample. This comparison alone cannot identify a causal effect of the pandemic.
 
 <a name="c15"></a>
 
@@ -155,4 +157,6 @@ Look up a reference ID in each implementation to compare the calculations.
 
 ---
 
-The researcher set the scope. OpenAI Codex drafted and translated these notes and checked calculations and figures across languages. We did not estimate the models again from the original data. Independent review is pending.
+The models were not refitted to the original data.
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Review scope and AI contributions](../../../../RESEARCH.md#en)

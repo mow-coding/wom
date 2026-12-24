@@ -28,7 +28,7 @@ Sampson의 책 [C23](CATALOGUE.md#c23) 7장은 1995년 시카고 주민 조사�
 
 1997년 논문 [C08](CATALOGUE.md#c08)은 조사에 참여한 주민 8,782명(919쪽) 중 모든 분석 모형에 필요한 정보가 충분했던 사람이 7,729명이라고 밝힌다(924쪽 주 21). 이 기준은 논문의 분석 표본을 이해하는 데 도움이 되지만 책에서 두 숫자가 50명 차이 나는 이유까지 설명해 주지는 않는다.
 
-각자 X·Y·Z 중 한 집단에 속하면 소속 조합은 27개다. 전원이 같은 조합은 3개, 나머지 네 유형은 각각 6개다. 실제 관찰 빈도와 구분하자. 아래 명령으로 27개 조합, 두 비율, 두 지명 수, 조사 인원 차이까지 32개 결과를 비교한다.
+세 사람의 소속 조합 27개와 하나 이상 소속이 미상인 37개를 구분한다. 후자는 모두 `unknown`이다. 소속 조합 64개, 두 조건 각각과 동시 충족의 비율 3개, 지명 수 2개, 표본 차이 1개를 합쳐 70개 결과를 대조한다.
 
 [Python](compare.py) · [SQLite](compare.sql)
 
@@ -66,7 +66,7 @@ In chapter 7 of his book [C23](CATALOGUE.md#c23), Sampson reports 8,782 resident
 
 The 1997 article [C08](CATALOGUE.md#c08) reports that 8,782 residents took part (p. 919) and that 7,729 of them had enough information for all the statistical models (p. 924, note 21). That criterion clarifies who qualified for the analysis in the article. It leaves the difference of 50 in the book unexplained.
 
-If each person belongs to one of X, Y and Z, there are 27 assignments. Three put everyone together. Each of the four other patterns occurs six times. These are possible assignments, not observed frequencies. The command below compares 32 results covering these assignments, two proportions, two nomination counts and a difference in sample sizes.
+Of 64 assignments, 27 have complete affiliations and 37 have at least one missing affiliation and return `unknown`. We check 70 outputs including the two proportions and their intersection, two nomination counts and a sample-size difference.
 
 [Python](compare.py) · [SQLite](compare.sql)
 
@@ -104,7 +104,7 @@ Sampsonの著書 [C23](CATALOGUE.md#c23) の第7章では、1995年のシカゴ�
 
 1997年の論文 [C08](CATALOGUE.md#c08) によると、調査に参加した住民8,782人（919頁）のうち、すべての分析モデルに必要な情報がそろっていたのは7,729人だった（924頁、注21）。この基準から論文の分析対象はわかるが、著書の二つの人数が50人異なる理由はわからない。
 
-各人の所属がX・Y・Zのいずれか一つなら27通りある。全員同じ場合は3通り、ほかの4類型は各6通りだ。実際の出現頻度は示していない。次のコマンドで27通りの所属、二つの割合、二つの指名数、調査人数の差の計32件を照合する。
+所属の組合せ64通りのうち、27通りは所属がすべて既知で、37通りは少なくとも1人の所属が不明のため `unknown` とする。各条件と両条件を満たす割合の計3件、指名数2件、標本数の差1件を加え、70件を照合する。
 
 [Python](compare.py) · [SQLite](compare.sql)
 
@@ -142,7 +142,7 @@ En el capítulo 7 de su libro [C23](CATALOGUE.md#c23), Sampson menciona a 8.782 
 
 Según el artículo de 1997 [C08](CATALOGUE.md#c08), de los 8.782 residentes que participaron en la encuesta (p. 919), se disponía de información suficiente sobre 7.729 para incluirlos en todos los modelos estadísticos (p. 924, nota 21). Este criterio aclara cómo se delimitó la muestra analítica del artículo. La diferencia de 50 personas en el libro sigue sin explicación.
 
-Si cada persona pertenece a un solo grupo X, Y o Z, hay 27 combinaciones. En 3 todos coinciden y cada uno de los otros 4 tipos aparece 6 veces. Son posibilidades teóricas. El comando compara 32 resultados que abarcan las combinaciones, dos proporciones, dos recuentos de nominaciones y una diferencia de tamaño muestral.
+De las 64 combinaciones, 27 tienen afiliaciones completas y 37 presentan al menos una afiliación desconocida, por lo que se clasifican como `unknown`. Se cotejan 70 resultados, incluidas las dos proporciones y su intersección, dos recuentos de nominaciones y una diferencia de tamaño muestral.
 
 [Python](compare.py) · [SQLite](compare.sql)
 
@@ -180,7 +180,7 @@ No capítulo 7 do livro [C23](CATALOGUE.md#c23), Sampson menciona 8.782 moradore
 
 Segundo o artigo de 1997 [C08](CATALOGUE.md#c08), dos 8.782 moradores que participaram da pesquisa (p. 919), 7.729 tinham informações suficientes para entrar em todos os modelos estatísticos (p. 924, nota 21). Esse critério ajuda a entender quem fez parte da amostra analisada no artigo. A diferença de 50 pessoas no livro continua sem explicação.
 
-Se cada pessoa pertence a um dos grupos X, Y e Z, há 27 combinações. Em 3 todos pertencem ao mesmo grupo e cada um dos outros 4 tipos aparece 6 vezes. São possibilidades teóricas. O comando compara 32 resultados que incluem essas combinações, duas proporções, duas contagens de indicações e uma diferença no tamanho da amostra.
+Das 64 combinações, 27 têm afiliações completas e 37 têm ao menos uma afiliação desconhecida e recebem a classificação `unknown`. Comparam-se 70 resultados, incluindo as duas proporções e a interseção das condições, duas contagens de indicações e uma diferença de tamanho amostral.
 
 [Python](compare.py) · [SQLite](compare.sql)
 

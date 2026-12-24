@@ -23,17 +23,25 @@ function paths() {
 function concentration(xs) {
   if (xs.length < 2 || xs.some(x => !Number.isFinite(x) || x < 0))
     throw new Error("Need at least two nonnegative incomes");
+  if (xs.every(x => x === 0)) return null;
   const total = xs.map(() => 0);
   for (let i = 0; i < xs.length; i++) {
     for (let j = i + 1; j < xs.length; j++) {
-      const sum = xs[i] + xs[j];
-      if (sum === 0) return null;
-      const share = xs[i] / sum;
+      // Keep the pair in the denominator and assign both contributions zero.
+      const scale = Math.max(xs[i], xs[j]);
+      if (scale === 0) continue;
+      const share = (xs[i]/scale) / (xs[i]/scale + xs[j]/scale);
       total[i] += share;
       total[j] += 1 - share;
     }
   }
   return total.reduce((s, x) => s + (x / (xs.length - 1) - .5) ** 2, 0) / xs.length;
+}
+
+for (const row of [[0], [-1, 2], [false, 1], [1, NaN], [0, Infinity]]) {
+  try { concentration(row); }
+  catch { continue; }
+  throw new Error("R29 accepted invalid incomes");
 }
 
 function losses(errors) {
@@ -43,6 +51,7 @@ function losses(errors) {
 console.log(JSON.stringify({
   F04: [unions(399, 399), unions(0, 2)],
   R28: paths(),
-  R29: [[10, 20, 40], [20, 40, 80], [0, 0, 10], [1, 1], [0, 1]].map(concentration),
+  R29: [[10, 20, 40], [20, 40, 80], [0, 0, 10], [0, 0, 0, 10],
+        [0, 0, 0], [0, 0, 10, 20], [1, 1], [0, 1]].map(concentration),
   R30: [[1, -1, 1], [0, 0, 2.5]].map(losses),
 }));

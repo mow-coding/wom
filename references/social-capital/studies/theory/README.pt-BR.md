@@ -1,10 +1,12 @@
-# Como medir o capital social e as redes?
+# Mensuração do capital social e das redes sociais
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guia de leituras sobre capital social e redes](../../README.pt-BR.md)
+[← Bibliografia sobre redes sociais](../../README.pt-BR.md)
 
 Se duas pessoas avisam sobre a mesma vaga, há duas fontes de informação e uma vaga. A resposta depende do que contamos. As perguntas a seguir partem de trechos específicos de cada obra. Distinguimos os dados publicados dos nossos exemplos hipotéticos. Salvo indicação em contrário, as comparações entre obras são nossas.
+
+[Proposições centrais e contraexemplos](../core/README.pt-BR.md) · F02, F08, F20, R08
 
 <a name="f02"></a>
 
@@ -12,15 +14,15 @@ Se duas pessoas avisam sobre a mesma vaga, há duas fontes de informação e uma
 
 Granovetter (1973) · *The Strength of Weak Ties* · p. 1361–1365, 1371–1372
 
-Se os amigos próximos têm muitos conhecidos em comum, alguém que vemos pouco pode trazer notícias de outro círculo. Na pesquisa sobre busca de emprego, 54 pessoas informaram com que frequência viam quem lhes deu a informação. A pergunta sobre o caminho da informação teve 64 respostas. Os 27,8% que viam o contato no máximo 1 vez por ano equivalem a 15 pessoas se os percentuais foram arredondados sem ponderação.
+Se os amigos próximos têm muitos conhecidos em comum, alguém que vemos pouco pode trazer notícias de outro círculo. Na pesquisa sobre busca de emprego, 54 pessoas informaram com que frequência viam quem lhes deu a informação. A pergunta sobre o caminho da informação teve 64 respostas. Os 27,8% que viam o contato no máximo 1 vez por ano equivalem a 15 pessoas se os percentuais foram arredondados sem ponderação. A resposta mais frequente foi “ocasionalmente” (55,6%).
 
-**Conhecer apenas os caminhos bem-sucedidos impede calcular a taxa de sucesso por contato.** Precisamos das oportunidades, das tentativas frustradas e das respostas vinculadas por pessoa. Podemos confiar em um antigo colega mesmo sem vê-lo com frequência. O resumo de [N05](../../CATALOGUE.md#n05), experimento que variou aleatoriamente as recomendações, distingue o número de contatos em comum da intensidade da interação.
+**Conhecer apenas os caminhos bem-sucedidos impede calcular a taxa de sucesso por contato.** Precisamos das oportunidades, das tentativas frustradas e das respostas vinculadas por pessoa. Podemos confiar em um antigo colega mesmo sem vê-lo com frequência. O resumo de [N05](../../CATALOGUE.md#n05), experimento que variou aleatoriamente as recomendações, distingue o número de contatos em comum da intensidade da interação. O próprio Granovetter assinala a falta de dados de referência sobre a composição das redes de conhecidos (p. 1372, nota 18). Atribuir o mesmo peso a todos os contatos e ponderá-los pelo tempo de interação gera previsões distintas.
 
 <a name="f20"></a>
 
 ## [F20](../../CATALOGUE.md#f20) · Conhecer mais pessoas dá acesso a mais recursos?
 
-Pierre Bourdieu (1986) · *The Forms of Capital* · Tradução de Richard Nice. Em J. G. Richardson (org.), *Handbook of Theory and Research for the Sociology of Education*, Greenwood Press, p. 241–258 · Trechos conferidos p. 248–250, 252–253
+Pierre Bourdieu (1986) · *The Forms of Capital* · Tradução de Richard Nice. Em J. G. Richardson (org.), *Handbook of Theory and Research for the Sociology of Education*, Greenwood Press, p. 241–258 · Para esta conferência, foram utilizadas as páginas 21–22 da reedição de 2004 em S. J. Ball (org.), *The RoutledgeFalmer Reader in Sociology of Education*. As páginas correspondentes da primeira edição não foram conferidas novamente.
 
 Laços duradouros de conhecimento e reconhecimento mútuos podem abrir acesso aos recursos de outros integrantes do grupo. Manter esses laços leva tempo. Suponha que 2 contatos divulguem a mesma vaga. A pessoa que busca emprego tem 1 oportunidade, ou 2 se as vagas forem distintas. Uma segunda recomendação para a mesma vaga ainda pode conferir credibilidade.
 
@@ -32,7 +34,7 @@ Laços duradouros de conhecimento e reconhecimento mútuos podem abrir acesso ao
 
 Coleman (1988) · *Social Capital in the Creation of Human Capital* · p. S106–S107, S111–S115, S119
 
-Os pais de crianças amigas podem combinar como acompanhar os filhos se mantiverem contato. Uma mudança de endereço pode interromper essa cooperação. Para 0, 1 e 2 trocas de escola por mudança de residência desde o 5º ano, as taxas previstas de evasão foram de 11,8%, 16,7% e 23,1%. Os aumentos foram de 4,9 e 6,4 pontos percentuais.
+O contato entre os pais de jovens que são amigos pode favorecer a supervisão conjunta dos filhos. Mudar de escola em decorrência de uma mudança de residência pode reduzir as oportunidades de cooperação. Na amostra de escolas públicas de ensino médio dos Estados Unidos, o modelo de regressão logística previu taxas de evasão escolar de 11,8%, 16,7% e 23,1% para 0, 1 e 2 transferências escolares por mudança de residência desde o 5º ano. Os aumentos foram de 4,9 e 6,4 pontos percentuais.
 
 **A contagem de transferências deixa em aberto o contato entre os pais.** O ritmo das aulas pode mudar mesmo que as famílias continuem em contato. Precisamos observar a comunicação e a cooperação antes e depois da mudança. Separar os tipos de ajuda como em [R05](../../CATALOGUE.md#r05) permite identificar o que mudou.
 
@@ -54,7 +56,7 @@ Burt (1997) · *The Contingent Value of Social Capital* · p. 341–342, 347–3
 
 Conectar grupos com fontes de informação distintas pode facilitar a coordenação em funções com autonomia. Na figura 1, cada pessoa tem 5 contatos diretos. Os índices de restrição, que refletem a concentração dos laços diretos e indiretos, são 20,0 e 53,6. Entre gestores da indústria, uma restrição maior se associou a menos anos de antecipação da promoção em relação ao previsto. A promoção também pode ter alterado os laços.
 
-**Precisamos observar os laços antes da promoção e consultar a equação original estimada.** A curva C da figura 6 (p. 358) usa −0,78 e o cálculo da p. 359 usa −0,76. Comparamos ambos com os dois valores da p. 361. Para outro grupo, a curva `8,40 × N^b` com b = −0,76 prevê magnitudes de correlação de cerca de 0,75 e 0,12 quando o número N de pessoas na mesma função é de 24 e 276. O expoente −0,78 não se ajusta ao mesmo arredondamento. O resumo de [N40](../../CATALOGUE.md#n40) relaciona a restrição à prática clínica declarada por médicos, outro desfecho.
+**Precisamos observar os laços antes da promoção e consultar a equação original estimada.** A curva C da figura 6 (p. 358) usa −0,78 e o cálculo da p. 359 usa −0,76. Comparamos ambos com os dois valores da p. 361. Para outro grupo, a curva `8,40 × N^b` com b = −0,76 prevê magnitudes de correlação de cerca de 0,75 e 0,12 quando o número N de pessoas na mesma função é de 24 e 276. O expoente −0,78 não se ajusta ao mesmo arredondamento. O resumo de [N40](../../CATALOGUE.md#n40) relaciona a restrição à prática clínica declarada por médicos, outro desfecho. Nos pontos da curva C correspondentes a N = 50, 100, 150 e 200, os valores lidos na escala da figura 6 ficaram mais próximos das previsões com −0,76. Pode haver um erro de impressão no expoente da figura. A leitura aproximada do gráfico não permite determinar a estimativa original.
 
 <a name="f10"></a>
 
@@ -70,11 +72,11 @@ A cooperação pode ajudar integrantes do grupo e dificultar o acesso de outras 
 
 ## [F11](../../CATALOGUE.md#f11) · Apresentar resultados para duas proposições significa que ambas receberam apoio?
 
-Lin (1999) · *Social Networks and Status Attainment* · p. 471–474, 481–483
+Lin (1999) · *Social Networks and Status Attainment* · p. 471–474, 479, 481–483, 487
 
-Na busca de emprego, usa-se apenas parte dos recursos acessíveis de antemão. A posição inicial e a força do laço podem afetar o acesso a recursos distintos. Das 31 linhas da tabela 1 dessa revisão, 8 apresentam resultados para ambas as proposições.
+Quem procura emprego mobiliza parte dos recursos aos quais tem acesso. Das 31 linhas da tabela 1 (p. 474), 8 apresentam resultados tanto para o efeito da posição de origem quanto para o da força do laço. Em 3 linhas, ambas as proposições são corroboradas sem ressalvas. Com a inclusão dos resultados condicionais, esse número sobe para 5. Se conhecêssemos apenas os subtotais por tipo de modelo e o número de linhas com ambos os resultados, as contagens possíveis seriam de 1 a 3 e de 3 a 6, respectivamente.
 
-**O registro conjunto deixa em aberto o apoio conjunto.** Fixando os subtotais e a sobreposição em cada família de modelos, os pareamentos possíveis dão 1–3 linhas com apoio sem ressalvas a ambas, ou 3–6 incluindo o apoio condicional. Para saber a contagem real, é preciso conferir cada linha. Somar também a tabela de [F12](../../CATALOGUE.md#f12) pode levar à contagem repetida da mesma pesquisa.
+**Sensibilidade à codificação.** A linha 23 apresenta o estudo de Volker e Flap (1997), que utilizou um gerador de posições na Alemanha Oriental, e indica que o efeito do laço foi corroborado. Segundo o texto da p. 479, não se detectou efeito dos laços fracos sobre o maior prestígio ocupacional a que se tinha acesso. O texto e as referências (p. 487) indicam o ano de 1996. Se ambos os registros corresponderem ao mesmo estudo e ao mesmo desfecho, recodificar a célula como “sem respaldo” reduz as contagens para 2 e 4. Não somamos essas contagens às de [F12](../../CATALOGUE.md#f12) devido à possível duplicação de estudos.
 
 <a name="f17"></a>
 
@@ -82,9 +84,9 @@ Na busca de emprego, usa-se apenas parte dos recursos acessíveis de antemão. A
 
 Putnam (2000) · *Thinking about Social Change in America* · *Bowling Alone*, versão on-line do capítulo 1 · ISBN 0-684-83283-6
 
-Um laço pode cumprir as duas funções conforme a fronteira considerada. Imagine que os vizinhos A e B tenham ocupações diferentes e que as ocupações de X e Y sejam desconhecidas. Os pares em contato são AX, XB, XY e YA. Cada pessoa tem uma única ocupação.
+Putnam trata a coesão interna e a formação de pontes como dimensões que admitem gradações. Relata que não encontrou medidas nacionais confiáveis e abrangentes que permitissem distingui-las (versão on-line, p. 14). No exemplo hipotético, **as quatro pessoas moram no mesmo bairro**. Os laços são AX, XB, XY e YA. Cada pessoa tem uma única ocupação. A e B têm ocupações distintas e as de X e Y são desconhecidas.
 
-**Se houver apenas 2 ocupações,** de 1 a 3 pares ligarão ocupações diferentes. X terá necessariamente a mesma ocupação de A ou de B. Com 3 ocupações, os 4 pares podem atravessar a fronteira. Como em [R08](../../CATALOGUE.md#r08), convém considerar as oportunidades de encontro e perguntar separadamente se houve troca de informações. Não pudemos conferir a paginação impressa nem as notas finais.
+**Se houver apenas 2 ocupações,** de 1 a 3 pares ligarão ocupações diferentes. X terá necessariamente a mesma ocupação de A ou de B. Com 3 ocupações, os 4 pares podem atravessar a fronteira. Como em [R08](../../CATALOGUE.md#r08), convém considerar as oportunidades de encontro e perguntar separadamente se houve troca de informações. Não pudemos conferir a paginação impressa nem as notas finais. Se apenas A e B morarem no mesmo bairro e X e Y morarem em outros dois bairros distintos entre si, haverá 0 pares de moradores do mesmo bairro com ocupações diferentes. Trata-se de uma das formas possíveis de operacionalizar os conceitos.
 
 <a name="f12"></a>
 
@@ -112,9 +114,9 @@ As oportunidades de encontro e a velocidade de dissolução dos laços também a
 
 Vaisey & Lizardo (2010) · *Can Cultural Worldviews Influence Network Composition?* · p. 1602–1608, 1611–1613
 
-Valores incompatíveis podem reduzir o contato. Entre os que escolheram inicialmente a felicidade como critério moral, o número esperado de amigos que, segundo as respostas posteriores, faziam trabalho voluntário regular foi cerca de 26,3% menor que entre os que escolheram o conselho de um adulto respeitado. O valor vem do coeficiente ajustado −0,305 da tabela 1. Distinguir mudança de comportamento e troca de amigos exige acompanhar as mesmas pessoas. [N03](../../CATALOGUE.md#n03) também discute seleção e influência.
+Na amostra de adolescentes dos Estados Unidos, 6 dos 12 coeficientes relativos às visões de mundo da tabela 1 (p. 1606) foram significativos ao nível de 5%. O relativismo moral não foi significativo em nenhum dos três modelos. O coeficiente de maior valor absoluto foi −0,305. Entre os que escolheram a felicidade como critério de julgamento moral, o número esperado de amigos que, segundo os entrevistados, faziam trabalho voluntário regularmente na segunda onda da pesquisa foi 26,3% menor que entre os que escolheram o conselho de um adulto respeitado. Como os próprios entrevistados relataram o comportamento dos amigos, mesmo o acompanhamento dos mesmos amigos não permite separar plenamente mudanças de comportamento de mudanças de percepção. [N03](../../CATALOGUE.md#n03) também distingue seleção e influência.
 
-**A concordância nas respostas sobre valores é outra questão.** Na nota 6, subtraindo a concordância ao acaso de 52,6% da observada de 66% nas duas categorias e dividindo o resultado pela diferença entre 100% e a concordância ao acaso, obtemos 28,27%. Com a mesma amostra e os mesmos pesos, nem o arredondamento permite chegar aos 32% publicados por essa fórmula. Precisamos da tabela de transição e do método de ajuste.
+**A concordância nas respostas sobre valores é outra questão.** Na nota 6, subtraindo a concordância ao acaso de 52,6% da observada de 66% nas duas categorias e dividindo o resultado pela diferença entre 100% e a concordância ao acaso, obtemos 28,27%. Com a mesma amostra e os mesmos pesos, nem o arredondamento permite chegar aos 32% publicados por essa fórmula. Precisamos da tabela de transição e do método de ajuste. O texto da p. 1608 informa que 33% mudaram de categoria. Isso implica uma concordância de 67%, equivalente a cerca de 30,4% após o mesmo ajuste.
 
 <a name="r07"></a>
 
@@ -122,9 +124,9 @@ Valores incompatíveis podem reduzir o contato. Entre os que escolheram inicialm
 
 Desmond (2012) · *Disposable Ties and the Urban Poor* · p. 1300–1303, 1316–1321, 1328–1330
 
-A urgência de conseguir moradia pode levar pessoas que acabaram de se conhecer a compartilhar recursos importantes. A observação participante registrou tanto o reencontro quanto a retirada de uma oferta de hospedagem. Além dos tipos de ajuda discutidos em [R05](../../CATALOGUE.md#r05), o momento e a direção importam.
+No episódio documentado por meio de observação participante, a pessoa que havia dado hospedagem pagou despesas de ambas no reencontro. A outra pessoa concordou em hospedá-la, mas depois voltou atrás no compromisso assumido (p. 1316–1318). Além do tipo de recurso, discutido em [R05](../../CATALOGUE.md#r05), importam o momento e a direção da transferência.
 
-**Suponha que A tenha hospedado B e depois tenha parado.** Se B mais tarde hospedar A, haverá 1 nova hospedagem e 0 retomadas na direção original. Os motivos para o reencontro podem ter mudado. Precisamos acompanhar separadamente pedidos e estadias efetivas. O fim da observação não estabelece uma ruptura permanente.
+**Exemplo hipotético.** A hospedou B e depois deixou de fazê-lo. Se, no reencontro, A pagar uma despesa de B, as novas transferências de A para B somam 0 quando se conta apenas a hospedagem e 1 quando se incluem as despesas. Se B voltar atrás no compromisso de hospedar A, não haverá estadia. Se B de fato hospedar A, haverá 1 estadia no sentido inverso. O fim da observação não permite concluir que o laço se rompeu em definitivo.
 
 <a name="r22"></a>
 
@@ -134,7 +136,7 @@ Selden & Goodie (2018) · *Review of the effects of Five Factor Model personalit
 
 A tendência a iniciar relações pode diferir da probabilidade de ser escolhido. A tabela 2 e a p. 8 associam positivamente a extroversão às indicações recebidas para liderança, sem associação clara com as indicações feitas. O resumo da p. 10 inverte a direção. Essas medidas também diferem do tamanho da rede pessoal de [R03](../../CATALOGUE.md#r03).
 
-**Inverter a direção apenas ajuda a investigar a divergência.** Aplicamos o resumo aos dois tipos de liderança e agrupamos a falta de significância com a falta de evidência de aumento. Entre 7 itens, incluindo a abertura à experiência, a inversão concilia 6 e deixa 1 sem verificação. No resumo do estudo original [R23](../../CATALOGUE.md#r23), Emery, Calvard e Pierce (2013) relatam que tanto a maior extroversão quanto a maior abertura se associaram a receber mais indicações nos dois tipos de liderança, voltada para as relações e voltada para as tarefas. Menor abertura também se associou a fazer menos indicações de liderança relacional. A [comparação](../bridges/README.pt-BR.md#r23) deixa em aberto as indicações feitas para a extroversão e as de tarefa feitas para a abertura. Consultamos o resumo de [R27](../../CATALOGUE.md#r27). Faltam as tabelas de coeficientes dos dois estudos e a versão final da revisão.
+**Inversão do sentido das indicações.** Aplicamos a mesma síntese aos dois tipos de liderança e agrupamos a ausência de significância estatística e a falta de evidência de aumento. Na tabela 2 da prova tipográfica (p. 6), a abertura à experiência não apresentou associação significativa com o número de indicações feitas para a liderança orientada para tarefas (grau de saída, `8T` em `ns`, nota c da p. 7). Na p. 14, o texto descreve uma associação positiva com as indicações recebidas para esse tipo de liderança. Inverter o sentido concilia 6 dos 7 registros e deixa 1 divergência nesse ponto. No resumo do estudo original [R23](../../CATALOGUE.md#r23), Emery, Calvard e Pierce (2013) relatam que tanto a maior extroversão quanto a maior abertura se associaram a receber mais indicações nos dois tipos de liderança, voltada para as relações e voltada para as tarefas. Esses resultados dizem respeito às indicações recebidas. Menor abertura também se associou a fazer menos indicações de liderança relacional. A [comparação](../bridges/README.pt-BR.md#r23) deixa em aberto as indicações feitas para a extroversão e as de tarefa feitas para a abertura. Consultamos o resumo de [R27](../../CATALOGUE.md#r27). Faltam as tabelas de coeficientes dos dois estudos e a versão final da revisão.
 
 <a name="r03"></a>
 
@@ -155,4 +157,4 @@ Procure o mesmo código bibliográfico nas duas implementações para comparar o
 
 ---
 
-A pessoa responsável pela pesquisa escolheu o tema. O OpenAI Codex redigiu e traduziu as explicações com base nas notas de conferência das fontes, implementou os cálculos e fez verificações internas. As duas linguagens de programação produziram resultados concordantes. Não houve reanálise dos dados originais nem revisão independente.
+A pessoa responsável pela pesquisa definiu o escopo. O OpenAI Codex (`gpt-6.3-astra`, nível de esforço de raciocínio `ultra`) realizou a análise, a tradução, a implementação e as verificações internas. A concordância entre linguagens não equivale a uma reanálise dos dados originais. [Modelos e configurações dos revisores e abrangência da conferência das fontes](../../../../RESEARCH.md#pt-br).

@@ -1,6 +1,6 @@
 id	year	authors	title	venue	url	level	locator
 F01	1902	Georg Simmel	The Number of Members as Determining the Sociological Form of the Group. II	American Journal of Sociology 8(2), 158–196	https://doi.org/10.1086/211128	body	pp. 166-170, 172-173, 175, 182-184
-F02	1973	Mark S. Granovetter	The Strength of Weak Ties	American Journal of Sociology 78(6), 1360–1380	https://doi.org/10.1086/225469	body	pp. 1361-1365, 1371-1375
+F02	1973	Mark S. Granovetter	The Strength of Weak Ties	American Journal of Sociology 78(6), 1360–1380	https://doi.org/10.1086/225469	body	pp. 1361-1366, 1371-1375
 F03	1977	Linton C. Freeman	A Set of Measures of Centrality Based on Betweenness	Sociometry 40(1), 35–41	https://doi.org/10.2307/3033543	record	Table of contents
 F04	1981	Nan Lin; Walter M. Ensel; John C. Vaughn	Social Resources and Strength of Ties: Structural Factors in Occupational Status Attainment	American Sociological Review 46(4), 393–405	https://doi.org/10.2307/2095260	abstract	Abstract of the 1981 journal article, distinct from the 1980 conference paper
 F05	1986	Nan Lin; Mary Dumin	Access to Occupations through Social Ties	Social Networks 8(4), 365–385	https://doi.org/10.1016/0378-8733(86)90003-1	body	pp. 368-369
@@ -9,7 +9,7 @@ F07	1992	Ronald S. Burt	Structural Holes: The Social Structure of Competition	Ha
 F08	1997	Ronald S. Burt	The Contingent Value of Social Capital	Administrative Science Quarterly 42(2), 339–365	https://doi.org/10.2307/2393923	body	pp. 341–342, 347–349, 352–356, 358–361 (Figure 6 and examples)
 F09	1997	R. G. Rumbaut	Assimilation and Its Discontents: Between Rhetoric and Reality	International Migration Review 31(4), 923–960	https://doi.org/10.1177/019791839703100406	record	Bibliography
 F10	1998	Alejandro Portes	Social Capital: Its Origins and Applications in Modern Sociology	Annual Review of Sociology 24, 1–24	https://doi.org/10.1146/annurev.soc.24.1.1	body	pp. 3–9, 15–22
-F11	1999	Nan Lin	Social Networks and Status Attainment	Annual Review of Sociology 25, 467–487	https://doi.org/10.1146/annurev.soc.25.1.467	body	pp. 471-474, Table 1, pp. 481-483
+F11	1999	Nan Lin	Social Networks and Status Attainment	Annual Review of Sociology 25, 467–487	https://doi.org/10.1146/annurev.soc.25.1.467	body	pp. 471–474, Table 1, pp. 479, 481–483
 F12	2001	Nan Lin	Social Capital and Status Attainment: A Research Tradition	Social Capital: A Theory of Social Structure and Action, Cambridge University Press, Chapter 6, 78–98	https://doi.org/10.1017/CBO9780511815447.007	body	pp. 78-79, 82-85, 92-95
 F13	2011	Katherine Stovel; Benjamin Golub; Eva M. Meyersson Milgrom	Stabilizing brokerage	Proceedings of the National Academy of Sciences 108 (Supplement 4), 21326–21332	https://doi.org/10.1073/pnas.1100920108	body	pp. 21326-21331
 F14	2011	Benjamin Cornwell	Independence Through Social Networks: Bridging Potential Among Older Women and Men	The Journals of Gerontology: Series B 66B(6), 782–794	https://doi.org/10.1093/geronb/gbr111	body	Network Bridging Potential, Selection Issues, Table A1
@@ -18,4 +18,4 @@ F16	2025	M. Hoffman; C. Stadtfeld; T. Elmer	Dyadic Isolation in Social Interacti
 F17	2000	Robert D. Putnam	Thinking about Social Change in America	Bowling Alone: The Collapse and Revival of American Community, Simon & Schuster, Chapter 1	https://iucat.iu.edu/catalog/18691173	body	Chapter 1, web edition, ISBN 0-684-83283-6 (bonding and bridging, no print pagination)
 F18	1989	Roger V. Gould; Roberto M. Fernandez	Structures of Mediation: A Formal Approach to Brokerage in Transaction Networks	Sociological Methodology 19, 89–126	https://doi.org/10.2307/270949	record	Bibliographic details in F15, p. 156. Typology discussed via F15, pp. 142–143
 F19	1950	Georg Simmel	The Triad	The Sociology of Georg Simmel, Free Press, 145–169	-	record	F15, pp. 141–142, 157. Translated and edited by K. H. Wolff. Cited edition not examined directly
-F20	1986	Pierre Bourdieu	The Forms of Capital	Handbook of Theory and Research for the Sociology of Education, Greenwood Press, 241–258	-	body	pp. 248–250, 252–253. Edited by J. G. Richardson, translated by Richard Nice. Re-edited text p. 21 compared separately
+F20	1986	Pierre Bourdieu	The Forms of Capital	Handbook of Theory and Research for the Sociology of Education, Greenwood Press, 241–258	-	body	Reprint, pp. 21–22. The entry cites the 1986 chapter edited by J. G. Richardson, translated by Richard Nice. Page correspondence with the first edition remains unverified.

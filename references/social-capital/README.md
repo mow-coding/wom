@@ -1,12 +1,37 @@
-# 사회적 자본과 네트워크
+# 사회연결망의 측정과 추론
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-**친구가 네 명이고, 그중 한 명의 사회경제적 지위가 전체 인구의 중앙값보다 높다면, 나는 다른 계층과 잘 어울리는 걸까?** 그 모임에서 만날 수 있는 사람의 구성이 바뀌면 같은 친구 명단도 다르게 읽힌다.
+이 자료는 연결망에서 관찰한 관계가 어떤 조건에서 사회적 자원이나 중개 기회, 집단 간 접촉의 지표가 될 수 있는지 다룬다. 논문에 명시된 주장과 예제를 위해 추가한 가정을 구분한다.
 
 [문헌 128건과 정정 공지 3건](CATALOGUE.md) · [서지관리 프로그램용 RIS](references.ris) · [wom 처음으로](../../README.md)
 
-## 사회적 자본을 어떻게 셀까?
+## [논문의 주장과 실행 가능한 반례](studies/claims/README.md)
+
+[유대의 강도·제약·동원 가능한 자원·동류성](studies/core/README.md)에서는 네 저작의 핵심 명제를 비교한다. 같은 집단의 친구가 절반을 차지해도, 접촉 가능한 사람 중 같은 집단의 비율이 25%인지 75%인지에 따라 기준과의 차이는 +25%포인트 또는 −25%포인트가 된다.
+
+[판본과 검토 범위](studies/review-05.tsv) · [판본별 검토와 AI 기여](studies/claims/README.md#coverage)
+
+광범위한 문헌 목록과 별도로 핵심 28건을 선정했다. Claude는 05판의 19건에서 원문 또는 다른 판본과 대조했다. 9건은 원문 대조 전이며 추가 사례 11건 중 4건도 판정을 보류했다. 06판은 재검토 전이다.
+
+검산은 두 구현이 내놓은 값의 일치와 문헌 판독의 정확성을 구분한다. 5편에서 두 작업의 판독 기록이 있는 7개 항목을 별도 대조한다. 두 구현에 같은 오류를 넣는 시험 3건도 함께 제공한다.
+
+[TSV](studies/calculations/source-values.tsv) · [Python](studies/calculations/check.py) · [JavaScript](studies/core/rules.mjs) · [SQLite](studies/core/homophily.sql)
+
+```sh
+python -B references/social-capital/studies/core/check.py
+python -B references/social-capital/studies/calculations/test_mutations.py
+```
+
+입력 유형과 정밀도를 비교하기 위해 R08을 Rust로 구현했다. Rust 2021과 링커가 있으면 선택 검사를 실행할 수 있다.
+
+[Rust](studies/ports/homophily.rs) · [R08](studies/core/README.md#r08) · [JSON](studies/core/cases.json)
+
+```sh
+python -B references/social-capital/studies/ports/check.py
+```
+
+## 분석 단위와 근거
 
 일자리를 알려 줄 수 있는 지인이 여럿이어도 같은 공고를 전해 줬을 수 있다. 반대로 명단 길이가 그대로여도 이름은 전부 바뀔 수 있다. 이 구분을 놓치지 않도록 사람, 관계, 자원, 관찰 시점을 따로 세었다.
 
@@ -32,7 +57,7 @@ python -B references/social-capital/studies/comparisons/check.py
 | 취업할 때 도움을 청할 수 있는 사람과 실제로 도와준 사람은 어떻게 다를까? | [자원, 중개와 순환 논증](concepts.md#ko) |
 | ‘강한 관계 중 도움을 준 비율’과 ‘도움을 준 관계 중 강한 비율’은 왜 다를까? | [분모, 친구 선택과 관계의 변화](measurement.md#ko) |
 | 세 사람의 소속, 지명 방향, 표본 수를 어떻게 확인할까? | [같은 관계를 다르게 읽는 네 가지 사례](readings.md#ko) |
-| 설문지가 한 명만 적게 했다면 다른 관계는 어떻게 기록할까? | [질문 수, 지명 상한과 결측](questions.md#ko) · [조언 설문](../../README.md) |
+| 설문지가 한 명만 적게 했다면 다른 관계는 어떻게 기록할까? | [질문 수, 지명 상한과 결측](questions.md#ko) · [조언 설문](../../examples/01-advice/README.md) |
 | 이사한 사람 수를 비교할 때 서울의 두 순위표를 행별로 빼도 될까? | [도시, 역할과 건강의 분석 단위](context.md#ko) |
 | 한 사람이 힘이 되면서 부담도 될 수 있을까? | [면담, 관계망 지도와 맥락](interpretation.md#ko) |
 | 누구에게 먼저 권했는지가 마을 전체의 행동을 바꿨을까? | [현장실험, 파급효과와 정정 공지](trials.md#ko) |
@@ -96,4 +121,4 @@ python references/social-capital/twins.py
 
 서지 수정 후에는 [생성기](build.py)를 `--check` 없이 실행한다. 이 검사는 논문의 결론이나 외부 링크의 현재 접속 가능성을 판정하지 않는다.
 
-연구자가 주제와 공개 범위를 정했다. OpenAI Codex가 문헌 선정·근거 대조·사례 설계·구현·번역과 자체 검사를 맡았다. 이번 묶음은 Claude와 외부 연구자의 독립 검토 전이다. [연구 기록과 AI 설정](../../RESEARCH.md#ko)
+연구자가 주제와 범위를 정했다. OpenAI Codex의 주 세션과 보조 세션 3개가 모두 `gpt-6.3-astra`(추론 수준 `ultra`)를 사용해 문헌 선정, 근거 대조, 사례 설계, 구현, 번역과 자체 검사를 분담했다. 05 최초 공개 시점에는 Claude와 외부 연구자의 독립 검토가 완료되지 않았다. [연구 기록과 AI 설정](../../RESEARCH.md#ko)

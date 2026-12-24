@@ -25,34 +25,29 @@ function brokerage() {
     visit(Object.keys(when).sort((i, j) => when[i] - when[j]), Object.keys(arrived), 0);
     return outcomes.sort(numeric);
   }
-  return {example: {followups: match({B: 3, C: 4})}, earlier: match({B: 2, C: 4})};
+  const openPairs = (names, tied) => {
+    let count = 0;
+    for (const x of names) for (const y of names)
+      if (x < y && !tied.includes(x+y) && !tied.includes(y+x)) count++;
+    return count;
+  };
+  return {example: {followups: match({B: 3, C: 4}),
+                    open_pairs: [[], ["AB"]].map(links => openPairs("ABCD", links))},
+          earlier: match({B: 2, C: 4})};
 }
 
-// C01 - Film distributors, pp. 276-277, Table 6. Printed statistics and hypothetical corrections.
+// C01 - Film distributors, pp. 276-277, Table 6, model 3.
+function ratioBounds(coef, se, halfStep) {
+  if (halfStep < 0 || Math.min(coef, se) <= halfStep)
+    throw new Error("Positive intervals required");
+  const ends = x => [x - halfStep, x + halfStep];
+  const ratios = ends(coef).flatMap(x => ends(se).map(y => x / y));
+  return [Math.min(...ratios), Math.max(...ratios)];
+}
+
 function film() {
-  const n = 46, g = 13, b = 2.58, se = 1.96, t = 2.364;
-  const ends = (x, digits) => [x - 0.5 * 10 ** -digits, x + 0.5 * 10 ** -digits];
-  const bs = ends(b, 2), ss = ends(se, 2), ts = ends(t, 3);
-  const ratios = bs.flatMap(x => ss.flatMap(y => ts.map(z => (y / x * z) ** 2)));
-  // For a given hypothetical correction, see whether possible t values
-  // overlap the interval that would round to the printed t.
-  function candidates(correction) {
-    const valid = [];
-    for (let k = 1; k < n; k++) {
-      const factor = Math.sqrt(correction(k));
-      const lo = bs[0] / ss[1] * factor, hi = bs[1] / ss[0] * factor;
-      if (Math.max(lo, ts[0]) <= Math.min(hi, ts[1])) valid.push(k);
-    }
-    return valid;
-  }
-  const combined = k => (n - 1) * g / ((n - k) * (g - 1));
-  const joint = candidates(combined);
-  const possible = bs.flatMap(x => ss.map(y => x / y));
-  return {example: {ratio: b/se, range: [Math.min(...possible), Math.max(...possible)],
-                    reported_t: t},
-          bounds: [Math.min(...ratios), Math.max(...ratios)],
-          simple: candidates(k => n / (n - k)), joint,
-          exampleSE: 2.576 * Math.sqrt(combined(joint[0])) / t};
+  const b = 2.58, se = 1.96, t = 2.364;
+  return {example: {ratio: b/se, range: ratioBounds(b, se, .005), reported_t: t}};
 }
 
 // C02 - Rossman et al., pp. 36-39, 43. Synthetic credits and Table 3 log-odds contrast.
@@ -119,10 +114,9 @@ function retention() {
     }
   }
   const pairs = [...answers.values()].sort(([a, b], [c, d]) => a - c || b - d);
-  const unweighted = 32 / 105, desired = 30.1 / 100;
-  const odds = p => p / (1 - p);
-  return {example: {marked_pct: 100*unweighted, hazard_ratio: 1 / Math.exp(.103)},
-          pairs, unweighted, weight: odds(desired) / odds(unweighted)};
+  const source_counts = [32, 105];
+  return {example: {calculated_pct: 100 * source_counts[0] / source_counts[1], reported_pct: 30.1,
+                    hazard_ratio: 1 / Math.exp(.103)}, source_counts, pairs};
 }
 
 // Positive directed lengths. Compute all shortest-path counts with Dijkstra,
@@ -192,6 +186,18 @@ function helpNetwork() {
 }
 
 // C06 - Student flows, pp. 75-76, 82-83. Published cutoff applied to invented flows.
+function inflowBounds(reported, suppressed, threshold = 5) {
+  if (!Number.isInteger(threshold) || threshold < 1 || !Number.isInteger(suppressed)
+      || suppressed < 0 || reported.some(n => !Number.isInteger(n) || n < threshold))
+    throw new RangeError("Invalid flow or suppression count");
+  const extremes = [0, threshold-1].map(x => [...reported, ...Array(suppressed).fill(x)]);
+  return {
+    origins_at_threshold: reported.length,
+    origins_with_arrivals: extremes.map(row => row.filter(n => n > 0).length),
+    students: extremes.map(row => row.reduce((sum, n) => sum + n, 0))
+  };
+}
+
 function studentFlow() {
   const total = 10000;
   // Rounding up passes exactly when the raw percentage exceeds 1 minus one unit.
@@ -209,30 +215,30 @@ function studentFlow() {
       (sum, u) => sum + 1 + beta * (neighbors.get(u)?.length ?? 0), 0));
   }
   const qualifying_origins = [1, 3].map(k => Array(k).fill(12/k).filter(n => n >= 5).length);
-  return {example: {qualifying_origins}, minimum,
+  for (const args of [[[4], 0], [[5], -1], [[], 1, 0]]) {
+    try { inflowBounds(...args); }
+    catch (err) { if (err instanceof RangeError) continue; throw err; }
+    throw new Error("Invalid suppression inputs accepted");
+  }
+  return {example: {qualifying_origins, bounds: inflowBounds([12], 2)}, minimum,
           incoming: [-1/4, 0, 1/4].map(b => scores(true, b)),
           outgoing: scores(false, 1/4)};
 }
 
-// C07 - Residential mobility, pp. 103-105. One published pair of totals and a synthetic network.
+// C07 - Residential mobility, pp. 103-105, Table 4. Match by district name.
+function netFlow(arrivals, departures) {
+  if (![arrivals, departures].every(n => Number.isInteger(n) && n >= 0))
+    throw new RangeError("Expected two nonnegative event counts");
+  return arrivals - departures;
+}
+
 function mobility() {
-  const n = 25;
-  function score(distance) {
-    const graph = Array.from({length: n}, () => []);
-    let index = 0;
-    for (let a = 0; a < n; a++) {
-      for (let b = a + 1; b < n; b++) {
-        const strength = a === 0 ? 6 : (++index <= 97 ? 2 : 4);
-        const cost = distance(strength);
-        graph[a].push([b, cost]);
-        graph[b].push([a, cost]);
-      }
-    }
-    return betweenness(graph)[0];
-  }
-  const directed = [score(() => 1), score(w => w), score(w => 12/w)];
-  const net_flow = 11784 - 12397; // Published in and out totals for one district.
-  return {example: {net_flow, synthetic_directed: directed}, undirected: directed.at(-1) / 2};
+  let rejected = false;
+  try { netFlow(null, 1); }
+  catch (err) { rejected = err instanceof RangeError; }
+  if (!rejected || netFlow(0, 0) !== 0 || netFlow(1, 0) !== 1)
+    throw new Error("Bad flow boundary");
+  return {example: {net_flow: netFlow(11784, 12397)}};
 }
 
 console.log(JSON.stringify({

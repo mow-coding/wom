@@ -1,5 +1,5 @@
 -- SPDX-License-Identifier: Apache-2.0
--- responses(member, adviser) is loaded by check.py with CHECK(member <> adviser).
+-- check.py loads schema.sql and asserts validation.valid before executing this query.
 WITH members AS (
     SELECT member,
            MAX(adviser = 'UNKNOWN') AS missing,

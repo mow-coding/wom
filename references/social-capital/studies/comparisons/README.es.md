@@ -1,8 +1,8 @@
-# Distintos caminos a la misma observación
+# Procesos compatibles con las mismas observaciones
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Guía de lecturas sobre capital social y redes](../../README.es.md)
+[← Medición e inferencia en redes sociales](../../README.es.md)
 
 Usamos ejemplos ficticios para comprobar cómo afectan los supuestos a las conclusiones.
 
@@ -22,7 +22,9 @@ El resumen trata los vínculos y la seguridad psicológica percibida en un equip
 
 ## [R29](../../CATALOGUE.md#r29)
 
-Según la sección sobre distribución de ingresos en el hogar, emparejamos cada unidad de ingresos con todas las demás. Las unidades pueden incluir varias personas. Para cada unidad promediamos su participación en el ingreso de cada par. Elevamos al cuadrado la distancia de esa media a 0,5 y promediamos entre unidades. Los ingresos 10, 20 y 40 dan aproximadamente 0,03630, igual que si se duplican. Con 0, 0 y 10 el índice queda indefinido por 0/0. No demuestra un intercambio de vivienda por cuidados.
+Una unidad de ingresos puede comprender a varias personas. Para cada unidad se calcula la proporción que le corresponde de los ingresos conjuntos al emparejarla con cada una de las demás unidades. Se promedian esas proporciones, se eleva al cuadrado la diferencia entre el promedio y 0,5 y se promedian los cuadrados entre todas las unidades para obtener Q. El apartado sobre la distribución de los ingresos dentro del hogar especifica que Q = 0,25 cuando una sola unidad percibe todos los ingresos.
+
+**Caso hipotético** · Para los ingresos (10, 20, 40), Q vale aproximadamente 0,03630 y se mantiene al duplicar todos los ingresos. Para (0, 0, 10), Q = 0,25. Si alguna unidad tiene ingresos positivos, la proporción media de cada unidad sin ingresos es 0 tanto si se omiten los pares que dan 0/0 como si se asigna a ambas unidades de esos pares una proporción de 0. Cuando todos los ingresos son 0, en este ejemplo se deja Q sin definir. El índice por sí solo no permite determinar si se intercambiaron cuidados por alojamiento.
 
 <a name="r30"></a>
 
@@ -37,3 +39,5 @@ Compara las dos implementaciones con los mismos valores esperados. Ejecuta el co
 ```sh
 python -B check.py
 ```
+
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Alcance de la revisión y participación de la IA](../../../../RESEARCH.md#es)

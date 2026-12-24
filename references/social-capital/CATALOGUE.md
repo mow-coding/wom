@@ -50,7 +50,9 @@ Georg Simmel (1902). *American Journal of Sociology 8(2), 158–196*
 
 Mark S. Granovetter (1973). *American Journal of Sociology 78(6), 1360–1380*
 
-[https://doi.org/10.1086/225469](<https://doi.org/10.1086/225469>) · **body** · pp. 1361-1365, 1371-1375
+[https://doi.org/10.1086/225469](<https://doi.org/10.1086/225469>) · **body** · pp. 1361-1366, 1371-1375
+
+[05 · A · compared](studies/review-05.tsv) · 1973 issue · 1360–1380 · page images · [scope](studies/claims/README.en.md#coverage)
 
 <a name="f03"></a>
 
@@ -68,6 +70,8 @@ Nan Lin; Walter M. Ensel; John C. Vaughn (1981). *American Sociological Review 4
 
 [https://doi.org/10.2307/2095260](<https://doi.org/10.2307/2095260>) · **abstract** · Abstract of the 1981 journal article, distinct from the 1980 conference paper
 
+[05 · E · limited](studies/review-05.tsv) · metadata · set union example only · bibliography only · [scope](studies/claims/README.en.md#coverage)
+
 <a name="f05"></a>
 
 ### [F05](#group-f) · Access to Occupations through Social Ties
@@ -83,6 +87,8 @@ Nan Lin; Mary Dumin (1986). *Social Networks 8(4), 365–385*
 James S. Coleman (1988). *American Journal of Sociology 94 (Supplement), S95–S120*
 
 [https://doi.org/10.1086/228943](<https://doi.org/10.1086/228943>) · **body** · pp. S106–S107, S111–S115, S119, Tables 1, 2, A1
+
+[05 · A · compared](studies/review-05.tsv) · issue · S95–S120 · page images · [scope](studies/claims/README.en.md#coverage)
 
 <a name="f07"></a>
 
@@ -100,6 +106,8 @@ Ronald S. Burt (1997). *Administrative Science Quarterly 42(2), 339–365*
 
 [https://doi.org/10.2307/2393923](<https://doi.org/10.2307/2393923>) · **body** · pp. 341–342, 347–349, 352–356, 358–361 (Figure 6 and examples)
 
+[05 · A · compared](studies/review-05.tsv) · issue · 339–365 · page images · [scope](studies/claims/README.en.md#coverage)
+
 <a name="f09"></a>
 
 ### [F09](#group-f) · Assimilation and Its Discontents: Between Rhetoric and Reality
@@ -116,13 +124,17 @@ Alejandro Portes (1998). *Annual Review of Sociology 24, 1–24*
 
 [https://doi.org/10.1146/annurev.soc.24.1.1](<https://doi.org/10.1146/annurev.soc.24.1.1>) · **body** · pp. 3–9, 15–22
 
+[05 · A · compared](studies/review-05.tsv) · issue · 1–24 · page images · [scope](studies/claims/README.en.md#coverage)
+
 <a name="f11"></a>
 
 ### [F11](#group-f) · Social Networks and Status Attainment
 
 Nan Lin (1999). *Annual Review of Sociology 25, 467–487*
 
-[https://doi.org/10.1146/annurev.soc.25.1.467](<https://doi.org/10.1146/annurev.soc.25.1.467>) · **body** · pp. 471-474, Table 1, pp. 481-483
+[https://doi.org/10.1146/annurev.soc.25.1.467](<https://doi.org/10.1146/annurev.soc.25.1.467>) · **body** · pp. 471–474, Table 1, pp. 479, 481–483
+
+[05 · A · compared](studies/review-05.tsv) · issue · 467–487 · page images · [scope](studies/claims/README.en.md#coverage)
 
 <a name="f12"></a>
 
@@ -131,6 +143,8 @@ Nan Lin (1999). *Annual Review of Sociology 25, 467–487*
 Nan Lin (2001). *Social Capital: A Theory of Social Structure and Action, Cambridge University Press, Chapter 6, 78–98*
 
 [https://doi.org/10.1017/CBO9780511815447.007](<https://doi.org/10.1017/CBO9780511815447.007>) · **body** · pp. 78-79, 82-85, 92-95
+
+[05 · F · pending](studies/review-05.tsv) · unavailable · ch. 6, p. 93 still needed · internal checks only · [scope](studies/claims/README.en.md#coverage)
 
 <a name="f13"></a>
 
@@ -156,6 +170,8 @@ Katherine Stovel; Lynette Shaw (2012). *Annual Review of Sociology 38, 139–158
 
 [https://doi.org/10.1146/annurev-soc-081309-150054](<https://doi.org/10.1146/annurev-soc-081309-150054>) · **body** · pp. 141–146, 153–154, 156–157, Figures 1–3, p. 141 n. 1
 
+[05 · A · compared](studies/review-05.tsv) · issue · 139–158 · page images · [scope](studies/claims/README.en.md#coverage)
+
 ↳ [F18](#f18) · [F19](#f19)
 
 <a name="f16"></a>
@@ -173,6 +189,8 @@ M. Hoffman; C. Stadtfeld; T. Elmer (2025). *Social Psychology Quarterly 88(2), 2
 Robert D. Putnam (2000). *Bowling Alone: The Collapse and Revival of American Community, Simon &amp; Schuster, Chapter 1*
 
 [https://iucat.iu.edu/catalog/18691173](<https://iucat.iu.edu/catalog/18691173>) · **body** · Chapter 1, web edition, ISBN 0-684-83283-6 (bonding and bridging, no print pagination)
+
+[05 · C · compared](studies/review-05.tsv) · web chapter · 1–21, no print pagination or endnotes · web copy · [scope](studies/claims/README.en.md#coverage)
 
 <a name="f18"></a>
 
@@ -200,7 +218,9 @@ Georg Simmel (1950). *The Sociology of Georg Simmel, Free Press, 145–169*
 
 Pierre Bourdieu (1986). *Handbook of Theory and Research for the Sociology of Education, Greenwood Press, 241–258*
 
-**body** · pp. 248–250, 252–253. Edited by J. G. Richardson, translated by Richard Nice. Re-edited text p. 21 compared separately
+**body** · Reprint, pp. 21–22. The entry cites the 1986 chapter edited by J. G. Richardson, translated by Richard Nice. Page correspondence with the first edition remains unverified.
+
+[05 · C · compared](studies/review-05.tsv) · reprint attributed to 2004 · 15–29, esp. 21. 1986 pagination unverified · page images · [scope](studies/claims/README.en.md#coverage)
 
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 
@@ -234,6 +254,8 @@ Matthew E. Brashears; Laura Aufderheide Brashears; Nicolas L. Harder (2020). *Ne
 
 [https://doi.org/10.1017/nws.2020.6](<https://doi.org/10.1017/nws.2020.6>) · **body** · pp. 367–369, 375
 
+[05 · D · pending](studies/review-05.tsv) · abstract · 367–369 still needed · abstract only · [scope](studies/claims/README.en.md#coverage)
+
 <a name="r04"></a>
 
 ### [R04](#group-r) · Brothers’ Keepers: Situating Kinship Relations in Broader Networks of Social Support
@@ -249,6 +271,8 @@ Barry Wellman; Scot Wortley (1989). *Sociological Perspectives 32(3), 273–306*
 Barry Wellman; Scot Wortley (1990). *American Journal of Sociology 96(3), 558–588*
 
 [https://doi.org/10.1086/229572](<https://doi.org/10.1086/229572>) · **body** · pp. 561-569, 577, Tables 1-3
+
+[05 · A · compared](studies/review-05.tsv) · issue · 558–588 · page images · [scope](studies/claims/README.en.md#coverage)
 
 <a name="r06"></a>
 
@@ -266,6 +290,8 @@ Matthew Desmond (2012). *American Journal of Sociology 117(5), 1295–1335*
 
 [https://doi.org/10.1086/663574](<https://doi.org/10.1086/663574>) · **body** · pp. 1300–1303, 1316–1321, 1328–1330
 
+[05 · A · compared](studies/review-05.tsv) · issue · 1295–1335 · page images · [scope](studies/claims/README.en.md#coverage)
+
 <a name="r08"></a>
 
 ### [R08](#group-r) · Birds of a Feather: Homophily in Social Networks
@@ -273,6 +299,8 @@ Matthew Desmond (2012). *American Journal of Sociology 117(5), 1295–1335*
 Miller McPherson; Lynn Smith-Lovin; James M. Cook (2001). *Annual Review of Sociology 27, 415–444*
 
 [https://doi.org/10.1146/annurev.soc.27.1.415](<https://doi.org/10.1146/annurev.soc.27.1.415>) · **body** · pp. 418-421, 431-433, 435-438
+
+[05 · A · compared](studies/review-05.tsv) · issue · 415–444 · page images · [scope](studies/claims/README.en.md#coverage)
 
 <a name="r09"></a>
 
@@ -314,6 +342,8 @@ Stephen Vaisey; Omar Lizardo (2010). *Social Forces 88(4), 1595–1618*
 
 [https://doi.org/10.1353/sof.2010.0009](<https://doi.org/10.1353/sof.2010.0009>) · **body** · pp. 1602–1613, 1618
 
+[05 · A · compared](studies/review-05.tsv) · issue · 1595–1618 · page images · [scope](studies/claims/README.en.md#coverage)
+
 <a name="r14"></a>
 
 ### [R14](#group-r) · Decay functions
@@ -329,6 +359,8 @@ Ronald S. Burt (2000). *Social Networks 22(1), 1–28*
 J. Miller McPherson; Pamela A. Popielarz; Sonja Drobnic (1992). *American Sociological Review 57(2), 153–170*
 
 [https://doi.org/10.2307/2096202](<https://doi.org/10.2307/2096202>) · **body** · pp. 153–170, especially pp. 159–165, Tables 1–2 and note 18
+
+[05 · E · pending](studies/review-05.tsv) · metadata · 163 and Table 1 still needed · bibliography only · [scope](studies/claims/README.en.md#coverage)
 
 <a name="r16"></a>
 
@@ -386,6 +418,8 @@ Mary Selden; Adam S. Goodie (2018). *Social Networks 52, 81–99*
 
 [https://doi.org/10.1016/j.socnet.2017.05.007](<https://doi.org/10.1016/j.socnet.2017.05.007>) · **body** · Article in press (2017), pp. 2–8, 10, 12, 14, Tables 1–2. Issue pagination not compared
 
+[05 · C · compared](studies/review-05.tsv) · 2017 proof · 1–19, Table 2. 2018 issue not checked · page images · [scope](studies/claims/README.en.md#coverage)
+
 <a name="r23"></a>
 
 ### [R23](#group-r) · Leadership as an emergent group process: A social network study of personality and leadership
@@ -393,6 +427,8 @@ Mary Selden; Adam S. Goodie (2018). *Social Networks 52, 81–99*
 Cécile Emery; Thomas S. Calvard; Meghan E. Pierce (2013). *Group Processes &amp; Intergroup Relations 16(1), 28–45*
 
 [https://doi.org/10.1177/1368430212461835](<https://doi.org/10.1177/1368430212461835>) · **abstract** · Abstract. Direction of leadership nominations
+
+[05 · D · limited](studies/review-05.tsv) · publisher abstract · nomination directions · abstract only · [scope](studies/claims/README.en.md#coverage)
 
 <a name="r24"></a>
 
@@ -402,6 +438,8 @@ Maarten Selfhout; William Burk; Susan Branje; Jaap Denissen; Marcel Van Aken; Wi
 
 [https://doi.org/10.1111/j.1467-6494.2010.00625.x](<https://doi.org/10.1111/j.1467-6494.2010.00625.x>) · **body** · Friendship Nominations, Table 2, Effects of Personality Traits, Limitations
 
+[05 · E · pending](studies/review-05.tsv) · metadata · Table 2 still needed · bibliography only · [scope](studies/claims/README.en.md#coverage)
+
 <a name="r25"></a>
 
 ### [R25](#group-r) · Assessment of Social Network Change in a National Longitudinal Survey
@@ -410,6 +448,8 @@ Benjamin Cornwell; L. Philip Schumm; Edward O. Laumann; Juyeon Kim; Young-Jin Ki
 
 [https://doi.org/10.1093/geronb/gbu037](<https://doi.org/10.1093/geronb/gbu037>) · **body** · pp. S75–S81, in particular S77, S79–S80
 
+[05 · B · compared](studies/review-05.tsv) · article · roster counts · selected text · [scope](studies/claims/README.en.md#coverage)
+
 <a name="r26"></a>
 
 ### [R26](#group-r) · Social Networks in the NSHAP Study: Rationale, Measurement, and Preliminary Findings
@@ -417,6 +457,8 @@ Benjamin Cornwell; L. Philip Schumm; Edward O. Laumann; Juyeon Kim; Young-Jin Ki
 Benjamin Cornwell; L. Philip Schumm; Edward O. Laumann; J. Graber (2009). *The Journals of Gerontology, Series B: Psychological Sciences and Social Sciences 64B(Suppl 1), i47–i55*
 
 [https://doi.org/10.1093/geronb/gbp042](<https://doi.org/10.1093/geronb/gbp042>) · **body** · pp. i47–i49, Table 1 and note
+
+[05 · B · compared](studies/review-05.tsv) · article · Table 1 · selected text · [scope](studies/claims/README.en.md#coverage)
 
 <a name="r27"></a>
 
@@ -434,13 +476,19 @@ Mathis Schulte; N. Andrew Cohen; Katherine J. Klein (2012). *Organization Scienc
 
 [https://doi.org/10.1287/orsc.1100.0582](<https://doi.org/10.1287/orsc.1100.0582>) · **abstract** · Abstract. Changing network ties and perceptions
 
+[05 · E · limited](studies/review-05.tsv) · metadata · order of events example only · bibliography only · [scope](studies/claims/README.en.md#coverage)
+
 <a name="r29"></a>
 
 ### [R29](#group-r) · Does a House Divided Stand? Kinship and the Continuity of Shared Living Arrangements
 
 Jennifer E. Glick; Jennifer Van Hook (2011). *Journal of Marriage and Family 73(5), 1149–1164*
 
-[https://pmc.ncbi.nlm.nih.gov/articles/PMC3258516/](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3258516/>) · **body** · Abstract and discussion of household income distribution
+[https://doi.org/10.1111/j.1741-3737.2011.00869.x](<https://doi.org/10.1111/j.1741-3737.2011.00869.x>) · **body** · Intrahousehold income distribution, including the one-earner example
+
+↳ [Record](https://pmc.ncbi.nlm.nih.gov/articles/PMC3258516/)
+
+[05 · B · compared](studies/review-05.tsv) · article · Intrahousehold income distribution · selected text · [scope](studies/claims/README.en.md#coverage)
 
 <a name="r30"></a>
 
@@ -450,6 +498,8 @@ Paweł Smółka; Michał Szulawski (2011). *Education of Economists and Managers
 
 [https://doi.org/10.5604/01.3001.0009.5542](<https://doi.org/10.5604/01.3001.0009.5542>) · **abstract** · Abstract
 
+[05 · E · limited](studies/review-05.tsv) · metadata · loss functions example only · bibliography only · [scope](studies/claims/README.en.md#coverage)
+
 <a name="r31"></a>
 
 ### [R31](#group-r) · I am so Happy ’Cause Today I Found My Friend: Friendship and Personality as Predictors of Happiness
@@ -457,6 +507,8 @@ Paweł Smółka; Michał Szulawski (2011). *Education of Economists and Managers
 Melikşah Demir; Lesley A. Weitekamp (2007). *Journal of Happiness Studies 8(2), 181–211*
 
 [https://doi.org/10.1007/s10902-006-9012-7](<https://doi.org/10.1007/s10902-006-9012-7>) · **abstract** · Abstract. Read the 58% figure with X03
+
+[05 · E · pending](studies/review-05.tsv) · metadata · X03, p. 213 still needed · bibliography only · [scope](studies/claims/README.en.md#coverage)
 
 ↳ [X03](#x03)
 
@@ -466,7 +518,11 @@ Melikşah Demir; Lesley A. Weitekamp (2007). *Journal of Happiness Studies 8(2),
 
 James S. House; Karl R. Landis; Debra Umberson (1988). *Science 241(4865), 540–545*
 
-[https://pubmed.ncbi.nlm.nih.gov/3399889/](<https://pubmed.ncbi.nlm.nih.gov/3399889/>) · **body** · pp. 540–544, Figures 1–2 and references 20–26
+[https://doi.org/10.1126/science.3399889](<https://doi.org/10.1126/science.3399889>) · **body** · pp. 540–544, Figures 1–2 and references 20–26
+
+↳ [Record](https://pubmed.ncbi.nlm.nih.gov/3399889/)
+
+[05 · D · pending](studies/review-05.tsv) · abstract · Figures 1–2 still needed · abstract only · [scope](studies/claims/README.en.md#coverage)
 
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 
@@ -484,6 +540,8 @@ James S. House; Karl R. Landis; Debra Umberson (1988). *Science 241(4865), 540�
 
 [https://doi.org/10.20879/kjjcs.2018.62.5.008](<https://doi.org/10.20879/kjjcs.2018.62.5.008>) · **body** · pp. 264–266, 268–270, 276–279, Tables 6–7
 
+[05 · D · pending](studies/review-05.tsv) · abstract · 276–277 Table 6 still needed · abstract only · [scope](studies/claims/README.en.md#coverage)
+
 <a name="c02"></a>
 
 ### [C02](#group-c) · I’d Like to Thank the Academy, Team Spillovers, and Network Centrality
@@ -491,6 +549,8 @@ James S. House; Karl R. Landis; Debra Umberson (1988). *Science 241(4865), 540�
 Gabriel Rossman; Nicole Esparza; Phillip Bonacich (2010). *American Sociological Review 75(1), 31–51*
 
 [https://doi.org/10.1177/0003122409359164](<https://doi.org/10.1177/0003122409359164>) · **body** · pp. 36-39, 43, Table 3
+
+[05 · E · pending](studies/review-05.tsv) · metadata · 43 Table 3 still needed · bibliography only · [scope](studies/claims/README.en.md#coverage)
 
 <a name="c03"></a>
 
@@ -508,13 +568,19 @@ Gabriel Rossman; Nicole Esparza; Phillip Bonacich (2010). *American Sociological
 
 [https://doi.org/10.16983/kjsp.2021.18.1.31](<https://doi.org/10.16983/kjsp.2021.18.1.31>) · **body** · pp. 36-41, Table 2, Figure 1
 
+[05 · A · compared](studies/review-05.tsv) · issue · 31–48 · page images · [scope](studies/claims/README.en.md#coverage)
+
 <a name="c05"></a>
 
 ### [C05](#group-c) · 중등학교 여학생들의 도움 네트워크 분석
 
 김정은; 이한주 (2021). *학습자중심교과교육연구 21(2), 921–942*
 
-[https://scholar.kyobobook.co.kr/article/detail/4010028081460](<https://scholar.kyobobook.co.kr/article/detail/4010028081460>) · **body** · pp. 926-927, 930-931, Table 2
+[https://doi.org/10.22251/jlcci.2021.21.2.921](<https://doi.org/10.22251/jlcci.2021.21.2.921>) · **body** · pp. 926-927, 930-931, Table 2
+
+↳ [Record](https://scholar.kyobobook.co.kr/article/detail/4010028081460)
+
+[05 · D · pending](studies/review-05.tsv) · abstract · 930–931 Table 2 still needed · abstract only · [scope](studies/claims/README.en.md#coverage)
 
 <a name="c06"></a>
 
@@ -524,6 +590,8 @@ Gabriel Rossman; Nicole Esparza; Phillip Bonacich (2010). *American Sociological
 
 [https://doi.org/10.32465/ksocio.2019.29.2.003](<https://doi.org/10.32465/ksocio.2019.29.2.003>) · **body** · pp. 73-77, 82-83
 
+[05 · A · compared](studies/review-05.tsv) · issue · 67–92 · page images · [scope](studies/claims/README.en.md#coverage)
+
 <a name="c07"></a>
 
 ### [C07](#group-c) · 서울시 1인가구의 공간분포과 주거이동 분석
@@ -531,6 +599,8 @@ Gabriel Rossman; Nicole Esparza; Phillip Bonacich (2010). *American Sociological
 변미리; 민보경; 박민진 (2019). *한국인구학 42(4), 91–119*
 
 [https://doi.org/10.31693/KJPS.2019.12.42.4.91](<https://doi.org/10.31693/KJPS.2019.12.42.4.91>) · **body** · pp. 98, 103-105, Table 4
+
+[05 · D · pending](studies/review-05.tsv) · abstract · 105 Table 4 still needed · abstract only · [scope](studies/claims/README.en.md#coverage)
 
 <a name="c08"></a>
 
@@ -548,6 +618,8 @@ Ichiro Kawachi; Lisa F. Berkman (2000). *Social Epidemiology, Oxford University 
 
 [https://academic.oup.com/book/55060/chapter-abstract/422873159](<https://academic.oup.com/book/55060/chapter-abstract/422873159>) · **body** · pp. 174–179, 181–187, 189, Table 8-2
 
+[05 · E · pending](studies/review-05.tsv) · metadata · 183 Table 8-2 still needed · bibliography only · [scope](studies/claims/README.en.md#coverage)
+
 <a name="c10"></a>
 
 ### [C10](#group-c) · Bonding versus bridging social capital and their associations with self rated health: a multilevel analysis of 40 US communities
@@ -555,6 +627,8 @@ Ichiro Kawachi; Lisa F. Berkman (2000). *Social Epidemiology, Oxford University 
 D. Kim; S. V. Subramanian; I. Kawachi (2006). *Journal of Epidemiology &amp; Community Health 60(2), 116–122*
 
 [https://doi.org/10.1136/jech.2005.038281](<https://doi.org/10.1136/jech.2005.038281>) · **body** · Independent variables, Tables 1–5, Discussion
+
+[05 · B · compared](studies/review-05.tsv) · article · methods, tables 1, 3 and 5, discussion · selected text · [scope](studies/claims/README.en.md#coverage)
 
 <a name="c11"></a>
 
@@ -564,13 +638,17 @@ D. Kim; S. V. Subramanian; I. Kawachi (2006). *Journal of Epidemiology &amp; Com
 
 [https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01430915](<https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01430915>) · **body** · Abstract, pp. 71–73, 79–80, Table 4
 
+[05 · D · pending](studies/review-05.tsv) · abstract · 79–80, Table 4 still needed · abstract only · [scope](studies/claims/README.en.md#coverage)
+
 <a name="c12"></a>
 
 ### [C12](#group-c) · The Collective Dynamics of Smoking in a Large Social Network
 
 Nicholas A. Christakis; James H. Fowler (2008). *New England Journal of Medicine 358(21), 2249–2258*
 
-[https://doi.org/10.1056/NEJMsa0706154](<https://doi.org/10.1056/NEJMsa0706154>) · **body** · pp. 2251, 2255, Figure 4
+[https://doi.org/10.1056/NEJMsa0706154](<https://doi.org/10.1056/NEJMsa0706154>) · **body** · pp. 2251, 2255. Figure 4 caption separately checked in the author manuscript
+
+[05 · C · compared](studies/review-05.tsv) · author manuscript · methods, results and Figure 4 caption · selected text · [scope](studies/claims/README.en.md#coverage)
 
 <a name="c13"></a>
 
@@ -596,6 +674,8 @@ ChangHwan Kim; Harris Hyun-Soo Kim (2023). *Journal of Health and Social Behavio
 
 [https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07291312](<https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07291312>) · **body** · pp. 8-11, 15-16
 
+[05 · D · pending](studies/review-05.tsv) · abstract · 9–10 and 15–16 still needed · abstract only · [scope](studies/claims/README.en.md#coverage)
+
 <a name="c16"></a>
 
 ### [C16](#group-c) · Age-Specific Changes in the Effects of Social Connectedness and Loneliness on Depressive Symptoms: Evidence From the Korean Longitudinal Study of Ageing Before and During the COVID-19 Pandemic
@@ -603,6 +683,8 @@ ChangHwan Kim; Harris Hyun-Soo Kim (2023). *Journal of Health and Social Behavio
 Juyeon Kim; Jungtaek Lee (2024). *Psychiatry Investigation 21(5), 475–486*
 
 [https://doi.org/10.30773/pi.2023.0268](<https://doi.org/10.30773/pi.2023.0268>) · **body** · pp. 477-483, Tables 1-4
+
+[05 · A · compared](studies/review-05.tsv) · issue · 475–486, online supplement unavailable · page images · [scope](studies/claims/README.en.md#coverage)
 
 <a name="c17"></a>
 
@@ -659,6 +741,8 @@ Ichiro Kawachi; Bruce P. Kennedy; Kimberly Lochner; Deborah Prothrow-Stith (1997
 Robert J. Sampson (2012). *Great American City: Chicago and the Enduring Neighborhood Effect, University of Chicago Press, Chapter 7, 149–178*
 
 [https://www.bibliovault.org/BV.book.epl?ISBN=9780226733883](<https://www.bibliovault.org/BV.book.epl?ISBN=9780226733883>) · **body** · Chapter 7, pp. 149–178, Figures 7.1–7.6. Bibliographic year from book record. Imprint and endnotes unavailable in copy examined
+
+[05 · B · compared](studies/review-05.tsv) · chapter 7, edition unconfirmed · 149–178, no imprint or endnotes · page images · [scope](studies/claims/README.en.md#coverage)
 
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 
