@@ -22,6 +22,7 @@ DOI = "https://doi.org/"
 # Match the entire public record URL, including its path and allowed query fields.
 RECORDS = re.compile(
     r"https://(?:pubmed\.ncbi\.nlm\.nih\.gov/[0-9]+/?"
+    r"|pmc\.ncbi\.nlm\.nih\.gov/articles/PMC[0-9]+/?"
     r"|scholar\.kyobobook\.co\.kr/article/detail/[0-9]+"
     r"|iucat\.iu\.edu/catalog/[0-9]+"
     r"|www\.bibliovault\.org/BV\.book\.epl\?ISBN=[0-9]{13}"
@@ -49,7 +50,7 @@ def venue_fields(row):
     source = row["venue"]
     if row["id"] == "F07":
         return "BOOK", [("PB", source)]
-    if row["id"] in {"F12", "C09", "F17", "F19", "C23"}:
+    if row["id"] in {"F12", "C09", "F17", "F19", "F20", "C23"}:
         match = CHAPTER.fullmatch(source)
         if not match:
             raise ValueError("expected book title, publisher, chapter and pages")
@@ -61,6 +62,8 @@ def venue_fields(row):
             fields.append(("SN", "0-684-83283-6"))
         if row["id"] == "F19":
             fields.append(("ED", "Wolff, K. H."))
+        if row["id"] == "F20":
+            fields.append(("ED", "Richardson, J. G."))
         kind = "CHAP"
     else:
         match = JOURNAL.fullmatch(source)
@@ -101,7 +104,8 @@ def read_sources(folder):
                     raise ValueError(f"{where}: unknown evidence level")
                 try:
                     # A print-only secondary citation must not borrow a different work's DOI.
-                    if row["url"] == "-" and row["level"] == "record" and row["id"] == "F19":
+                    if row["url"] == "-" and (row["id"], row["level"]) in {
+                            ("F19", "record"), ("F20", "body")}:
                         url_key = "print:" + row["id"]
                     else:
                         url_key = public_url(row["url"])
@@ -122,16 +126,27 @@ def read_sources(folder):
                 rows.append(row)
             if not count:
                 raise ValueError(f"{filename}: no records")
+    ids = {r["id"] for r in rows}
+    if set(CORRECTIONS) != {k for k in ids if k.startswith("X")} or not set(CORRECTIONS.values()) <= ids:
+        raise ValueError("check notice and work identifiers")
     return rows
+
+
+def related(key):
+    if key in CORRECTIONS:
+        return [CORRECTIONS[key]]
+    return [k for k, v in CORRECTIONS.items() if v == key]
 
 
 def md(text):
     return re.sub(r"([\\*_\[\]\x60~])", r"\\\1", escape(text, quote=False))
 
 
+CORRECTIONS = {"X01": "N12", "X02": "N12", "X03": "R31"}
+
 TOPICS = [
-    ("F01", "F19", "사회자본과 중개 · Social capital and brokerage · 社会関係資本と仲介 · Capital social e intermediación · Capital social e intermediação"),
-    ("R01", "R22", "관계와 지지 · Ties and support · つながりと支援 · Vínculos y apoyo · Laços e apoio"),
+    ("F01", "F20", "사회자본과 중개 · Social capital and brokerage · 社会関係資本と仲介 · Capital social e intermediación · Capital social e intermediação"),
+    ("R01", "R32", "관계와 지지 · Ties and support · つながりと支援 · Vínculos y apoyo · Laços e apoio"),
     ("C01", "C23", "교육, 도시와 건강 · Education, cities and health · 教育・都市・健康 · Educación, ciudades y salud · Educação, cidades e saúde"),
     ("N01", "N09", "영향과 동류성 · Influence and homophily · 影響と同類性 · Influencia y homofilia · Influência e homofilia"),
     ("N10", "N12", "선거와 학교 실험 · Elections and schools · 選挙と学校 · Elecciones y escuelas · Eleições e escolas"),
@@ -142,7 +157,7 @@ TOPICS = [
     ("N37", "N42", "계층과 구조적 공백 · Class and structural holes · 階層と構造的空隙 · Clase y agujeros estructurales · Classe e buracos estruturais"),
     ("N43", "N48", "질적·혼합 연구 · Qualitative and mixed methods · 質的・混合研究 · Métodos cualitativos y mixtos · Métodos qualitativos e mistos"),
     ("N49", "N53", "한국 및 이주 연구 · Korea and migration · 韓国と移住 · Corea y migración · Coreia e migração"),
-    ("X01", "X02", "정정 공지 · Corrections · 訂正 · Correcciones · Correções"),
+    ("X01", "X03", "정정 공지 · Corrections · 訂正 · Correcciones · Correções"),
 ]
 
 
@@ -177,10 +192,8 @@ def catalogue(rows):
             if key in ("N29", "N30"):
                 other = "N30" if key == "N29" else "N29"
                 blocks.append(f"↳ [{other}](#{other.lower()})")
-            if key == "N12":
-                blocks.append("↳ [X01](#x01) · [X02](#x02)")
-            if prefix == "X":
-                blocks.append("↳ [N12](#n12)")
+            if related(key):
+                blocks.append("↳ " + " · ".join(f"[{k}](#{k.lower()})" for k in related(key)))
         blocks.append(nav)
     return "\n\n".join(blocks) + "\n"
 
@@ -189,6 +202,9 @@ def ris_author(name):
     # Preserve single-token names and already inverted names.
     if "," in name or " " not in name:
         return name
+    if name in {"Marcel Van Aken", "Jennifer Van Hook"}:
+        first, last = name.split(" ", 1)
+        return f"{last}, {first}"
     if name == "Eva M. Meyersson Milgrom":
         return "Meyersson Milgrom, Eva M."
     if name == "Isidro Maya Jariego":
@@ -215,10 +231,9 @@ def ris(rows):
         if row["url"] != "-":
             fields.append(("UR", row["url"]))
         fields.append(("N1", row["level"] + " | " + row["locator"]))
-        if row["id"] == "N12":
-            for rec in rows:
-                if rec["id"].startswith("X"):
-                    fields.append(("N1", rec["id"] + " | " + rec["url"]))
+        for key in related(row["id"]):
+            rec = next(r for r in rows if r["id"] == key)
+            fields.append(("N1", key + " | " + rec["url"]))
         lines = [f"{tag}  - {value}" for tag, value in fields if value]
         records.append("\n".join(lines + ["ER  -"]))
     return "\n\n".join(records) + "\n"

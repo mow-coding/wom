@@ -1,0 +1,222 @@
+# SPDX-License-Identifier: Apache-2.0
+"""Seven conditional checks. Printed aggregates are identified below.
+
+All individual patterns and all alternative assumptions are hypothetical.
+Compare selected arithmetic, not the original individual data.
+"""
+from fractions import Fraction as Q
+from itertools import combinations, permutations, product
+from math import exp, isclose, log
+
+
+def expect(actual, expected):
+    if actual != expected:
+        raise AssertionError(f"got {actual!r}, expected {expected!r}")
+
+
+# F06 - Coleman, pp. S111-S115, S119. Printed predictions and synthetic calibrations.
+def coleman():
+    # S119 Table A1. Link S113, S114 n. 6 and S115 Table 2 only as a hypothesis.
+    def mean_risk(center, spread, transfers):
+        eta = -2.305 + center + 0.407 * transfers
+        return sum(1 / (1 + exp(-eta - d)) for d in (-spread, spread)) / 2
+
+    profiles = []
+    for spread, target in [(0, (11.8, 16.7, 23.1)), (.20, (11.8, 16.7, 23.1)),
+                           (.25, (11.8, 16.7, 23.0))]:
+        # Two equally weighted hypothetical profiles. Calibrate separately at
+        # the (fractional) mean exposure, never claiming such a pupil exists.
+        lo, hi = -2., 2.
+        for _ in range(65):
+            center = (lo + hi) / 2
+            if mean_risk(center, spread, .57) < .144:
+                lo = center
+            else:
+                hi = center
+        expect(isclose(mean_risk(center, spread, .57), .144, abs_tol=1e-13), True)
+        rates = [100 * mean_risk(center, spread, m) for m in range(3)]
+        expect(tuple(round(v, 1) for v in rates), target)
+        if spread == .20:
+            expect(round(100 * mean_risk(center, 0, 0), 1), 11.6)
+        profiles.append([spread, center, rates, 100 * mean_risk(center, 0, 0)])
+
+    # S113 gives rounded probabilities in percent. Take their first differences.
+    printed = [118, 167, 231]
+    steps = [(b-a)/10 for a, b in zip(printed, printed[1:])]
+    expect(steps, [4.9, 6.4])
+    return {"example": {"changes_pp": steps}, "profiles": profiles}
+
+
+# F02 - Granovetter, pp. 1371-1372. Rounded shares and hypothetical pairings.
+def granovetter():
+    # pp. 1371-72. Reconstruct marginal counts under integer, unweighted,
+    # one-decimal rounding. Pairing the respondents is a new assumption.
+    def recover(n, tenths):
+        possible = [k for k in range(n + 1) if abs(Q(1000*k, n) - tenths) < Q(1, 2)]
+        # Neither of these denominators places any target on a tie boundary.
+        expect(any(abs(Q(1000*k, n) - tenths) == Q(1, 2) for k in range(n + 1)), False)
+        expect(len(possible), 1)
+        return possible[0]
+
+    freq = tuple(recover(54, t) for t in (167, 556, 278))
+    steps = tuple(recover(64, t) for t in (391, 453, 125, 31))
+    expect((freq, steps), ((9, 30, 15), (25, 29, 8, 2)))
+    long = sum(steps[2:])
+    # All ten long paths are assumed to belong to the 54 frequency reports.
+    # Split them into often / sometimes / rarely and preserve every margin.
+    splits = [row for row in product(*(range(k + 1) for k in freq)) if sum(row) == long]
+    gaps = {Q(r, freq[2]) - Q(a+b, sum(freq[:2])) for a, b, r in splits}
+    expect((len(splits), len(gaps), min(gaps), max(gaps)), (65, 11, -Q(10, 39), Q(2, 3)))
+    expect((0 in gaps, sum(g < 0 for g in gaps)), (False, 3))
+
+    return {"example": {"rare": freq[-1], "frequency_n": sum(freq), "path_n": sum(steps)},
+            "details": [freq, steps, splits, sorted(map(float, gaps))]}
+
+
+# F08 - Burt, pp. 358-361. Two printed exponents. Hypothetical rounding bounds.
+def burt():
+    # Fig. 6 (p. 358), pp. 359 and 361. Conditional on approximation being
+    # rounding to two decimals. Intervals include endpoints conservatively.
+    targets = ((24, .75), (276, .12))
+    bounds = [(log(8.395/(y+.005))/log(n), log(8.405/(y-.005))/log(n))
+              for n, y in targets]
+    low, high = max(a for a, b in bounds), min(b for a, b in bounds)
+    expect((round(low, 6), round(high, 6)), (.757908, .762479))
+    expect(high < .775, True)
+    for n, y in targets:
+        expect(8.405 * n**(-.775) < y-.005, True)
+    # Same exponent and same hidden coefficient for BOTH points and cutoff.
+    curves = []
+    for coeff, cutoff in [(8.40, 16.4), (8.401, 16.5)]:
+        expect(round(coeff, 2), 8.40)
+        expect([round(coeff * n**(-.76), 2) for n, _ in targets], [.75, .12])
+        expect(round(coeff**(1/.76), 1), cutoff)
+        curves.append([coeff, [coeff * n**(-.76) for n, _ in targets], coeff**(1/.76)])
+
+    points = [[8.4 * n**(-b) for n, _ in targets] for b in (.76, .78)]
+    expect([[round(y, 2) for y in row] for row in points], [[.75, .12], [.70, .10]])
+    return {"example": {"power_minus_076": points[0], "power_minus_078": points[1]},
+            "bounds": [bounds, low, high], "curves": curves}
+
+
+# F20 - Bourdieu, pp. 248-250. Synthetic job openings and recognition rules.
+def bourdieu():
+    # Synthetic binary reports by A and B about acquaintance and recognition.
+    def rules(ka, ra, kb, rb):
+        return (ka and ra and kb and rb,
+                (ka and kb) or (ra and rb),
+                (ka or ra) and (kb or rb))
+
+    rows = list(product((False, True), repeat=4))
+    counts = tuple(map(sum, zip(*(rules(*r) for r in rows))))
+    expect(counts, (1, 7, 9))
+    diff = [r for r in rows if rules(*r)[1] != rules(*r)[2]]
+    expect(diff, [(False, True, True, False), (True, False, False, True)])
+    # Rival wording: one cannot recognize the other as eligible unless known.
+    nested = [r for r in rows if r[0] >= r[1] and r[2] >= r[3]]
+    expect((len(nested), sum(rules(*r)[1] != rules(*r)[2] for r in nested)), (9, 0))
+    # Missing B's acquaintance report. Consensus on one dimension is unknown.
+    possible = {rules(True, False, k, True) for k in (False, True)}
+    expect(possible, {(False, False, True), (False, True, True)})
+
+    vacancies = [len(set(pair)) for pair in (("X", "X"), ("X", "Y"))]
+    expect(vacancies, [1, 2])
+    return {"example": {"distinct_openings": vacancies},
+            "reports": [[rules(*r) for r in rows], counts, diff, nested, sorted(possible)]}
+
+
+# F17 - Putnam, chapter 1. Synthetic contacts. Each person has one occupation.
+def putnam():
+    # Synthetic group. A and B are in different occupations (0 and 1).
+    # X and Y's unknown occupations must be consistent across incident edges.
+    edges = ((0, 2), (2, 1), (2, 3), (3, 0))
+    results = []
+    for categories, expected in [(2, {1, 2, 3}), (3, {1, 2, 3, 4})]:
+        crossings = []
+        for x, y in product(range(categories), repeat=2):
+            jobs = (0, 1, x, y)
+            crossings.append(sum(jobs[i] != jobs[j] for i, j in edges))
+        possible = set(crossings)
+        expect(possible, expected)
+        results.append([crossings, sorted(possible)])
+
+    return {"example": {"two_jobs": results[0][1], "three_jobs": results[1][1]},
+            "assignments": [row[0] for row in results]}
+
+
+# F10 - Portes, pp. 15-21. Synthetic approvals with changing applicant shares.
+def portes():
+    # Synthetic approvals / applications, first insiders then outsiders.
+    base = ((8, 10), (4, 10))
+    divergent, improving = ((15, 16), (1, 4)), ((10, 10), (6, 10))
+
+    def aggregate(rows, weights_from):
+        return sum(n * Q(a, b) for (a, b), (_, n) in zip(rows, weights_from)) / sum(
+            n for _, n in weights_from)
+
+    expect(aggregate(base, base), Q(3, 5))
+    expect([aggregate(r, r) for r in (divergent, improving)], [Q(4, 5)] * 2)
+    expect([aggregate(r, base) for r in (divergent, improving)], [Q(19, 32), Q(4, 5)])
+    expect(aggregate(divergent, base) - aggregate(base, base), -Q(1, 160))
+    rates = [[float(aggregate(r, r)), float(aggregate(r, base)),
+              float(aggregate(r, base) - aggregate(base, base))]
+             for r in (base, divergent, improving)]
+
+    outsiders = [Q(*r[1]) for r in (base, divergent)]
+    expect(outsiders, [Q(2, 5), Q(1, 4)])
+    return {"example": {"overall": [r[0] for r in rates[:2]], "outsiders": outsiders,
+                        "standardized": rates[1][1]}, "alternatives": rates}
+
+
+# F11 - Lin, Table 1. Published margins. Pairings are possibilities, not reconstructed records.
+def lin1999():
+    # p. 474 Table 1. Per block: n, position (yes, qualified, no),
+    # tie (yes, qualified, no), both reported. No individual rows inferred.
+    groups = [(13, (5, 1, 0), (1, 1, 4), 4), (7, (2, 0, 0), (0, 1, 0), 1),
+              (7, (2, 0, 1), (1, 2, 0), 2), (4, (1, 0, 0), (1, 0, 0), 1)]
+    expect(sum(n for n, *_ in groups), 31)
+    expect(sum(k for *_, k in groups), 8)
+
+    def statuses(counts):
+        return [s for s, count in zip((2, 1, 0), counts) for _ in range(count)]
+
+    # Select k co-reported rows from each margin. Fix the first order;
+    # combinations plus permutations of the second cover all pairings.
+    totals, blocks = {(0, 0)}, []
+    for n, position, tie, k in groups:
+        expect(sum(position) + sum(tie) - k <= n, True)
+        pairs = set()
+        for left in combinations(statuses(position), k):
+            for right in permutations(statuses(tie), k):
+                weakest = [min(x, y) for x, y in zip(left, right)]
+                pairs.add((weakest.count(2), k - weakest.count(0)))
+        blocks.append(sorted(pairs))
+        totals = {(a+c, b+d) for a, b in totals for c, d in pairs}
+    strict = {s for s, _ in totals}
+    inclusive = {q for _, q in totals}
+    expect(strict, {1, 2, 3})
+    expect(inclusive, {3, 4, 5, 6})
+    expect(totals, set(product(strict, inclusive)) - {(3, 3)})
+    count = sum(k for *_, k in groups)
+
+    return {"example": {"both_reported": count, "strict": sorted(strict),
+                        "inclusive": sorted(inclusive)},
+            "blocks": blocks, "totals": sorted(totals)}
+
+
+CLAIMS = {
+    "F06": coleman,
+    "F02": granovetter,
+    "F08": burt,
+    "F20": bourdieu,
+    "F17": putnam,
+    "F10": portes,
+    "F11": lin1999,
+}
+
+
+if __name__ == "__main__":
+    from pathlib import Path
+    from runpy import run_path
+    folder = Path(__file__).resolve().parent
+    run_path(str(folder.parent / "check.py"))["run_group"](folder.name, CLAIMS)

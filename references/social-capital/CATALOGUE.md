@@ -4,9 +4,9 @@
 
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 
-[F01–F19](#f01) · 사회자본과 중개 · Social capital and brokerage · 社会関係資本と仲介 · Capital social e intermediación · Capital social e intermediação
+[F01–F20](#f01) · 사회자본과 중개 · Social capital and brokerage · 社会関係資本と仲介 · Capital social e intermediación · Capital social e intermediação
 
-[R01–R22](#r01) · 관계와 지지 · Ties and support · つながりと支援 · Vínculos y apoyo · Laços e apoio
+[R01–R32](#r01) · 관계와 지지 · Ties and support · つながりと支援 · Vínculos y apoyo · Laços e apoio
 
 [C01–C23](#c01) · 교육, 도시와 건강 · Education, cities and health · 教育・都市・健康 · Educación, ciudades y salud · Educação, cidades e saúde
 
@@ -28,13 +28,13 @@
 
 [N49–N53](#n49) · 한국 및 이주 연구 · Korea and migration · 韓国と移住 · Corea y migración · Coreia e migração
 
-[X01–X02](#x01) · 정정 공지 · Corrections · 訂正 · Correcciones · Correções
+[X01–X03](#x01) · 정정 공지 · Corrections · 訂正 · Correcciones · Correções
 
 <a name="group-f"></a>
 
 ## F
 
-[F01](#f01) · [F02](#f02) · [F03](#f03) · [F04](#f04) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [F12](#f12) · [F13](#f13) · [F14](#f14) · [F15](#f15) · [F16](#f16) · [F17](#f17) · [F18](#f18) · [F19](#f19)
+[F01](#f01) · [F02](#f02) · [F03](#f03) · [F04](#f04) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [F12](#f12) · [F13](#f13) · [F14](#f14) · [F15](#f15) · [F16](#f16) · [F17](#f17) · [F18](#f18) · [F19](#f19) · [F20](#f20)
 
 <a name="f01"></a>
 
@@ -66,7 +66,7 @@ Linton C. Freeman (1977). *Sociometry 40(1), 35–41*
 
 Nan Lin; Walter M. Ensel; John C. Vaughn (1981). *American Sociological Review 46(4), 393–405*
 
-[https://doi.org/10.2307/2095260](<https://doi.org/10.2307/2095260>) · **record** · Table of contents, item 7
+[https://doi.org/10.2307/2095260](<https://doi.org/10.2307/2095260>) · **abstract** · Abstract of the 1981 journal article, distinct from the 1980 conference paper
 
 <a name="f05"></a>
 
@@ -82,7 +82,7 @@ Nan Lin; Mary Dumin (1986). *Social Networks 8(4), 365–385*
 
 James S. Coleman (1988). *American Journal of Sociology 94 (Supplement), S95–S120*
 
-[https://doi.org/10.1086/228943](<https://doi.org/10.1086/228943>) · **body** · pp. S111-S115, S119, Tables 1, 2, A1
+[https://doi.org/10.1086/228943](<https://doi.org/10.1086/228943>) · **body** · pp. S106–S107, S111–S115, S119, Tables 1, 2, A1
 
 <a name="f07"></a>
 
@@ -98,7 +98,7 @@ Ronald S. Burt (1992). *Harvard University Press*
 
 Ronald S. Burt (1997). *Administrative Science Quarterly 42(2), 339–365*
 
-[https://doi.org/10.2307/2393923](<https://doi.org/10.2307/2393923>) · **body** · pp. 341-342, 347-348, 354-355
+[https://doi.org/10.2307/2393923](<https://doi.org/10.2307/2393923>) · **body** · pp. 341–342, 347–349, 352–356, 358–361 (Figure 6 and examples)
 
 <a name="f09"></a>
 
@@ -114,7 +114,7 @@ R. G. Rumbaut (1997). *International Migration Review 31(4), 923–960*
 
 Alejandro Portes (1998). *Annual Review of Sociology 24, 1–24*
 
-[https://doi.org/10.1146/annurev.soc.24.1.1](<https://doi.org/10.1146/annurev.soc.24.1.1>) · **body** · pp. 3-6, 15-21
+[https://doi.org/10.1146/annurev.soc.24.1.1](<https://doi.org/10.1146/annurev.soc.24.1.1>) · **body** · pp. 3–9, 15–22
 
 <a name="f11"></a>
 
@@ -194,13 +194,21 @@ Georg Simmel (1950). *The Sociology of Georg Simmel, Free Press, 145–169*
 
 ↳ [F15](#f15)
 
+<a name="f20"></a>
+
+### [F20](#group-f) · The Forms of Capital
+
+Pierre Bourdieu (1986). *Handbook of Theory and Research for the Sociology of Education, Greenwood Press, 241–258*
+
+**body** · pp. 248–250, 252–253. Edited by J. G. Richardson, translated by Richard Nice. Re-edited text p. 21 compared separately
+
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 
 <a name="group-r"></a>
 
 ## R
 
-[R01](#r01) · [R02](#r02) · [R03](#r03) · [R04](#r04) · [R05](#r05) · [R06](#r06) · [R07](#r07) · [R08](#r08) · [R09](#r09) · [R10](#r10) · [R11](#r11) · [R12](#r12) · [R13](#r13) · [R14](#r14) · [R15](#r15) · [R16](#r16) · [R17](#r17) · [R18](#r18) · [R19](#r19) · [R20](#r20) · [R21](#r21) · [R22](#r22)
+[R01](#r01) · [R02](#r02) · [R03](#r03) · [R04](#r04) · [R05](#r05) · [R06](#r06) · [R07](#r07) · [R08](#r08) · [R09](#r09) · [R10](#r10) · [R11](#r11) · [R12](#r12) · [R13](#r13) · [R14](#r14) · [R15](#r15) · [R16](#r16) · [R17](#r17) · [R18](#r18) · [R19](#r19) · [R20](#r20) · [R21](#r21) · [R22](#r22) · [R23](#r23) · [R24](#r24) · [R25](#r25) · [R26](#r26) · [R27](#r27) · [R28](#r28) · [R29](#r29) · [R30](#r30) · [R31](#r31) · [R32](#r32)
 
 <a name="r01"></a>
 
@@ -224,7 +232,7 @@ Peter V. Marsden (1988). *Social Networks 10(1), 57–76*
 
 Matthew E. Brashears; Laura Aufderheide Brashears; Nicolas L. Harder (2020). *Network Science 8(3), 356–380*
 
-[https://doi.org/10.1017/nws.2020.6](<https://doi.org/10.1017/nws.2020.6>) · **body** · pp. 367-368, 375
+[https://doi.org/10.1017/nws.2020.6](<https://doi.org/10.1017/nws.2020.6>) · **body** · pp. 367–369, 375
 
 <a name="r04"></a>
 
@@ -256,7 +264,7 @@ Claude S. Fischer (1982). *Social Networks 3(4), 287–306*
 
 Matthew Desmond (2012). *American Journal of Sociology 117(5), 1295–1335*
 
-[https://doi.org/10.1086/663574](<https://doi.org/10.1086/663574>) · **body** · pp. 1300-1303, 1318, 1328-1330
+[https://doi.org/10.1086/663574](<https://doi.org/10.1086/663574>) · **body** · pp. 1300–1303, 1316–1321, 1328–1330
 
 <a name="r08"></a>
 
@@ -304,7 +312,7 @@ Hugh Louch (2000). *Social Networks 22(1), 45–64*
 
 Stephen Vaisey; Omar Lizardo (2010). *Social Forces 88(4), 1595–1618*
 
-[https://doi.org/10.1353/sof.2010.0009](<https://doi.org/10.1353/sof.2010.0009>) · **body** · pp. 1603-1612, 1618
+[https://doi.org/10.1353/sof.2010.0009](<https://doi.org/10.1353/sof.2010.0009>) · **body** · pp. 1602–1613, 1618
 
 <a name="r14"></a>
 
@@ -320,7 +328,7 @@ Ronald S. Burt (2000). *Social Networks 22(1), 1–28*
 
 J. Miller McPherson; Pamela A. Popielarz; Sonja Drobnic (1992). *American Sociological Review 57(2), 153–170*
 
-[https://doi.org/10.2307/2096202](<https://doi.org/10.2307/2096202>) · **abstract** · Abstract
+[https://doi.org/10.2307/2096202](<https://doi.org/10.2307/2096202>) · **body** · pp. 153–170, especially pp. 159–165, Tables 1–2 and note 18
 
 <a name="r16"></a>
 
@@ -378,6 +386,88 @@ Mary Selden; Adam S. Goodie (2018). *Social Networks 52, 81–99*
 
 [https://doi.org/10.1016/j.socnet.2017.05.007](<https://doi.org/10.1016/j.socnet.2017.05.007>) · **body** · Article in press (2017), pp. 2–8, 10, 12, 14, Tables 1–2. Issue pagination not compared
 
+<a name="r23"></a>
+
+### [R23](#group-r) · Leadership as an emergent group process: A social network study of personality and leadership
+
+Cécile Emery; Thomas S. Calvard; Meghan E. Pierce (2013). *Group Processes &amp; Intergroup Relations 16(1), 28–45*
+
+[https://doi.org/10.1177/1368430212461835](<https://doi.org/10.1177/1368430212461835>) · **abstract** · Abstract. Direction of leadership nominations
+
+<a name="r24"></a>
+
+### [R24](#group-r) · Emerging Late Adolescent Friendship Networks and Big Five Personality Traits: A Social Network Approach
+
+Maarten Selfhout; William Burk; Susan Branje; Jaap Denissen; Marcel Van Aken; Wim Meeus (2010). *Journal of Personality 78(2), 509–538*
+
+[https://doi.org/10.1111/j.1467-6494.2010.00625.x](<https://doi.org/10.1111/j.1467-6494.2010.00625.x>) · **body** · Friendship Nominations, Table 2, Effects of Personality Traits, Limitations
+
+<a name="r25"></a>
+
+### [R25](#group-r) · Assessment of Social Network Change in a National Longitudinal Survey
+
+Benjamin Cornwell; L. Philip Schumm; Edward O. Laumann; Juyeon Kim; Young-Jin Kim (2014). *The Journals of Gerontology, Series B: Psychological Sciences and Social Sciences 69(Suppl 2), S75–S82*
+
+[https://doi.org/10.1093/geronb/gbu037](<https://doi.org/10.1093/geronb/gbu037>) · **body** · pp. S75–S81, in particular S77, S79–S80
+
+<a name="r26"></a>
+
+### [R26](#group-r) · Social Networks in the NSHAP Study: Rationale, Measurement, and Preliminary Findings
+
+Benjamin Cornwell; L. Philip Schumm; Edward O. Laumann; J. Graber (2009). *The Journals of Gerontology, Series B: Psychological Sciences and Social Sciences 64B(Suppl 1), i47–i55*
+
+[https://doi.org/10.1093/geronb/gbp042](<https://doi.org/10.1093/geronb/gbp042>) · **body** · pp. i47–i49, Table 1 and note
+
+<a name="r27"></a>
+
+### [R27](#group-r) · Uncovering the role of emotional abilities in leadership emergence. A longitudinal analysis of leadership networks
+
+C. Emery (2012). *Social Networks 34(4), 429–437*
+
+[https://doi.org/10.1016/j.socnet.2012.02.001](<https://doi.org/10.1016/j.socnet.2012.02.001>) · **abstract** · Abstract. Leadership networks and emotional abilities
+
+<a name="r28"></a>
+
+### [R28](#group-r) · The Coevolution of Network Ties and Perceptions of Team Psychological Safety
+
+Mathis Schulte; N. Andrew Cohen; Katherine J. Klein (2012). *Organization Science 23(2), 564–581*
+
+[https://doi.org/10.1287/orsc.1100.0582](<https://doi.org/10.1287/orsc.1100.0582>) · **abstract** · Abstract. Changing network ties and perceptions
+
+<a name="r29"></a>
+
+### [R29](#group-r) · Does a House Divided Stand? Kinship and the Continuity of Shared Living Arrangements
+
+Jennifer E. Glick; Jennifer Van Hook (2011). *Journal of Marriage and Family 73(5), 1149–1164*
+
+[https://pmc.ncbi.nlm.nih.gov/articles/PMC3258516/](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3258516/>) · **body** · Abstract and discussion of household income distribution
+
+<a name="r30"></a>
+
+### [R30](#group-r) · Personality Traits and Motivational Traits as Predictors of Social Competence. Implication for Occupational Selection Process
+
+Paweł Smółka; Michał Szulawski (2011). *Education of Economists and Managers 22(4), 111–126*
+
+[https://doi.org/10.5604/01.3001.0009.5542](<https://doi.org/10.5604/01.3001.0009.5542>) · **abstract** · Abstract
+
+<a name="r31"></a>
+
+### [R31](#group-r) · I am so Happy ’Cause Today I Found My Friend: Friendship and Personality as Predictors of Happiness
+
+Melikşah Demir; Lesley A. Weitekamp (2007). *Journal of Happiness Studies 8(2), 181–211*
+
+[https://doi.org/10.1007/s10902-006-9012-7](<https://doi.org/10.1007/s10902-006-9012-7>) · **abstract** · Abstract. Read the 58% figure with X03
+
+↳ [X03](#x03)
+
+<a name="r32"></a>
+
+### [R32](#group-r) · Social Relationships and Health
+
+James S. House; Karl R. Landis; Debra Umberson (1988). *Science 241(4865), 540–545*
+
+[https://pubmed.ncbi.nlm.nih.gov/3399889/](<https://pubmed.ncbi.nlm.nih.gov/3399889/>) · **body** · pp. 540–544, Figures 1–2 and references 20–26
+
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)
 
 <a name="group-c"></a>
@@ -392,7 +482,7 @@ Mary Selden; Adam S. Goodie (2018). *Social Networks 52, 81–99*
 
 노혜령; 황용석 (2018). *한국언론학보 62(5), 253–292*
 
-[https://doi.org/10.20879/kjjcs.2018.62.5.008](<https://doi.org/10.20879/kjjcs.2018.62.5.008>) · **body** · pp. 264-266, 276-277, Table 6
+[https://doi.org/10.20879/kjjcs.2018.62.5.008](<https://doi.org/10.20879/kjjcs.2018.62.5.008>) · **body** · pp. 264–266, 268–270, 276–279, Tables 6–7
 
 <a name="c02"></a>
 
@@ -456,7 +546,7 @@ Robert J. Sampson; Stephen W. Raudenbush; Felton Earls (1997). *Science 277(5328
 
 Ichiro Kawachi; Lisa F. Berkman (2000). *Social Epidemiology, Oxford University Press, Chapter 8, 174–190*
 
-[https://academic.oup.com/book/55060/chapter-abstract/422873159](<https://academic.oup.com/book/55060/chapter-abstract/422873159>) · **body** · pp. 174-179, 181, 184-187
+[https://academic.oup.com/book/55060/chapter-abstract/422873159](<https://academic.oup.com/book/55060/chapter-abstract/422873159>) · **body** · pp. 174–179, 181–187, 189, Table 8-2
 
 <a name="c10"></a>
 
@@ -464,7 +554,7 @@ Ichiro Kawachi; Lisa F. Berkman (2000). *Social Epidemiology, Oxford University 
 
 D. Kim; S. V. Subramanian; I. Kawachi (2006). *Journal of Epidemiology &amp; Community Health 60(2), 116–122*
 
-[https://doi.org/10.1136/jech.2005.038281](<https://doi.org/10.1136/jech.2005.038281>) · **body** · Independent variables, Tables 1-5
+[https://doi.org/10.1136/jech.2005.038281](<https://doi.org/10.1136/jech.2005.038281>) · **body** · Independent variables, Tables 1–5, Discussion
 
 <a name="c11"></a>
 
@@ -472,7 +562,7 @@ D. Kim; S. V. Subramanian; I. Kawachi (2006). *Journal of Epidemiology &amp; Com
 
 김형용 (2010). *한국사회학 44(2), 59–92*
 
-[https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01430915](<https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01430915>) · **body** · pp. 71-73, 79-80, Table 4
+[https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01430915](<https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01430915>) · **body** · Abstract, pp. 71–73, 79–80, Table 4
 
 <a name="c12"></a>
 
@@ -1014,7 +1104,7 @@ Harris Hyun-Soo Kim (2018). *International Journal of Environmental Research and
 
 ## X
 
-[X01](#x01) · [X02](#x02)
+[X01](#x01) · [X02](#x02) · [X03](#x03)
 
 <a name="x01"></a>
 
@@ -1035,5 +1125,15 @@ Harris Hyun-Soo Kim (2018). *International Journal of Environmental Research and
 [https://doi.org/10.1073/pnas.1821346116](<https://doi.org/10.1073/pnas.1821346116>) · **body** · N12, acknowledgments, p. 1066
 
 ↳ [N12](#n12)
+
+<a name="x03"></a>
+
+### [X03](#group-x) · Erratum: I am so Happy ’Cause Today I Found My Friend: Friendship and Personality as Predictors of Happiness
+
+Melikşah Demir; Lesley A. Weitekamp (2007). *Journal of Happiness Studies 8(2), 213*
+
+[https://doi.org/10.1007/s10902-006-9034-1](<https://doi.org/10.1007/s10902-006-9034-1>) · **body** · R31, attribution of the 58% explained variance in the abstract, p. 213
+
+↳ [R31](#r31)
 
 [F](#group-f) · [R](#group-r) · [C](#group-c) · [N](#group-n) · [X](#group-x)

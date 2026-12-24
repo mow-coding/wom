@@ -57,7 +57,7 @@ SP  - 393
 EP  - 405
 DO  - 10.2307/2095260
 UR  - https://doi.org/10.2307/2095260
-N1  - record | Table of contents, item 7
+N1  - abstract | Abstract of the 1981 journal article, distinct from the 1980 conference paper
 ER  -
 
 TY  - JOUR
@@ -88,7 +88,7 @@ SP  - S95
 EP  - S120
 DO  - 10.1086/228943
 UR  - https://doi.org/10.1086/228943
-N1  - body | pp. S111-S115, S119, Tables 1, 2, A1
+N1  - body | pp. S106–S107, S111–S115, S119, Tables 1, 2, A1
 ER  -
 
 TY  - BOOK
@@ -114,7 +114,7 @@ SP  - 339
 EP  - 365
 DO  - 10.2307/2393923
 UR  - https://doi.org/10.2307/2393923
-N1  - body | pp. 341-342, 347-348, 354-355
+N1  - body | pp. 341–342, 347–349, 352–356, 358–361 (Figure 6 and examples)
 ER  -
 
 TY  - JOUR
@@ -143,7 +143,7 @@ SP  - 1
 EP  - 24
 DO  - 10.1146/annurev.soc.24.1.1
 UR  - https://doi.org/10.1146/annurev.soc.24.1.1
-N1  - body | pp. 3-6, 15-21
+N1  - body | pp. 3–9, 15–22
 ER  -
 
 TY  - JOUR
@@ -280,6 +280,19 @@ EP  - 169
 N1  - record | F15, pp. 141–142, 157. Translated and edited by K. H. Wolff. Cited edition not examined directly
 ER  -
 
+TY  - CHAP
+ID  - F20
+AU  - Bourdieu, Pierre
+PY  - 1986
+TI  - The Forms of Capital
+T2  - Handbook of Theory and Research for the Sociology of Education
+PB  - Greenwood Press
+ED  - Richardson, J. G.
+SP  - 241
+EP  - 258
+N1  - body | pp. 248–250, 252–253. Edited by J. G. Richardson, translated by Richard Nice. Re-edited text p. 21 compared separately
+ER  -
+
 TY  - JOUR
 ID  - R01
 AU  - Marsden, Peter V.
@@ -324,7 +337,7 @@ SP  - 356
 EP  - 380
 DO  - 10.1017/nws.2020.6
 UR  - https://doi.org/10.1017/nws.2020.6
-N1  - body | pp. 367-368, 375
+N1  - body | pp. 367–369, 375
 ER  -
 
 TY  - JOUR
@@ -386,7 +399,7 @@ SP  - 1295
 EP  - 1335
 DO  - 10.1086/663574
 UR  - https://doi.org/10.1086/663574
-N1  - body | pp. 1300-1303, 1318, 1328-1330
+N1  - body | pp. 1300–1303, 1316–1321, 1328–1330
 ER  -
 
 TY  - JOUR
@@ -481,7 +494,7 @@ SP  - 1595
 EP  - 1618
 DO  - 10.1353/sof.2010.0009
 UR  - https://doi.org/10.1353/sof.2010.0009
-N1  - body | pp. 1603-1612, 1618
+N1  - body | pp. 1602–1613, 1618
 ER  -
 
 TY  - JOUR
@@ -513,7 +526,7 @@ SP  - 153
 EP  - 170
 DO  - 10.2307/2096202
 UR  - https://doi.org/10.2307/2096202
-N1  - abstract | Abstract
+N1  - body | pp. 153–170, especially pp. 159–165, Tables 1–2 and note 18
 ER  -
 
 TY  - JOUR
@@ -631,6 +644,176 @@ N1  - body | Article in press (2017), pp. 2–8, 10, 12, 14, Tables 1–2. Issue
 ER  -
 
 TY  - JOUR
+ID  - R23
+AU  - Emery, Cécile
+AU  - Calvard, Thomas S.
+AU  - Pierce, Meghan E.
+PY  - 2013
+TI  - Leadership as an emergent group process: A social network study of personality and leadership
+JO  - Group Processes & Intergroup Relations
+VL  - 16
+IS  - 1
+SP  - 28
+EP  - 45
+DO  - 10.1177/1368430212461835
+UR  - https://doi.org/10.1177/1368430212461835
+N1  - abstract | Abstract. Direction of leadership nominations
+ER  -
+
+TY  - JOUR
+ID  - R24
+AU  - Selfhout, Maarten
+AU  - Burk, William
+AU  - Branje, Susan
+AU  - Denissen, Jaap
+AU  - Van Aken, Marcel
+AU  - Meeus, Wim
+PY  - 2010
+TI  - Emerging Late Adolescent Friendship Networks and Big Five Personality Traits: A Social Network Approach
+JO  - Journal of Personality
+VL  - 78
+IS  - 2
+SP  - 509
+EP  - 538
+DO  - 10.1111/j.1467-6494.2010.00625.x
+UR  - https://doi.org/10.1111/j.1467-6494.2010.00625.x
+N1  - body | Friendship Nominations, Table 2, Effects of Personality Traits, Limitations
+ER  -
+
+TY  - JOUR
+ID  - R25
+AU  - Cornwell, Benjamin
+AU  - Schumm, L. Philip
+AU  - Laumann, Edward O.
+AU  - Kim, Juyeon
+AU  - Kim, Young-Jin
+PY  - 2014
+TI  - Assessment of Social Network Change in a National Longitudinal Survey
+JO  - The Journals of Gerontology, Series B: Psychological Sciences and Social Sciences
+VL  - 69
+IS  - Suppl 2
+SP  - S75
+EP  - S82
+DO  - 10.1093/geronb/gbu037
+UR  - https://doi.org/10.1093/geronb/gbu037
+N1  - body | pp. S75–S81, in particular S77, S79–S80
+ER  -
+
+TY  - JOUR
+ID  - R26
+AU  - Cornwell, Benjamin
+AU  - Schumm, L. Philip
+AU  - Laumann, Edward O.
+AU  - Graber, J.
+PY  - 2009
+TI  - Social Networks in the NSHAP Study: Rationale, Measurement, and Preliminary Findings
+JO  - The Journals of Gerontology, Series B: Psychological Sciences and Social Sciences
+VL  - 64B
+IS  - Suppl 1
+SP  - i47
+EP  - i55
+DO  - 10.1093/geronb/gbp042
+UR  - https://doi.org/10.1093/geronb/gbp042
+N1  - body | pp. i47–i49, Table 1 and note
+ER  -
+
+TY  - JOUR
+ID  - R27
+AU  - Emery, C.
+PY  - 2012
+TI  - Uncovering the role of emotional abilities in leadership emergence. A longitudinal analysis of leadership networks
+JO  - Social Networks
+VL  - 34
+IS  - 4
+SP  - 429
+EP  - 437
+DO  - 10.1016/j.socnet.2012.02.001
+UR  - https://doi.org/10.1016/j.socnet.2012.02.001
+N1  - abstract | Abstract. Leadership networks and emotional abilities
+ER  -
+
+TY  - JOUR
+ID  - R28
+AU  - Schulte, Mathis
+AU  - Cohen, N. Andrew
+AU  - Klein, Katherine J.
+PY  - 2012
+TI  - The Coevolution of Network Ties and Perceptions of Team Psychological Safety
+JO  - Organization Science
+VL  - 23
+IS  - 2
+SP  - 564
+EP  - 581
+DO  - 10.1287/orsc.1100.0582
+UR  - https://doi.org/10.1287/orsc.1100.0582
+N1  - abstract | Abstract. Changing network ties and perceptions
+ER  -
+
+TY  - JOUR
+ID  - R29
+AU  - Glick, Jennifer E.
+AU  - Van Hook, Jennifer
+PY  - 2011
+TI  - Does a House Divided Stand? Kinship and the Continuity of Shared Living Arrangements
+JO  - Journal of Marriage and Family
+VL  - 73
+IS  - 5
+SP  - 1149
+EP  - 1164
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC3258516/
+N1  - body | Abstract and discussion of household income distribution
+ER  -
+
+TY  - JOUR
+ID  - R30
+AU  - Smółka, Paweł
+AU  - Szulawski, Michał
+PY  - 2011
+TI  - Personality Traits and Motivational Traits as Predictors of Social Competence. Implication for Occupational Selection Process
+JO  - Education of Economists and Managers
+VL  - 22
+IS  - 4
+SP  - 111
+EP  - 126
+DO  - 10.5604/01.3001.0009.5542
+UR  - https://doi.org/10.5604/01.3001.0009.5542
+N1  - abstract | Abstract
+ER  -
+
+TY  - JOUR
+ID  - R31
+AU  - Demir, Melikşah
+AU  - Weitekamp, Lesley A.
+PY  - 2007
+TI  - I am so Happy ’Cause Today I Found My Friend: Friendship and Personality as Predictors of Happiness
+JO  - Journal of Happiness Studies
+VL  - 8
+IS  - 2
+SP  - 181
+EP  - 211
+DO  - 10.1007/s10902-006-9012-7
+UR  - https://doi.org/10.1007/s10902-006-9012-7
+N1  - abstract | Abstract. Read the 58% figure with X03
+N1  - X03 | https://doi.org/10.1007/s10902-006-9034-1
+ER  -
+
+TY  - JOUR
+ID  - R32
+AU  - House, James S.
+AU  - Landis, Karl R.
+AU  - Umberson, Debra
+PY  - 1988
+TI  - Social Relationships and Health
+JO  - Science
+VL  - 241
+IS  - 4865
+SP  - 540
+EP  - 545
+UR  - https://pubmed.ncbi.nlm.nih.gov/3399889/
+N1  - body | pp. 540–544, Figures 1–2 and references 20–26
+ER  -
+
+TY  - JOUR
 ID  - C01
 AU  - 노혜령
 AU  - 황용석
@@ -643,7 +826,7 @@ SP  - 253
 EP  - 292
 DO  - 10.20879/kjjcs.2018.62.5.008
 UR  - https://doi.org/10.20879/kjjcs.2018.62.5.008
-N1  - body | pp. 264-266, 276-277, Table 6
+N1  - body | pp. 264–266, 268–270, 276–279, Tables 6–7
 ER  -
 
 TY  - JOUR
@@ -772,7 +955,7 @@ SE  - Chapter 8
 SP  - 174
 EP  - 190
 UR  - https://academic.oup.com/book/55060/chapter-abstract/422873159
-N1  - body | pp. 174-179, 181, 184-187
+N1  - body | pp. 174–179, 181–187, 189, Table 8-2
 ER  -
 
 TY  - JOUR
@@ -789,7 +972,7 @@ SP  - 116
 EP  - 122
 DO  - 10.1136/jech.2005.038281
 UR  - https://doi.org/10.1136/jech.2005.038281
-N1  - body | Independent variables, Tables 1-5
+N1  - body | Independent variables, Tables 1–5, Discussion
 ER  -
 
 TY  - JOUR
@@ -803,7 +986,7 @@ IS  - 2
 SP  - 59
 EP  - 92
 UR  - https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01430915
-N1  - body | pp. 71-73, 79-80, Table 4
+N1  - body | Abstract, pp. 71–73, 79–80, Table 4
 ER  -
 
 TY  - JOUR
@@ -1950,6 +2133,7 @@ SP  - E3598
 DO  - 10.1073/pnas.1804429115
 UR  - https://doi.org/10.1073/pnas.1804429115
 N1  - body | N12, corrected estimate, p. E3598
+N1  - N12 | https://doi.org/10.1073/pnas.1514483113
 ER  -
 
 TY  - JOUR
@@ -1963,4 +2147,21 @@ SP  - 1066
 DO  - 10.1073/pnas.1821346116
 UR  - https://doi.org/10.1073/pnas.1821346116
 N1  - body | N12, acknowledgments, p. 1066
+N1  - N12 | https://doi.org/10.1073/pnas.1514483113
+ER  -
+
+TY  - JOUR
+ID  - X03
+AU  - Demir, Melikşah
+AU  - Weitekamp, Lesley A.
+PY  - 2007
+TI  - Erratum: I am so Happy ’Cause Today I Found My Friend: Friendship and Personality as Predictors of Happiness
+JO  - Journal of Happiness Studies
+VL  - 8
+IS  - 2
+SP  - 213
+DO  - 10.1007/s10902-006-9034-1
+UR  - https://doi.org/10.1007/s10902-006-9034-1
+N1  - body | R31, attribution of the 58% explained variance in the abstract, p. 213
+N1  - R31 | https://doi.org/10.1007/s10902-006-9012-7
 ER  -

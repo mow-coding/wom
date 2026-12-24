@@ -4,7 +4,9 @@
 
 **¿Podemos cambiar de lenguaje de programación sin alterar el significado de una respuesta a una encuesta?** El primer estudio de wom (se pronuncia «ohm», 옴 en coreano) empieza con cuatro personas y una pregunta que una de ellas dejó sin contestar. Puedes comprobar el razonamiento aquí mismo, sin instalar nada.
 
-La [guía sobre capital social y redes](references/social-capital/README.es.md) reúne 117 obras y dos correcciones. También plantea cómo interpretar un espacio en blanco si el cuestionario admite un solo nombre.
+La [guía sobre capital social y redes](references/social-capital/README.es.md) reúne 128 obras y tres correcciones. También plantea cómo interpretar un espacio en blanco si el cuestionario admite un solo nombre.
+
+Si [dos contactos](references/social-capital/studies/theory/README.es.md#f20) envían la misma oferta de empleo, hay dos vías y una sola oferta. Examinamos cómo estas distinciones cambian la lectura de 28 estudios.
 
 ## ¿Respondieron lo mismo B y C?
 

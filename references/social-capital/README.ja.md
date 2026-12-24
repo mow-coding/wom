@@ -4,7 +4,26 @@
 
 **私には友人が4人います。そのうち1人の社会経済的地位が人口全体の中央値を上回っています。私は社会階層を越えてよく交流していると言えるでしょうか。** 友人の顔ぶれが同じでも、その集まりでどんな人に出会えるかによって、数字の意味は変わります。
 
-[文献117件と訂正のお知らせ2件](CATALOGUE.md) · [文献管理ソフト用のRISファイル](references.ris) · [womのトップへ](../../README.ja.md)
+[文献128件と訂正のお知らせ3件](CATALOGUE.md) · [文献管理ソフト用のRISファイル](references.ris) · [womのトップへ](../../README.ja.md)
+
+## 社会関係資本をどう数えるか
+
+複数の知人から同じ求人を紹介されることがある。人数が変わらなくても全員が入れ替わることもある。人、関係、資源を区別して数え、いつ観察したかを示した。
+
+[関係と資源](studies/theory/README.ja.md) · [仲介・移動・健康](studies/applied/README.ja.md) · [指名の向きと名簿の変化](studies/bridges/README.ja.md) · [訂正と数値の照合](studies/corrections/README.ja.md) · [同じ観察結果に至る異なる過程](studies/comparisons/README.ja.md)
+
+最初の二つの解説はそれぞれ14編を扱う。下の計算結果は文献番号（例 F20）で探せる。論文の数値や仮想例を明示した条件の下で検算した。元データの再分析は行っていない。
+
+本文と表が食い違う場合は両方を残した。友情と幸福に関する[要旨](CATALOGUE.md#r31)の58%は、[訂正記事](CATALOGUE.md#x03)によると研究変数全体の説明率である。
+
+[主な計算を実行する](studies/calculations/check.py)
+
+```sh
+python -B references/social-capital/studies/calculations/check.py
+python -B references/social-capital/studies/bridges/check.py
+python -B references/social-capital/studies/corrections/check.py
+python -B references/social-capital/studies/comparisons/check.py
+```
 
 ## 問いから探す
 
@@ -60,12 +79,12 @@
 
 | 表示 | 確認した範囲 | 文献数 |
 | --- | --- | ---: |
-| `body` | 記載した本文の一部を照合しました | 58 |
+| `body` | 記載した本文の一部を照合しました | 65 |
 | `tables` | 表と図を照合しました | 1 |
-| `abstract` | 解釈の範囲を要旨の内容に限りました | 51 |
-| `record` | 書誌情報だけを確認し、研究結果の根拠には使っていません | 7 |
+| `abstract` | 解釈の範囲を要旨の内容に限りました | 56 |
+| `record` | 書誌情報だけを確認し、研究結果の根拠には使っていません | 6 |
 
-[理論 F](foundations.tsv) · [関係 R](relationships.tsv) · [社会的背景 C](contexts.tsv) · [関連研究 N](inference.tsv) · [訂正のお知らせ X](notices.tsv)。論文、書籍、書籍の章を収録しています。RISファイルには訂正のお知らせを含めて119件が入っています。文献の題名と著者名は引用元の表記に従っています。[利用条件](../../LICENSING.md#ja) は外部資料の利用権まで付与するものではありません。
+[理論 F](foundations.tsv) · [関係 R](relationships.tsv) · [社会的背景 C](contexts.tsv) · [関連研究 N](inference.tsv) · [訂正のお知らせ X](notices.tsv)。論文、書籍、書籍の章を収録しています。RISファイルには訂正のお知らせを含めて131件が入っています。文献の題名と著者名は引用元の表記に従っています。[利用条件](../../LICENSING.md#ja) は外部資料の利用権まで付与するものではありません。
 
 リポジトリの最上位フォルダーで、Python 3.9 以上と Node.js 18 以上を使って実行します。最初のコマンドは書誌情報の重複と生成ファイルを検査します。残りの二つは、それぞれの架空の例を別々の方法で計算して照合します。
 

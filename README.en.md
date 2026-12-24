@@ -4,7 +4,9 @@
 
 **Can we change the programming language without changing what a survey answer means?** The first study in wom (pronounced “ohm”) starts with four people and one unanswered question. You can check the reasoning here without installing anything.
 
-The [guide to social capital and networks](references/social-capital/README.en.md) covers 117 works and two correction notices. It also asks what a blank means when the survey allows only one name.
+The [guide to social capital and networks](references/social-capital/README.en.md) covers 128 works and three correction notices. It also asks what a blank means when the survey allows only one name.
+
+When [two contacts](references/social-capital/studies/theory/README.en.md#f20) send the same vacancy, we have two routes to one opening. See how choices like this change the interpretation of 28 studies.
 
 ## Did B and C give the same answer?
 

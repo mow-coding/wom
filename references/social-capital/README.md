@@ -4,7 +4,26 @@
 
 **친구가 네 명이고, 그중 한 명의 사회경제적 지위가 전체 인구의 중앙값보다 높다면, 나는 다른 계층과 잘 어울리는 걸까?** 그 모임에서 만날 수 있는 사람의 구성이 바뀌면 같은 친구 명단도 다르게 읽힌다.
 
-[문헌 117건과 정정 공지 2건](CATALOGUE.md) · [서지관리 프로그램용 RIS](references.ris) · [wom 처음으로](../../README.md)
+[문헌 128건과 정정 공지 3건](CATALOGUE.md) · [서지관리 프로그램용 RIS](references.ris) · [wom 처음으로](../../README.md)
+
+## 사회적 자본을 어떻게 셀까?
+
+일자리를 알려 줄 수 있는 지인이 여럿이어도 같은 공고를 전해 줬을 수 있다. 반대로 명단 길이가 그대로여도 이름은 전부 바뀔 수 있다. 이 구분을 놓치지 않도록 사람, 관계, 자원, 관찰 시점을 따로 세었다.
+
+[관계와 자원](studies/theory/README.md) · [중개·이동·건강](studies/applied/README.md) · [지명 방향과 명단 변화](studies/bridges/README.md) · [정정과 수치 대조](studies/corrections/README.md) · [같은 결과를 만드는 다른 과정](studies/comparisons/README.md)
+
+앞의 두 묶음에서 저작 14편씩을 읽을 수 있다. 각 글의 식별자(예를 들면 F20)로 아래 계산 결과를 찾는다. 계산은 표의 수치나 가상의 사례가 가정에 맞는지 확인한다. 원자료를 다시 분석하지 않았다.
+
+표와 본문이 다르면 두 값을 남겼다. 친구 관계와 행복에 관한 [초록](CATALOGUE.md#r31)의 58%는 [정정문](CATALOGUE.md#x03)에 따르면 연구 변수 전체의 설명력이다.
+
+[핵심 계산을 실행하는 코드](studies/calculations/check.py)
+
+```sh
+python -B references/social-capital/studies/calculations/check.py
+python -B references/social-capital/studies/bridges/check.py
+python -B references/social-capital/studies/corrections/check.py
+python -B references/social-capital/studies/comparisons/check.py
+```
 
 ## 질문으로 찾아보기
 
@@ -60,12 +79,12 @@
 
 | 표시 | 확인 범위 | 저작 수 |
 | --- | --- | ---: |
-| `body` | 표시한 본문 일부를 대조함 | 58 |
+| `body` | 표시한 본문 일부를 대조함 | 65 |
 | `tables` | 표와 그림을 대조함 | 1 |
-| `abstract` | 해석을 초록 내용으로 한정함 | 51 |
-| `record` | 서지만 확인함. 결과의 근거로 쓰지 않음 | 7 |
+| `abstract` | 해석을 초록 내용으로 한정함 | 56 |
+| `record` | 서지만 확인함. 결과의 근거로 쓰지 않음 | 6 |
 
-[이론 F](foundations.tsv) · [관계 R](relationships.tsv) · [맥락 C](contexts.tsv) · [확장 연구 N](inference.tsv) · [별도 정정 공지 X](notices.tsv). 논문과 책·장을 포함한다. RIS에는 공지까지 119건이 들어 있다. 개별 참고문헌의 제목과 저자는 인용한 자료의 표기를 따른다. [이용 조건](../../LICENSING.md#ko)은 외부 자료의 권리까지 부여하지 않는다.
+[이론 F](foundations.tsv) · [관계 R](relationships.tsv) · [맥락 C](contexts.tsv) · [확장 연구 N](inference.tsv) · [별도 정정 공지 X](notices.tsv). 논문과 책·장을 포함한다. RIS에는 공지까지 131건이 들어 있다. 개별 참고문헌의 제목과 저자는 인용한 자료의 표기를 따른다. [이용 조건](../../LICENSING.md#ko)은 외부 자료의 권리까지 부여하지 않는다.
 
 저장소 첫 폴더에서 Python 3.9 이상과 Node.js 18 이상으로 실행한다. 첫 명령은 서지 중복과 생성 파일을 검사한다. 나머지는 두 가상 사례를 각각 독립적으로 계산한다.
 

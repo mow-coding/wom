@@ -4,7 +4,26 @@
 
 **Tenho quatro amigos. Só um deles tem nível socioeconômico acima da mediana da população. Isso quer dizer que convivo muito ou pouco com pessoas de outra classe social?** A mesma lista de amigos pode ganhar outro sentido quando muda a composição do grupo em que posso conhecer pessoas.
 
-[117 obras e 2 avisos de correção](CATALOGUE.md) · [Arquivo RIS para gerenciadores de referências](references.ris) · [Página inicial de wom](../../README.pt-BR.md)
+[128 obras e 3 avisos de correção](CATALOGUE.md) · [Arquivo RIS para gerenciadores de referências](references.ris) · [Página inicial de wom](../../README.pt-BR.md)
+
+## Como contar o capital social?
+
+Vários contatos podem indicar a mesma vaga. Uma lista pode manter seu tamanho mesmo que todos os nomes mudem. Contamos pessoas, laços e recursos separadamente e registramos o momento da observação.
+
+[Laços e recursos](studies/theory/README.pt-BR.md) · [Intermediação, mobilidade e saúde](studies/applied/README.pt-BR.md) · [Direção das indicações e alterações nas listas](studies/bridges/README.pt-BR.md) · [Correções e conferência de números](studies/corrections/README.pt-BR.md) · [Caminhos diferentes para a mesma observação](studies/comparisons/README.pt-BR.md)
+
+Os dois primeiros guias abrangem 14 obras cada um. Procure o código da obra (por exemplo, F20) nos resultados. Conferimos os números publicados ou exemplos fictícios sob hipóteses explícitas. Não reanalisamos os dados originais.
+
+Quando o texto diverge da tabela, preservamos as duas leituras. Uma [correção](CATALOGUE.md#x03) atribui os 58% do [resumo](CATALOGUE.md#r31) sobre amizade e felicidade ao conjunto das variáveis do estudo.
+
+[Executar os cálculos principais](studies/calculations/check.py)
+
+```sh
+python -B references/social-capital/studies/calculations/check.py
+python -B references/social-capital/studies/bridges/check.py
+python -B references/social-capital/studies/corrections/check.py
+python -B references/social-capital/studies/comparisons/check.py
+```
 
 ## Encontre uma leitura pela pergunta
 
@@ -60,12 +79,12 @@ As perguntas orientaram a seleção das obras. Muitas foram encontradas em bases
 
 | Marcador | O que conferimos | Obras |
 | --- | --- | ---: |
-| `body` | Conferimos os trechos indicados do texto. | 58 |
+| `body` | Conferimos os trechos indicados do texto. | 65 |
 | `tables` | Conferimos tabelas e figuras. | 1 |
-| `abstract` | Limitamos a interpretação ao resumo. | 51 |
-| `record` | Conferimos apenas os dados bibliográficos. Não os usamos como evidência de resultados. | 7 |
+| `abstract` | Limitamos a interpretação ao resumo. | 56 |
+| `record` | Conferimos apenas os dados bibliográficos. Não os usamos como evidência de resultados. | 6 |
 
-[Teoria F](foundations.tsv) · [Relações R](relationships.tsv) · [Contextos C](contexts.tsv) · [Estudos complementares N](inference.tsv) · [Avisos de correção X](notices.tsv). A seleção inclui artigos, livros e capítulos. O arquivo RIS contém 119 registros, incluindo os avisos. Os títulos e os nomes dos autores seguem a grafia das fontes citadas. Os [termos de uso](../../LICENSING.md#pt-br) não concedem direitos sobre materiais de terceiros.
+[Teoria F](foundations.tsv) · [Relações R](relationships.tsv) · [Contextos C](contexts.tsv) · [Estudos complementares N](inference.tsv) · [Avisos de correção X](notices.tsv). A seleção inclui artigos, livros e capítulos. O arquivo RIS contém 131 registros, incluindo os avisos. Os títulos e os nomes dos autores seguem a grafia das fontes citadas. Os [termos de uso](../../LICENSING.md#pt-br) não concedem direitos sobre materiais de terceiros.
 
 Na pasta raiz do repositório, use Python 3.9 ou superior e Node.js 18 ou superior. O primeiro comando verifica referências duplicadas e os arquivos gerados. Cada um dos dois seguintes calcula um dos exemplos fictícios de forma independente.
 

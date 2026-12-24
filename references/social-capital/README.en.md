@@ -4,7 +4,26 @@
 
 **One of my four friends ranks above the population median for socioeconomic status. How much contact do I have across class lines?** The same list of friends looks different once we know whom I could have met.
 
-[117 works and 2 correction notices](CATALOGUE.md) · [RIS for reference managers](references.ris) · [Back to wom](../../README.en.md)
+[128 works and 3 correction notices](CATALOGUE.md) · [RIS for reference managers](references.ris) · [Back to wom](../../README.en.md)
+
+## How do we count social capital?
+
+Several contacts can pass on the same job opening. A list can keep its length even if every name changes. We count people, ties and resources separately and specify the time of observation.
+
+[Ties and resources](studies/theory/README.en.md) · [Brokerage, mobility and health](studies/applied/README.en.md) · [Nominations and changing lists](studies/bridges/README.en.md) · [Corrections and numerical checks](studies/corrections/README.en.md) · [Different paths to the same observation](studies/comparisons/README.en.md)
+
+Each of the first two guides covers 14 works. Find a study’s ID (for example, F20) in the output below. The checks use reported figures or synthetic examples under stated assumptions. We did not reanalyse the original data.
+
+When text and tables disagree we keep both readings. A [correction](CATALOGUE.md#x03) attributes the 58% in a friendship and happiness [abstract](CATALOGUE.md#r31) to all study variables together.
+
+[Run the main calculations](studies/calculations/check.py)
+
+```sh
+python -B references/social-capital/studies/calculations/check.py
+python -B references/social-capital/studies/bridges/check.py
+python -B references/social-capital/studies/corrections/check.py
+python -B references/social-capital/studies/comparisons/check.py
+```
 
 ## Start with a question
 
@@ -60,12 +79,12 @@ We selected works by research question. Health and medical indexes feature heavi
 
 | Label | Material checked | Works |
 | --- | --- | ---: |
-| `body` | Specified passages in the article, chapter or book | 58 |
+| `body` | Specified passages in the article, chapter or book | 65 |
 | `tables` | Tables and figures | 1 |
-| `abstract` | Interpretation restricted to the abstract | 51 |
-| `record` | Bibliographic information only. No results inferred | 7 |
+| `abstract` | Interpretation restricted to the abstract | 56 |
+| `record` | Bibliographic information only. No results inferred | 6 |
 
-[Foundations F](foundations.tsv) · [Relationships R](relationships.tsv) · [Contexts C](contexts.tsv) · [Further studies N](inference.tsv) · [Separate notices X](notices.tsv). The guide includes journal articles, books and chapters. The RIS file contains all 119 entries including the notices. Titles and author names follow the cited records. Our [licenses](../../LICENSING.md#en) grant no rights over third-party works.
+[Foundations F](foundations.tsv) · [Relationships R](relationships.tsv) · [Contexts C](contexts.tsv) · [Further studies N](inference.tsv) · [Separate notices X](notices.tsv). The guide includes journal articles, books and chapters. The RIS file contains all 131 entries including the notices. Titles and author names follow the cited records. Our [licenses](../../LICENSING.md#en) grant no rights over third-party works.
 
 Run these commands from the repository root with Python 3.9+ and Node.js 18+. The first checks for duplicates and stale generated files. The next two check the fictional examples across implementations.
 

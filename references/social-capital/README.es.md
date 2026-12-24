@@ -4,7 +4,26 @@
 
 **Tengo cuatro amigos y uno de ellos tiene un nivel socioeconómico superior a la mediana de la población. ¿Eso significa que me relaciono con facilidad con personas de otras clases sociales?** La misma lista de amigos admite interpretaciones distintas según a quiénes tenga ocasión de conocer en el grupo.
 
-[117 obras y 2 avisos de corrección](CATALOGUE.md) · [Archivo RIS para gestores bibliográficos](references.ris) · [Inicio de wom](../../README.es.md)
+[128 obras y 3 avisos de corrección](CATALOGUE.md) · [Archivo RIS para gestores bibliográficos](references.ris) · [Inicio de wom](../../README.es.md)
+
+## ¿Cómo se cuenta el capital social?
+
+Varios contactos pueden comunicar la misma oferta de empleo. Una lista puede conservar su tamaño aunque cambien todos los nombres. Contamos por separado personas, vínculos y recursos y registramos el momento de la observación.
+
+[Vínculos y recursos](studies/theory/README.es.md) · [Intermediación, movilidad y salud](studies/applied/README.es.md) · [Dirección de las nominaciones y cambios en las listas](studies/bridges/README.es.md) · [Correcciones y cálculos](studies/corrections/README.es.md) · [Distintos caminos a la misma observación](studies/comparisons/README.es.md)
+
+Las dos primeras guías abarcan 14 obras cada una. Busca el código de la obra (por ejemplo, F20) en los resultados. Comprobamos cifras publicadas o ejemplos ficticios bajo supuestos explícitos. No volvimos a analizar los datos originales.
+
+Cuando discrepan texto y tabla conservamos ambas lecturas. Una [corrección](CATALOGUE.md#x03) atribuye el 58% del [resumen](CATALOGUE.md#r31) sobre amistad y felicidad al conjunto de variables del estudio.
+
+[Ejecutar los cálculos principales](studies/calculations/check.py)
+
+```sh
+python -B references/social-capital/studies/calculations/check.py
+python -B references/social-capital/studies/bridges/check.py
+python -B references/social-capital/studies/corrections/check.py
+python -B references/social-capital/studies/comparisons/check.py
+```
 
 ## Elige una pregunta
 
@@ -60,12 +79,12 @@ Las preguntas guiaron la selección de obras. Una parte importante procede de í
 
 | Código | Alcance | Obras |
 | --- | --- | ---: |
-| `body` | Se cotejaron los pasajes indicados del texto. | 58 |
+| `body` | Se cotejaron los pasajes indicados del texto. | 65 |
 | `tables` | Se cotejaron tablas y figuras. | 1 |
-| `abstract` | La interpretación se limitó al resumen. | 51 |
-| `record` | Solo se comprobó la referencia bibliográfica. No se usó como evidencia de resultados. | 7 |
+| `abstract` | La interpretación se limitó al resumen. | 56 |
+| `record` | Solo se comprobó la referencia bibliográfica. No se usó como evidencia de resultados. | 6 |
 
-[Teoría F](foundations.tsv) · [Relaciones R](relationships.tsv) · [Contexto C](contexts.tsv) · [Estudios complementarios N](inference.tsv) · [Avisos de corrección X](notices.tsv). La selección incluye artículos, libros y capítulos. El archivo RIS contiene 119 entradas, incluidos los avisos. Los títulos y los nombres de los autores siguen la forma utilizada en las fuentes citadas. Las [condiciones de uso](../../LICENSING.md#es) no conceden derechos sobre materiales externos.
+[Teoría F](foundations.tsv) · [Relaciones R](relationships.tsv) · [Contexto C](contexts.tsv) · [Estudios complementarios N](inference.tsv) · [Avisos de corrección X](notices.tsv). La selección incluye artículos, libros y capítulos. El archivo RIS contiene 131 entradas, incluidos los avisos. Los títulos y los nombres de los autores siguen la forma utilizada en las fuentes citadas. Las [condiciones de uso](../../LICENSING.md#es) no conceden derechos sobre materiales externos.
 
 Ejecuta estos comandos desde la raíz del repositorio con Python 3.9 o posterior y Node.js 18 o posterior. El primero comprueba si hay referencias duplicadas y si los archivos generados están al día. Los otros dos comparan cálculos independientes para cada ejemplo ficticio.
 
