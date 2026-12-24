@@ -48,7 +48,7 @@ Se desenharmos apenas as setas registradas, nem B nem C terão setas de saída. 
 
 O projeto wom surgiu por iniciativa de uma pessoa que estuda sociologia e se aprofundou no estudo de redes sociais em uma disciplina do curso. A longo prazo, queremos entender como pesquisadores e inteligência artificial podem expressar uma afirmação de modo que outras pessoas consigam examinar seus pressupostos e as evidências que a sustentam. Por enquanto, comparamos como diferentes linguagens expressam as decisões de pesquisa. Ainda vamos projetar a nova linguagem e definir sua sintaxe.
 
-O primeiro estudo teórico proposto aborda a figura do terceiro em Simmel e os estudos posteriores sobre centralidade em redes. Primeiro vamos verificar as citações originais. Quando alguém pode mediar uma relação entre duas pessoas sem ter uma pontuação alta de centralidade?
+[O segundo caso compara a figura do terceiro em Simmel com a centralidade de intermediação](examples/02-third-party/README.pt-BR.md). Uma pessoa pode ter tentado mediar um conflito e ter pontuação zero. O que a rede nos permite saber?
 
 **Sugira um caso.** [Abra uma discussão nas issues do GitHub](https://github.com/mow-coding/wom/issues/new) no idioma que preferir. Inclua um exemplo fictício, duas interpretações plausíveis e o que faria você mudar de ideia. Não é preciso escrever código. Preserve a privacidade de quem participa de pesquisas. Não publique registros reais ou informações que permitam identificar alguém. [Diário de pesquisa e funções da IA](RESEARCH.md#pt-br) · [Guia de colaboração](CONTRIBUTING.md#pt-br)
 

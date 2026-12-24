@@ -48,7 +48,7 @@ Drawing only the reported arrows leaves both B and C with no outgoing arrows. Ke
 
 A sociology student who studied social networks in depth started wom. The long-term question is how researchers and AI can express a claim so others can check its assumptions and evidence. For now we compare research decisions across languages. We have yet to design a language or settle its syntax.
 
-Our first proposed theory study pairs Simmel’s discussion of the third person with later work on network centrality. We will check the actual citations before drawing a connection. When might the possibility of mediating between two people diverge from a high centrality score?
+[The second case compares Simmel’s third party and betweenness centrality](examples/02-third-party/README.en.md). A person can be reported to have tried to mediate a dispute even when their score is zero. See why the same network can support different reports.
 
 **Contribute a case.** [Open an issue](https://github.com/mow-coding/wom/issues/new) in your preferred language with a fictional example, two plausible readings and what would change your mind. No code required. Keep real participant records and identifying details private. [Research log and AI roles](RESEARCH.md#en) · [Contributor guide](CONTRIBUTING.md#en)
 

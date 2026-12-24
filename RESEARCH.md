@@ -18,6 +18,10 @@
 
 **남은 질문.** 한 사람만 고를 수 있게 바꾸면 지목되지 않은 관계를 어떻게 기록할까요? 먼저 같은 상황을 다룬 원문과 기존 통계 패키지의 규칙을 대조합니다.
 
+### 02 · 관계망으로 조정 시도를 알아낼 수 있을까?
+
+[두 번째 사례에서는 짐멜의 제3자 논의와 매개중심성을 비교했습니다](examples/02-third-party/README.md). 서로 아는 세 사람 중 한 명이 갈등을 조정하려 해도 매개중심성은 0일 수 있습니다. 같은 관계망에서 왜 서로 다른 보고가 가능한지 살펴보세요. [DOI · AI](examples/02-third-party/SOURCES.md#ko)
+
 [← wom](README.md)
 
 <a name="en"></a>
@@ -35,6 +39,10 @@
 **Roles.** The initiator set the research direction and publication rules. OpenAI Codex proposed the case, implemented, translated and tested it. A separate Codex session reviewed the reasoning and calculations. Claude did not participate. External scholarly review is pending.
 
 **Open question.** How should we record an unmentioned tie if only one choice is allowed? Compare original sources and existing statistical packages first.
+
+### 02 · Can a network identify mediation attempts?
+
+[The second case compares Simmel’s third party and betweenness centrality](examples/02-third-party/README.en.md). A person can be reported to have tried to mediate a dispute even when their score is zero. See why the same network can support different reports. [DOI · AI](examples/02-third-party/SOURCES.md#en)
 
 [← wom](README.en.md)
 
@@ -54,6 +62,10 @@
 
 **未解決の問い。** 1人しか選べないとき、挙がらなかった関係をどう記録するか。まず原典と既存の統計パッケージを比較します。
 
+### 02 · 仲介の試みを関係から読み取れるか
+
+[第2の事例ではジンメルの第三者論と媒介中心性を比較しました](examples/02-third-party/README.ja.md)。媒介中心性が0でも、仲介を試みたという報告はあり得ます。同じネットワークでも報告が異なる理由を考えます。 [DOI · AI](examples/02-third-party/SOURCES.md#ja)
+
 [← wom](README.ja.md)
 
 <a name="es"></a>
@@ -72,6 +84,10 @@
 
 **Pregunta pendiente.** Si solo se permite una elección, ¿cómo registrar un vínculo sin mención? Primero compararemos las fuentes originales y los paquetes estadísticos existentes.
 
+### 02 · ¿Puede una red identificar intentos de mediación?
+
+[El segundo caso compara la figura del tercero en Simmel con la centralidad de intermediación](examples/02-third-party/README.es.md). Alguien puede haber intentado mediar y tener una puntuación de cero. ¿Qué nos permite saber la red? [DOI · AI](examples/02-third-party/SOURCES.md#es)
+
 [← wom](README.es.md)
 
 <a name="pt-br"></a>
@@ -89,6 +105,10 @@
 **Participação.** Quem iniciou o projeto definiu a direção da pesquisa e as regras de publicação. O OpenAI Codex propôs o caso, implementou, traduziu e testou. Outra sessão do Codex revisou o raciocínio e os cálculos. Claude não participou. Ainda falta avaliação acadêmica externa.
 
 **Questão em aberto.** Se apenas uma escolha for permitida, como registrar um vínculo sem menção? Primeiro vamos comparar as fontes originais e os pacotes estatísticos existentes.
+
+### 02 · A rede identifica tentativas de mediação?
+
+[O segundo caso compara a figura do terceiro em Simmel com a centralidade de intermediação](examples/02-third-party/README.pt-BR.md). Uma pessoa pode ter tentado mediar um conflito e ter pontuação zero. O que a rede nos permite saber? [DOI · AI](examples/02-third-party/SOURCES.md#pt-br)
 
 [← wom](README.pt-BR.md)
 

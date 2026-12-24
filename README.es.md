@@ -48,7 +48,7 @@ Si dibujamos solo las flechas registradas, ni B ni C tienen flechas salientes. P
 
 El proyecto wom nació por iniciativa de una persona que estudia sociología y que profundizó en las redes sociales en una asignatura de la carrera. A largo plazo queremos averiguar cómo pueden expresar una afirmación quienes investigan y la inteligencia artificial para que otras personas puedan examinar sus supuestos y las pruebas que la respaldan. Por ahora, comparamos cómo se expresan las decisiones de investigación en distintos lenguajes. El diseño del nuevo lenguaje y su sintaxis siguen abiertos.
 
-El primer estudio teórico propuesto explorará la figura del tercero en Simmel y los estudios posteriores sobre centralidad en redes. Primero verificaremos las citas originales. ¿Cuándo puede alguien mediar entre otras dos personas sin tener una puntuación alta de centralidad?
+[El segundo caso compara la figura del tercero en Simmel con la centralidad de intermediación](examples/02-third-party/README.es.md). Alguien puede haber intentado mediar y tener una puntuación de cero. ¿Qué nos permite saber la red?
 
 **Propón un caso.** [Abre un hilo en GitHub](https://github.com/mow-coding/wom/issues/new) en el idioma que prefieras. Incluye un ejemplo ficticio, dos interpretaciones plausibles y qué te haría cambiar de opinión. No necesitas escribir código. Evita publicar registros de participantes reales o datos que permitan identificar a alguien. [Diario de investigación y funciones de la IA](RESEARCH.md#es) · [Guía de colaboración](CONTRIBUTING.md#es)
 
