@@ -1,0 +1,79 @@
+# Social capital and networks
+
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+**One of my four friends ranks above the population median for socioeconomic status. How much contact do I have across class lines?** The same list of friends looks different once we know whom I could have met.
+
+[113 works and 2 correction notices](CATALOGUE.md) · [RIS for reference managers](references.ris) · [Back to wom](../../README.en.md)
+
+## Start with a question
+
+| Question | Reading guide |
+| --- | --- |
+| Who could have helped me find work, and who actually did? | [Resources, brokerage and circular explanations](concepts.md#en) |
+| How often do strong ties provide support? How much support comes from strong ties? | [Denominators, friendship choices and change](measurement.md#en) |
+| If the form allows only one name, how do we record other ties? | [Survey questions, nomination limits and missing data](questions.md#en) · [Advice survey](../../README.en.md) |
+| Can we subtract two rankings of moves in Seoul row by row? | [Units of analysis in cities, social roles and health](context.md#en) |
+| Can someone be a source of both help and stress? | [Interviews, network maps and context](interpretation.md#en) |
+| Did the choice of the first recipients change behavior across a village? | [Field experiments, spillovers and corrections](trials.md#en) |
+
+## The same four friends in two groups
+
+In [Chetty et al. I](CATALOGUE.md#N37), Fig. 2a, the authors compare places by doubling the share of above-median friends among people below the median. [Part II](CATALOGUE.md#N38) distinguishes opportunities to meet people in a group from patterns of friendship within it.
+
+In this fictional example, the cutoff is the median socioeconomic status of the **whole population**. I am below it. Each group has 20 members including me. All four of my friends belong to the group. Let `p` be the share of my friends above the cutoff and `e` the share of all group members above it.
+
+| Group | Friends above cutoff | Members above cutoff | 2p | Friending bias 1 − p/e |
+| --- | ---: | ---: | ---: | ---: |
+| A | 1/4 | 5/20 | 0.5 | 0 |
+| B | 1/4 | 10/20 | 0.5 | 0.5 |
+
+In B the share among my friends is half the group share. This gap alone cannot establish preference or intent to discriminate. Here `2p` describes one person. Reproducing an area estimate would also require matching the study population and aggregation procedure.
+
+[Python](exposure.py) and [SQL](exposure.sql) compare six cases. With friends but none above the cutoff, `p = 0`. With no friends the denominator is zero, so `p` is undefined. If `e = 0`, the bias is undefined. The output uses `null` for undefined values.
+
+## When friends look alike, did one change the other?
+
+Start with a [longitudinal study](CATALOGUE.md#N01), then look at [Table 3 of a study using height as a plausibility check](CATALOGUE.md#N02). The coefficient on a friend’s current height is 0.18 in column 2 and 0.01 in column 3, which includes the respondent’s previous height. A claim about a coefficient needs a column reference.
+
+[Shalizi and Thomas](CATALOGUE.md#N03) show how an unobserved trait affecting both tie selection and behavior can make directional differences in regression coefficients insufficient to identify influence. [Aral et al.](CATALOGUE.md#N09) match people on observed characteristics and discuss factors that could remain. [VanderWeele](CATALOGUE.md#N04) asks how strong hidden factors would have to be to change an inference. Judging whether such values are plausible takes further evidence.
+
+**Our counterexample** uses a shared invitation that arrives half the time. A can attend on day one and B on day two. Normally A attends exactly when the invitation arrives.
+
+| B’s rule | Observed (A, B) | B’s attendance if we set A absent | B’s attendance if we set A present |
+| --- | --- | ---: | ---: |
+| Attend if invited | (0,0) or (1,1), equally likely | 50% | 50% |
+| Attend if A attended | (0,0) or (1,1), equally likely | 0% | 100% |
+
+The explanations diverge when we change A’s attendance alone, leaving the invitation unchanged. [Python](twins.py) and [JavaScript](twins.mjs) check the arithmetic. This example covers a single common cause. It neither proves a general theorem about homophily nor estimates a real effect.
+
+## From a classic to later studies
+
+- Compare [Granovetter on weak ties](CATALOGUE.md#F02) with the [experiment on recommendations and job mobility](CATALOGUE.md#N05). The platform varied connection recommendations at random. The pattern of job mobility depended on whether tie strength was measured by mutual contacts or interaction intensity.
+- After the [review of homophily](CATALOGUE.md#R08), ask when friendships formed and when behavior changed in studies of [smoking](CATALOGUE.md#N31) and [grades](CATALOGUE.md#N33). A [model of friendship, advice and job preferences](CATALOGUE.md#N36) distinguishes person-to-person ties from links between people and firms.
+- Read [Simmel on the third party](CATALOGUE.md#F01) and our [three-person example](../../examples/02-third-party/README.en.md), then turn to [Cornwell’s measures](CATALOGUE.md#N42). If two acquaintances do not know each other, am I necessarily their only intermediary?
+
+## Coverage and checks
+
+We selected works by research question. Health and medical indexes feature heavily, so this guide does not provide systematic coverage across journals or languages. Inclusion does not imply endorsement. Each [catalogue entry](CATALOGUE.md) ends with a locator.
+
+| Label | Material checked | Works |
+| --- | --- | ---: |
+| `body` | Specified passages in the article, chapter or book | 54 |
+| `tables` | Tables and figures | 1 |
+| `abstract` | Interpretation restricted to the abstract | 53 |
+| `record` | Bibliographic information only. No results inferred | 5 |
+
+[Foundations F](foundations.tsv) · [Relationships R](relationships.tsv) · [Contexts C](contexts.tsv) · [Further studies N](inference.tsv) · [Separate notices X](notices.tsv). The guide includes journal articles, books and chapters. The RIS file contains all 115 entries including the notices. Titles and author names follow the cited records. Our [licenses](../../LICENSING.md#en) grant no rights over third-party works.
+
+Run these commands from the repository root with Python 3.9+ and Node.js 18+. The first checks for duplicates and stale generated files. The next two check the fictional examples across implementations.
+
+```sh
+python references/social-capital/build.py --check
+python references/social-capital/exposure.py
+python references/social-capital/twins.py
+```
+
+After editing the source tables, run the [builder](build.py) without `--check`. It cannot establish whether a paper’s conclusions hold or external links currently resolve.
+
+The researcher chose the topic and publication scope. OpenAI Codex selected and checked sources, designed and implemented the examples, translated the guide and ran self-checks. Independent review by Claude or external researchers is pending. [Research log and AI settings](../../RESEARCH.md#en)

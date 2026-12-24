@@ -4,6 +4,8 @@
 
 **Can we change the programming language without changing what a survey answer means?** The first study in wom (pronounced “ohm”) starts with four people and one unanswered question. You can check the reasoning here without installing anything.
 
+The [guide to social capital and networks](references/social-capital/README.en.md) covers 113 works and two correction notices. It also asks what a blank means when the survey allows only one name.
+
 ## Did B and C give the same answer?
 
 Imagine a club with four members. We ask each one, “Which of the other three members did you go to for advice last month?” They can name as many as they like. Each person they name counts once, even if they spoke every day.

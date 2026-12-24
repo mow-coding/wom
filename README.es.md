@@ -4,6 +4,8 @@
 
 **¿Podemos cambiar de lenguaje de programación sin alterar el significado de una respuesta a una encuesta?** El primer estudio de wom (se pronuncia «ohm», 옴 en coreano) empieza con cuatro personas y una pregunta que una de ellas dejó sin contestar. Puedes comprobar el razonamiento aquí mismo, sin instalar nada.
 
+La [guía sobre capital social y redes](references/social-capital/README.es.md) reúne 113 obras y dos correcciones. También plantea cómo interpretar un espacio en blanco si el cuestionario admite un solo nombre.
+
 ## ¿Respondieron lo mismo B y C?
 
 Imagina un club de cuatro personas. A cada una le preguntamos «¿A quiénes de las otras tres personas del club pediste consejo el mes pasado?». Pueden dar tantos nombres como quieran. Cada persona mencionada cuenta una sola vez, aunque le hayan pedido consejo a diario.

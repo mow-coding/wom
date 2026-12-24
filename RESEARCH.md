@@ -22,6 +22,14 @@
 
 [두 번째 사례에서는 짐멜의 제3자 논의와 매개중심성을 비교했습니다](examples/02-third-party/README.md). 서로 아는 세 사람 중 한 명이 갈등을 조정하려 해도 매개중심성은 0일 수 있습니다. 같은 관계망에서 왜 서로 다른 보고가 가능한지 살펴보세요. [DOI · AI](examples/02-third-party/SOURCES.md#ko)
 
+### 03 · [사회적 자본과 네트워크](references/social-capital/README.md)
+
+연구자가 범위를 정했고 OpenAI Codex가 서지 선정·원문 및 초록 대조·번역·구현·자체 검사를 맡았습니다. 같은 제목의 정정 공지 2건을 DOI와 연도로 구별했습니다. 모임과 친구 구성을 달리한 가상 사례 여섯 가지를 Python과 SQLite로, 관찰 기록이 같은 두 가지 설명을 Python과 JavaScript로 확인했습니다. 가상 사례의 계산이 일치했습니다. 외부 연구자와 Claude의 독립 검토는 남았습니다.
+
+다음 확인 대상은 인맥 추천 실험에서 관계의 강도를 어떤 자료와 단위로 측정했는지입니다. 초록으로 확인한 범위를 본문까지 확대하겠습니다.
+
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+
 [← wom](README.md)
 
 <a name="en"></a>
@@ -43,6 +51,14 @@
 ### 02 · Can a network identify mediation attempts?
 
 [The second case compares Simmel’s third party and betweenness centrality](examples/02-third-party/README.en.md). A person can be reported to have tried to mediate a dispute even when their score is zero. See why the same network can support different reports. [DOI · AI](examples/02-third-party/SOURCES.md#en)
+
+### 03 · [Social capital and networks](references/social-capital/README.en.md)
+
+The researcher chose the scope. OpenAI Codex selected references, checked passages and abstracts, translated, implemented and ran self-checks. We distinguished two identically titled corrections by DOI and year. Python and SQLite agreed on six group scenarios. Python and JavaScript agreed on two explanations with identical observations. Independent review by Claude or external researchers remains open.
+
+Next we need to check the data and units used to measure tie strength in the connection recommendation experiment. Our reading so far covers its abstract.
+
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
 [← wom](README.en.md)
 
@@ -66,6 +82,14 @@
 
 [第2の事例ではジンメルの第三者論と媒介中心性を比較しました](examples/02-third-party/README.ja.md)。媒介中心性が0でも、仲介を試みたという報告はあり得ます。同じネットワークでも報告が異なる理由を考えます。 [DOI · AI](examples/02-third-party/SOURCES.md#ja)
 
+### 03 · [社会関係資本とネットワーク](references/social-capital/README.ja.md)
+
+研究者が範囲を決め、OpenAI Codex が文献の選定、本文の該当箇所と要旨の照合、翻訳、実装、自己点検を担当しました。同じ表題の訂正記事2件は DOI と発行年で区別しました。仮想の集団の6例で Python と SQLite の値が、観察記録が同じ二つの説明で Python と JavaScript の値がそれぞれ一致しました。Claude と外部研究者による独立した検討はまだです。
+
+次は、つながりの推薦実験で関係の強さを測ったデータと単位を本文で確認します。今の段階で確認したのは要旨です。
+
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+
 [← wom](README.ja.md)
 
 <a name="es"></a>
@@ -88,6 +112,14 @@
 
 [El segundo caso compara la figura del tercero en Simmel con la centralidad de intermediación](examples/02-third-party/README.es.md). Alguien puede haber intentado mediar y tener una puntuación de cero. ¿Qué nos permite saber la red? [DOI · AI](examples/02-third-party/SOURCES.md#es)
 
+### 03 · [Capital social y redes](references/social-capital/README.es.md)
+
+El investigador definió el alcance. OpenAI Codex seleccionó las referencias, cotejó pasajes y resúmenes, tradujo, programó y realizó comprobaciones internas. Distinguimos dos correcciones de título idéntico por DOI y año. Python y SQLite coincidieron en seis casos ficticios de grupos. Python y JavaScript coincidieron en dos explicaciones con observaciones idénticas. La revisión independiente de Claude y de investigadores externos sigue pendiente.
+
+Queda por comprobar en el texto del experimento de recomendaciones de contactos con qué datos y unidades se midió la fuerza del vínculo. Por ahora se consultó el resumen.
+
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
+
 [← wom](README.es.md)
 
 <a name="pt-br"></a>
@@ -109,6 +141,14 @@
 ### 02 · A rede identifica tentativas de mediação?
 
 [O segundo caso compara a figura do terceiro em Simmel com a centralidade de intermediação](examples/02-third-party/README.pt-BR.md). Uma pessoa pode ter tentado mediar um conflito e ter pontuação zero. O que a rede nos permite saber? [DOI · AI](examples/02-third-party/SOURCES.md#pt-br)
+
+### 03 · [Capital social e redes](references/social-capital/README.pt-BR.md)
+
+O pesquisador definiu o escopo. O OpenAI Codex selecionou as referências, conferiu trechos e resumos, traduziu, implementou e fez as verificações internas. Distinguimos duas correções de mesmo título pelo DOI e pelo ano. Python e SQLite coincidiram em seis cenários fictícios de grupos. Python e JavaScript coincidiram em duas explicações com observações idênticas. A revisão independente pelo Claude e por pesquisadores externos está pendente.
+
+Falta conferir no texto do experimento de recomendação de contatos quais dados e unidades foram usados para medir a força dos laços. Por enquanto, consultamos o resumo.
+
+**03** · OpenAI Codex · `gpt-6.3-astra` · `ultra` (lead, session metadata) · Codex contributors (individual settings not captured) · Python 3.12.10 · SQLite 3.49.1 · Node.js 24.14.0
 
 [← wom](README.pt-BR.md)
 

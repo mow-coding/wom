@@ -1,0 +1,79 @@
+# Capital social e redes sociais
+
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+**Tenho quatro amigos. Só um deles tem nível socioeconômico acima da mediana da população. Isso quer dizer que convivo muito ou pouco com pessoas de outra classe social?** A mesma lista de amigos pode ganhar outro sentido quando muda a composição do grupo em que posso conhecer pessoas.
+
+[113 obras e 2 avisos de correção](CATALOGUE.md) · [Arquivo RIS para gerenciadores de referências](references.ris) · [Página inicial de wom](../../README.pt-BR.md)
+
+## Encontre uma leitura pela pergunta
+
+| Pergunta de pesquisa | Leituras sugeridas |
+| --- | --- |
+| Na busca por emprego, qual é a diferença entre as pessoas a quem eu poderia pedir ajuda e as que de fato me ajudaram? | [Recursos, intermediação e raciocínio circular](concepts.md#pt-br) |
+| Por que a proporção de laços fortes que ofereceram ajuda difere da proporção de laços fortes entre os que ofereceram ajuda? | [Denominadores, escolha de amigos e mudanças nos vínculos](measurement.md#pt-br) |
+| Se o questionário só permite citar uma pessoa, como registrar os demais vínculos? | [Número de perguntas, limite de indicações e dados ausentes](questions.md#pt-br) · [Questionário sobre pedidos de conselho](../../README.pt-BR.md) |
+| Para comparar quantas pessoas mudaram de residência, posso subtrair os valores de duas listas de Seul linha por linha, seguindo a ordem de classificação? | [Unidades de análise no estudo de cidades, papéis sociais e saúde](context.md#pt-br) |
+| A mesma pessoa pode oferecer apoio e causar sobrecarga? | [Entrevistas, mapas de rede e contexto](interpretation.md#pt-br) |
+| A escolha de quem recebeu a sugestão primeiro mudou o comportamento de toda a comunidade? | [Experimentos de campo, efeitos indiretos e avisos de correção](trials.md#pt-br) |
+
+## A mesma lista de amigos em dois grupos
+
+A figura 2a de [Chetty e colegas, parte I](CATALOGUE.md#N37), compara a conectividade econômica entre regiões. Para as pessoas abaixo do limiar, calcula-se o dobro da proporção de amigos acima dele. A [parte II](CATALOGUE.md#N38) distingue as oportunidades de conhecer pessoas no grupo das amizades que se formam ali.
+
+Neste exemplo fictício, o limiar é fixo e corresponde à mediana do nível socioeconômico da **população inteira**. O grupo tem 20 pessoas, inclusive eu, que estou abaixo do limiar. Meus quatro amigos fazem parte do grupo. Chamemos de `p` a proporção de amigos acima do limiar e de `e` a proporção de pessoas acima do limiar no grupo inteiro.
+
+| Grupo | Acima do limiar entre meus amigos | Acima do limiar no grupo inteiro | 2p | Viés na formação de amizades 1 − p/e |
+| --- | ---: | ---: | ---: | ---: |
+| A | 1/4 | 5/20 | 0,5 | 0 |
+| B | 1/4 | 10/20 | 0,5 | 0,5 |
+
+No grupo B, a proporção entre meus amigos é a metade da proporção no grupo inteiro. Só essa diferença não revela preferências pessoais nem intenção de discriminar. Aqui, `2p` descreve uma única pessoa. Para reproduzir as estimativas regionais do artigo, seria preciso adotar também a mesma população de referência e o mesmo método de agregação.
+
+Comparamos seis casos em [Python](exposure.py) e [SQL](exposure.sql). Se tenho amigos, mas nenhum está acima do limiar, `p = 0`. Se não tenho amigos, o denominador é 0 e `p` fica indefinido. Se `e = 0`, o viés fica indefinido. Usamos `null` para os valores que não é possível calcular.
+
+## Quando dois amigos se parecem, um deles mudou o outro?
+
+Comece por um [estudo observacional de longo prazo](CATALOGUE.md#N01) e veja a [tabela 3 de um estudo que usa a altura como contraexemplo](CATALOGUE.md#N02). O coeficiente da altura atual do amigo passa de 0,18 na coluna 2 para 0,01 na coluna 3, que inclui a altura anterior da própria pessoa. Ao descrever o resultado, indique também de qual coluna ele vem.
+
+[Shalizi e Thomas](CATALOGUE.md#N03) mostram que, quando características não observadas afetam tanto a escolha de amigos quanto o comportamento, a diferença entre os coeficientes de regressão conforme quem indicou quem não basta para medir a influência. [Aral e colegas](CATALOGUE.md#N09) comparam pares de pessoas com características observadas semelhantes e discutem os fatores que esse método ainda deixa de fora. [VanderWeele](CATALOGUE.md#N04) investiga quão forte teria de ser um fator oculto para mudar a conclusão. Avaliar se essa intensidade é plausível exige um julgamento à parte.
+
+Em um **contraexemplo que criamos**, um único convite tem chances iguais de chegar aos dois amigos ou de não chegar a nenhum deles. A pode comparecer no primeiro dia e B, no segundo. Em condições habituais, A comparece se o convite chega e falta se ele não chega.
+
+| Regra que B segue | Pares (A, B) observados em condições habituais | Taxa de presença de B se determinarmos que A falte | Taxa de presença de B se determinarmos que A compareça |
+| --- | --- | ---: | ---: |
+| O convite chegou? | (0,0) ou (1,1), com chances iguais | 50% | 50% |
+| A compareceu? | (0,0) ou (1,1), com chances iguais | 0% | 100% |
+
+As explicações levam a previsões diferentes quando mantemos a entrega do convite como estava e alteramos apenas a presença de A. Comparamos os cálculos sob essas hipóteses em [Python](twins.py) e [JavaScript](twins.mjs). O exemplo trata de uma causa comum. Ele não prova um teorema geral sobre homofilia nem estima um efeito real.
+
+## Dos clássicos aos estudos posteriores
+
+- Compare os laços fracos de [Granovetter](CATALOGUE.md#F02) com o [experimento sobre recomendações de contatos e mudanças de emprego](CATALOGUE.md#N05). O que variou aleatoriamente foram as recomendações de conexão da plataforma. A relação com a mobilidade profissional variou conforme a medida escolhida, o número de conhecidos em comum ou a intensidade das interações.
+- Depois da [revisão sobre homofilia](CATALOGUE.md#R08), observe nos estudos sobre [tabagismo](CATALOGUE.md#N31) e [desempenho escolar](CATALOGUE.md#N33) quando os participantes escolheram os amigos e quando o comportamento mudou. No [modelo de amizade, aconselhamento e preferências de emprego](CATALOGUE.md#N36), os vínculos entre pessoas diferem dos vínculos entre pessoas e empresas.
+- Depois de ler sobre [o papel da 3ª pessoa em Simmel](CATALOGUE.md#F01) e conhecer [três pessoas fictícias](../../examples/02-third-party/README.pt-BR.md), consulte a [seção sobre medidas no estudo de Cornwell](CATALOGUE.md#N42). Se dois conhecidos meus não se conhecem, posso concluir que sou a única pessoa capaz de fazer a ponte entre eles?
+
+## O que conferimos e como repetir as verificações
+
+As perguntas orientaram a seleção das obras. Muitas foram encontradas em bases de saúde e medicina. A seleção não constitui uma revisão sistemática de todos os periódicos e idiomas. Incluir um trabalho não significa concordar com suas conclusões. No [catálogo](CATALOGUE.md), o fim de cada entrada indica o trecho ou registro consultado.
+
+| Marcador | O que conferimos | Obras |
+| --- | --- | ---: |
+| `body` | Conferimos os trechos indicados do texto. | 54 |
+| `tables` | Conferimos tabelas e figuras. | 1 |
+| `abstract` | Limitamos a interpretação ao resumo. | 53 |
+| `record` | Conferimos apenas os dados bibliográficos. Não os usamos como evidência de resultados. | 5 |
+
+[Teoria F](foundations.tsv) · [Relações R](relationships.tsv) · [Contextos C](contexts.tsv) · [Estudos complementares N](inference.tsv) · [Avisos de correção X](notices.tsv). A seleção inclui artigos, livros e capítulos. O arquivo RIS contém 115 registros, incluindo os avisos. Os títulos e os nomes dos autores seguem a grafia das fontes citadas. Os [termos de uso](../../LICENSING.md#pt-br) não concedem direitos sobre materiais de terceiros.
+
+Na pasta raiz do repositório, use Python 3.9 ou superior e Node.js 18 ou superior. O primeiro comando verifica referências duplicadas e os arquivos gerados. Cada um dos dois seguintes calcula um dos exemplos fictícios de forma independente.
+
+```sh
+python references/social-capital/build.py --check
+python references/social-capital/exposure.py
+python references/social-capital/twins.py
+```
+
+Depois de alterar os dados bibliográficos, execute o [gerador](build.py) sem `--check`. A verificação não avalia as conclusões dos artigos nem a disponibilidade atual dos links externos.
+
+O pesquisador definiu o tema e o que seria divulgado. O Codex da OpenAI selecionou as obras, conferiu as evidências, elaborou os exemplos, implementou o código, traduziu os textos e fez as próprias verificações. A revisão independente por Claude e por pesquisadores externos ainda está pendente. [Registro da pesquisa e configuração da IA](../../RESEARCH.md#pt-br)

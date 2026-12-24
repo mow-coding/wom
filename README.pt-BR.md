@@ -4,6 +4,8 @@
 
 **Podemos mudar de linguagem de programação sem alterar o sentido de uma resposta a um questionário?** O primeiro estudo de wom (pronuncia-se “ohm”, 옴 em coreano) começa com quatro pessoas e uma pergunta que uma delas deixou em branco. Você pode conferir o raciocínio aqui mesmo, sem instalar nada.
 
+O [guia sobre capital social e redes](references/social-capital/README.pt-BR.md) reúne 113 obras e duas correções. Também discute como interpretar um campo em branco quando o formulário permite indicar apenas um nome.
+
 ## B e C deram a mesma resposta?
 
 Imagine um clube com quatro integrantes. Perguntamos a cada um deles “A quais dos outros três integrantes você pediu conselhos no mês passado?”. Cada um pode citar quantos nomes quiser. Cada pessoa citada conta uma única vez, mesmo que alguém tenha pedido conselhos a ela todos os dias.
