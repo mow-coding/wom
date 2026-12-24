@@ -19,7 +19,7 @@
 
 ## La misma lista de amigos en dos grupos
 
-La figura 2a del [primer artículo de Chetty y sus colegas](CATALOGUE.md#N37) compara la conectividad económica entre zonas. Para las personas por debajo del umbral, toma la proporción de amigos que lo superan y la multiplica por dos. El [segundo artículo](CATALOGUE.md#N38) distingue a quiénes tenemos oportunidad de conocer en un grupo y con quiénes entablamos amistad.
+La figura 2a del [primer artículo de Chetty y sus colegas](CATALOGUE.md#n37) compara la conectividad económica entre zonas. Para las personas por debajo del umbral, toma la proporción de amigos que lo superan y la multiplica por dos. El [segundo artículo](CATALOGUE.md#n38) distingue a quiénes tenemos oportunidad de conocer en un grupo y con quiénes entablamos amistad.
 
 En este ejemplo ficticio, el umbral es la mediana del nivel socioeconómico de **toda la población**. En el grupo somos 20, incluyéndome a mí, que estoy por debajo del umbral. Mis cuatro amigos pertenecen al grupo. Llamemos `p` a la proporción de mis amigos que superan el umbral y `e` a la proporción de todo el grupo que lo supera.
 
@@ -34,9 +34,9 @@ Comparamos seis casos en [Python](exposure.py) y [SQL](exposure.sql). Si tengo a
 
 ## Si dos amigos se parecen, ¿uno cambió al otro?
 
-Partamos de un [estudio observacional de larga duración](CATALOGUE.md#N01) y examinemos la [tabla 3 de un estudio que utiliza la estatura como contraejemplo](CATALOGUE.md#N02). El coeficiente asociado a la estatura actual del amigo pasa de 0,18 en la columna 2 a 0,01 en la columna 3, que incluye la estatura previa de la propia persona. Al comunicar el resultado hay que indicar también la columna de la tabla.
+Partamos de un [estudio observacional de larga duración](CATALOGUE.md#n01) y examinemos la [tabla 3 de un estudio que utiliza la estatura como contraejemplo](CATALOGUE.md#n02). El coeficiente asociado a la estatura actual del amigo pasa de 0,18 en la columna 2 a 0,01 en la columna 3, que incluye la estatura previa de la propia persona. Al comunicar el resultado hay que indicar también la columna de la tabla.
 
-[Shalizi y Thomas](CATALOGUE.md#N03) muestran que, cuando rasgos no observados influyen tanto en la elección de amigos como en la conducta, las diferencias entre los coeficientes de regresión según quién menciona a quién no bastan para determinar la magnitud de la influencia. [Aral y sus colegas](CATALOGUE.md#N09) emparejan a personas con características observadas similares y analizan qué factores pueden quedar sin controlar. [VanderWeele](CATALOGUE.md#N04) estudia qué intensidad tendría que tener un factor oculto para cambiar la conclusión. Valorar si esa intensidad es plausible requiere otro análisis.
+[Shalizi y Thomas](CATALOGUE.md#n03) muestran que, cuando rasgos no observados influyen tanto en la elección de amigos como en la conducta, las diferencias entre los coeficientes de regresión según quién menciona a quién no bastan para determinar la magnitud de la influencia. [Aral y sus colegas](CATALOGUE.md#n09) emparejan a personas con características observadas similares y analizan qué factores pueden quedar sin controlar. [VanderWeele](CATALOGUE.md#n04) estudia qué intensidad tendría que tener un factor oculto para cambiar la conclusión. Valorar si esa intensidad es plausible requiere otro análisis.
 
 En **nuestro contraejemplo**, dos amigos reciben una invitación conjunta la mitad de las veces. A puede asistir el primer día y B el segundo. En condiciones normales, A asiste si llega la invitación y no asiste si no llega.
 
@@ -49,9 +49,9 @@ Las dos explicaciones dan predicciones distintas cuando cambiamos únicamente la
 
 ## De los clásicos a los estudios posteriores
 
-- Compara los vínculos débiles de [Granovetter](CATALOGUE.md#F02) con el [experimento sobre recomendaciones de contactos y cambios de empleo](CATALOGUE.md#N05). Lo que varió al azar fueron las recomendaciones de la plataforma. La relación con la movilidad laboral también cambió según se midiera el vínculo por el número de contactos en común o por la intensidad de la interacción.
-- Después de la [revisión sobre homofilia](CATALOGUE.md#R08), observa cuándo se eligieron los amigos y cuándo cambió la conducta en los estudios sobre [tabaquismo](CATALOGUE.md#N31) y [rendimiento académico](CATALOGUE.md#N33). El [modelo de amistad, consejo y preferencias de empleo](CATALOGUE.md#N36) distingue los vínculos entre personas de los que unen a personas con empresas.
-- Lee el análisis de [Simmel sobre la tercera persona](CATALOGUE.md#F01), explora [el ejemplo de tres personas ficticias](../../examples/02-third-party/README.es.md) y consulta la [sección sobre medición de Cornwell](CATALOGUE.md#N42). Si dos de mis conocidos no se conocen entre sí, ¿basta eso para concluir que soy su único intermediario?
+- Compara los vínculos débiles de [Granovetter](CATALOGUE.md#f02) con el [experimento sobre recomendaciones de contactos y cambios de empleo](CATALOGUE.md#n05). Lo que varió al azar fueron las recomendaciones de la plataforma. La relación con la movilidad laboral también cambió según se midiera el vínculo por el número de contactos en común o por la intensidad de la interacción.
+- Después de la [revisión sobre homofilia](CATALOGUE.md#r08), observa cuándo se eligieron los amigos y cuándo cambió la conducta en los estudios sobre [tabaquismo](CATALOGUE.md#n31) y [rendimiento académico](CATALOGUE.md#n33). El [modelo de amistad, consejo y preferencias de empleo](CATALOGUE.md#n36) distingue los vínculos entre personas de los que unen a personas con empresas.
+- Lee el análisis de [Simmel sobre la tercera persona](CATALOGUE.md#f01), explora [el ejemplo de tres personas ficticias](../../examples/02-third-party/README.es.md) y consulta la [sección sobre medición de Cornwell](CATALOGUE.md#n42). Si dos de mis conocidos no se conocen entre sí, ¿basta eso para concluir que soy su único intermediario?
 
 ## Alcance de la lectura y cómo repetir las comprobaciones
 

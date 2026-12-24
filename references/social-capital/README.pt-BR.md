@@ -19,7 +19,7 @@
 
 ## A mesma lista de amigos em dois grupos
 
-A figura 2a de [Chetty e colegas, parte I](CATALOGUE.md#N37), compara a conectividade econômica entre regiões. Para as pessoas abaixo do limiar, calcula-se o dobro da proporção de amigos acima dele. A [parte II](CATALOGUE.md#N38) distingue as oportunidades de conhecer pessoas no grupo das amizades que se formam ali.
+A figura 2a de [Chetty e colegas, parte I](CATALOGUE.md#n37), compara a conectividade econômica entre regiões. Para as pessoas abaixo do limiar, calcula-se o dobro da proporção de amigos acima dele. A [parte II](CATALOGUE.md#n38) distingue as oportunidades de conhecer pessoas no grupo das amizades que se formam ali.
 
 Neste exemplo fictício, o limiar é fixo e corresponde à mediana do nível socioeconômico da **população inteira**. O grupo tem 20 pessoas, inclusive eu, que estou abaixo do limiar. Meus quatro amigos fazem parte do grupo. Chamemos de `p` a proporção de amigos acima do limiar e de `e` a proporção de pessoas acima do limiar no grupo inteiro.
 
@@ -34,9 +34,9 @@ Comparamos seis casos em [Python](exposure.py) e [SQL](exposure.sql). Se tenho a
 
 ## Quando dois amigos se parecem, um deles mudou o outro?
 
-Comece por um [estudo observacional de longo prazo](CATALOGUE.md#N01) e veja a [tabela 3 de um estudo que usa a altura como contraexemplo](CATALOGUE.md#N02). O coeficiente da altura atual do amigo passa de 0,18 na coluna 2 para 0,01 na coluna 3, que inclui a altura anterior da própria pessoa. Ao descrever o resultado, indique também de qual coluna ele vem.
+Comece por um [estudo observacional de longo prazo](CATALOGUE.md#n01) e veja a [tabela 3 de um estudo que usa a altura como contraexemplo](CATALOGUE.md#n02). O coeficiente da altura atual do amigo passa de 0,18 na coluna 2 para 0,01 na coluna 3, que inclui a altura anterior da própria pessoa. Ao descrever o resultado, indique também de qual coluna ele vem.
 
-[Shalizi e Thomas](CATALOGUE.md#N03) mostram que, quando características não observadas afetam tanto a escolha de amigos quanto o comportamento, a diferença entre os coeficientes de regressão conforme quem indicou quem não basta para medir a influência. [Aral e colegas](CATALOGUE.md#N09) comparam pares de pessoas com características observadas semelhantes e discutem os fatores que esse método ainda deixa de fora. [VanderWeele](CATALOGUE.md#N04) investiga quão forte teria de ser um fator oculto para mudar a conclusão. Avaliar se essa intensidade é plausível exige um julgamento à parte.
+[Shalizi e Thomas](CATALOGUE.md#n03) mostram que, quando características não observadas afetam tanto a escolha de amigos quanto o comportamento, a diferença entre os coeficientes de regressão conforme quem indicou quem não basta para medir a influência. [Aral e colegas](CATALOGUE.md#n09) comparam pares de pessoas com características observadas semelhantes e discutem os fatores que esse método ainda deixa de fora. [VanderWeele](CATALOGUE.md#n04) investiga quão forte teria de ser um fator oculto para mudar a conclusão. Avaliar se essa intensidade é plausível exige um julgamento à parte.
 
 Em um **contraexemplo que criamos**, um único convite tem chances iguais de chegar aos dois amigos ou de não chegar a nenhum deles. A pode comparecer no primeiro dia e B, no segundo. Em condições habituais, A comparece se o convite chega e falta se ele não chega.
 
@@ -49,9 +49,9 @@ As explicações levam a previsões diferentes quando mantemos a entrega do conv
 
 ## Dos clássicos aos estudos posteriores
 
-- Compare os laços fracos de [Granovetter](CATALOGUE.md#F02) com o [experimento sobre recomendações de contatos e mudanças de emprego](CATALOGUE.md#N05). O que variou aleatoriamente foram as recomendações de conexão da plataforma. A relação com a mobilidade profissional variou conforme a medida escolhida, o número de conhecidos em comum ou a intensidade das interações.
-- Depois da [revisão sobre homofilia](CATALOGUE.md#R08), observe nos estudos sobre [tabagismo](CATALOGUE.md#N31) e [desempenho escolar](CATALOGUE.md#N33) quando os participantes escolheram os amigos e quando o comportamento mudou. No [modelo de amizade, aconselhamento e preferências de emprego](CATALOGUE.md#N36), os vínculos entre pessoas diferem dos vínculos entre pessoas e empresas.
-- Depois de ler sobre [o papel da 3ª pessoa em Simmel](CATALOGUE.md#F01) e conhecer [três pessoas fictícias](../../examples/02-third-party/README.pt-BR.md), consulte a [seção sobre medidas no estudo de Cornwell](CATALOGUE.md#N42). Se dois conhecidos meus não se conhecem, posso concluir que sou a única pessoa capaz de fazer a ponte entre eles?
+- Compare os laços fracos de [Granovetter](CATALOGUE.md#f02) com o [experimento sobre recomendações de contatos e mudanças de emprego](CATALOGUE.md#n05). O que variou aleatoriamente foram as recomendações de conexão da plataforma. A relação com a mobilidade profissional variou conforme a medida escolhida, o número de conhecidos em comum ou a intensidade das interações.
+- Depois da [revisão sobre homofilia](CATALOGUE.md#r08), observe nos estudos sobre [tabagismo](CATALOGUE.md#n31) e [desempenho escolar](CATALOGUE.md#n33) quando os participantes escolheram os amigos e quando o comportamento mudou. No [modelo de amizade, aconselhamento e preferências de emprego](CATALOGUE.md#n36), os vínculos entre pessoas diferem dos vínculos entre pessoas e empresas.
+- Depois de ler sobre [o papel da 3ª pessoa em Simmel](CATALOGUE.md#f01) e conhecer [três pessoas fictícias](../../examples/02-third-party/README.pt-BR.md), consulte a [seção sobre medidas no estudo de Cornwell](CATALOGUE.md#n42). Se dois conhecidos meus não se conhecem, posso concluir que sou a única pessoa capaz de fazer a ponte entre eles?
 
 ## O que conferimos e como repetir as verificações
 

@@ -19,7 +19,7 @@
 
 ## The same four friends in two groups
 
-In [Chetty et al. I](CATALOGUE.md#N37), Fig. 2a, the authors compare places by doubling the share of above-median friends among people below the median. [Part II](CATALOGUE.md#N38) distinguishes opportunities to meet people in a group from patterns of friendship within it.
+In [Chetty et al. I](CATALOGUE.md#n37), Fig. 2a, the authors compare places by doubling the share of above-median friends among people below the median. [Part II](CATALOGUE.md#n38) distinguishes opportunities to meet people in a group from patterns of friendship within it.
 
 In this fictional example, the cutoff is the median socioeconomic status of the **whole population**. I am below it. Each group has 20 members including me. All four of my friends belong to the group. Let `p` be the share of my friends above the cutoff and `e` the share of all group members above it.
 
@@ -34,9 +34,9 @@ In B the share among my friends is half the group share. This gap alone cannot e
 
 ## When friends look alike, did one change the other?
 
-Start with a [longitudinal study](CATALOGUE.md#N01), then look at [Table 3 of a study using height as a plausibility check](CATALOGUE.md#N02). The coefficient on a friend’s current height is 0.18 in column 2 and 0.01 in column 3, which includes the respondent’s previous height. A claim about a coefficient needs a column reference.
+Start with a [longitudinal study](CATALOGUE.md#n01), then look at [Table 3 of a study using height as a plausibility check](CATALOGUE.md#n02). The coefficient on a friend’s current height is 0.18 in column 2 and 0.01 in column 3, which includes the respondent’s previous height. A claim about a coefficient needs a column reference.
 
-[Shalizi and Thomas](CATALOGUE.md#N03) show how an unobserved trait affecting both tie selection and behavior can make directional differences in regression coefficients insufficient to identify influence. [Aral et al.](CATALOGUE.md#N09) match people on observed characteristics and discuss factors that could remain. [VanderWeele](CATALOGUE.md#N04) asks how strong hidden factors would have to be to change an inference. Judging whether such values are plausible takes further evidence.
+[Shalizi and Thomas](CATALOGUE.md#n03) show how an unobserved trait affecting both tie selection and behavior can make directional differences in regression coefficients insufficient to identify influence. [Aral et al.](CATALOGUE.md#n09) match people on observed characteristics and discuss factors that could remain. [VanderWeele](CATALOGUE.md#n04) asks how strong hidden factors would have to be to change an inference. Judging whether such values are plausible takes further evidence.
 
 **Our counterexample** uses a shared invitation that arrives half the time. A can attend on day one and B on day two. Normally A attends exactly when the invitation arrives.
 
@@ -49,9 +49,9 @@ The explanations diverge when we change A’s attendance alone, leaving the invi
 
 ## From a classic to later studies
 
-- Compare [Granovetter on weak ties](CATALOGUE.md#F02) with the [experiment on recommendations and job mobility](CATALOGUE.md#N05). The platform varied connection recommendations at random. The pattern of job mobility depended on whether tie strength was measured by mutual contacts or interaction intensity.
-- After the [review of homophily](CATALOGUE.md#R08), ask when friendships formed and when behavior changed in studies of [smoking](CATALOGUE.md#N31) and [grades](CATALOGUE.md#N33). A [model of friendship, advice and job preferences](CATALOGUE.md#N36) distinguishes person-to-person ties from links between people and firms.
-- Read [Simmel on the third party](CATALOGUE.md#F01) and our [three-person example](../../examples/02-third-party/README.en.md), then turn to [Cornwell’s measures](CATALOGUE.md#N42). If two acquaintances do not know each other, am I necessarily their only intermediary?
+- Compare [Granovetter on weak ties](CATALOGUE.md#f02) with the [experiment on recommendations and job mobility](CATALOGUE.md#n05). The platform varied connection recommendations at random. The pattern of job mobility depended on whether tie strength was measured by mutual contacts or interaction intensity.
+- After the [review of homophily](CATALOGUE.md#r08), ask when friendships formed and when behavior changed in studies of [smoking](CATALOGUE.md#n31) and [grades](CATALOGUE.md#n33). A [model of friendship, advice and job preferences](CATALOGUE.md#n36) distinguishes person-to-person ties from links between people and firms.
+- Read [Simmel on the third party](CATALOGUE.md#f01) and our [three-person example](../../examples/02-third-party/README.en.md), then turn to [Cornwell’s measures](CATALOGUE.md#n42). If two acquaintances do not know each other, am I necessarily their only intermediary?
 
 ## Coverage and checks
 

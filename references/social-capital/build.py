@@ -135,35 +135,35 @@ TOPICS = [
 
 
 def catalogue(rows):
-    nav = " · ".join(f"[{key}](#{key})" for key in SOURCES)
+    nav = " · ".join(f"[{key}](#group-{key.lower()})" for key in SOURCES)
     blocks = ["# wom", LANGUAGES, nav]
     covered = []
     for key, last, caption in TOPICS:
         if key[0] != last[0]:
             raise ValueError(f"mismatched topic range {key} to {last}")
         covered.extend(f"{key[0]}{i:02d}" for i in range(int(key[1:]), int(last[1:]) + 1))
-        blocks.append(f"[{key}–{last}](#{key}) · {caption}")
+        blocks.append(f"[{key}–{last}](#{key.lower()}) · {caption}")
     if covered != [row["id"] for row in rows]:
         raise ValueError("update TOPICS to cover each record once, in order")
     for prefix in SOURCES:
         group = [r for r in rows if r["id"].startswith(prefix)]
-        blocks.extend([f'<a name="{prefix}"></a>', f"## {prefix}",
-                       " · ".join("[{id}](#{id})".format(**r) for r in group)])
+        blocks.extend([f'<a name="group-{prefix.lower()}"></a>', f"## {prefix}",
+                       " · ".join(f"[{r['id']}](#{r['id'].lower()})" for r in group)])
         for row in group:
             key, url = row["id"], row["url"]
             blocks.extend([
-                f'<a name="{key}"></a>',
-                f'### [{key}](#{prefix}) · {md(row["title"])}',
+                f'<a name="{key.lower()}"></a>',
+                f'### [{key}](#group-{prefix.lower()}) · {md(row["title"])}',
                 f'{md(row["authors"])} ({row["year"]}). *{md(row["venue"])}*',
                 f'[{md(url)}](<{url}>) · **{row["level"]}** · {md(row["locator"])}',
             ])
             if key in ("N29", "N30"):
                 other = "N30" if key == "N29" else "N29"
-                blocks.append(f"↳ [{other}](#{other})")
+                blocks.append(f"↳ [{other}](#{other.lower()})")
             if key == "N12":
-                blocks.append("↳ [X01](#X01) · [X02](#X02)")
+                blocks.append("↳ [X01](#x01) · [X02](#x02)")
             if prefix == "X":
-                blocks.append("↳ [N12](#N12)")
+                blocks.append("↳ [N12](#n12)")
         blocks.append(nav)
     return "\n\n".join(blocks) + "\n"
 
