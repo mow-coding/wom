@@ -6,7 +6,7 @@
 
 Cada seção apresenta um argumento da literatura e um contraste com dados sintéticos elaborado para este projeto. Os cálculos examinam as consequências de alterar um pressuposto. Os modelos não foram reestimados com os dados originais.
 
-Na revisão da versão 06, as sete obras foram cotejadas com seus textos. O apêndice on-line de C02 não pôde ser consultado. O Codex revisou a versão 07 de forma independente e depois reexaminou os pontos principais da versão corrigida. As últimas correções passaram apenas por verificações internas. Outros argumentos estão em [Argumentos de 28 obras](../../arguments/README.pt-BR.md).
+Na revisão da versão 06, as sete obras foram cotejadas com seus textos. O apêndice on-line de C02 não pôde ser consultado. O escopo da revisão e os participantes da versão 07 estão no [registro de pesquisa](../../../../../RESEARCH.md#pt-br). Outros argumentos estão em [Argumentos de 28 obras](../../arguments/README.pt-BR.md).
 
 <a name="f15"></a>
 

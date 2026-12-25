@@ -93,7 +93,7 @@ function leading(m) {
     if (columns.some(c => !most(c))) return null;
     const [first, ...others] = columns.map(scaled);
     if (others.every(c => c.every((v, i) => (v > first[i] ? v - first[i] : first[i] - v) < 10n ** 150n)))
-      return first.map(v => Number(v / 10n ** 170n) / 1e30);
+      return first.map(v => Number(`${v}e-200`));
   }
   return null;
 }

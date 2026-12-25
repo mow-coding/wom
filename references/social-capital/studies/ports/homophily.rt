@@ -1,0 +1,51 @@
+// SPDX-License-Identifier: Apache-2.0
+//! R08. Do people have more ties to similar others than the pool of possible contacts gives?
+#![dialect(Rust)]
+
+/// `a` and `b` count possible contacts of the same and the other kind, `x` and `y` the ties.
+/// It compares x / (x + y) with a / (a + b) and never divides, so nothing is rounded.
+/// `short-test` in granovetter/src/Homophily.antt proves that the two comparisons agree.
+/// `None` means that there are no ties, or more ties than contacts.
+pub fn above_baseline(a: u32, b: u32, x: u32, y: u32) -> Option<bool> {
+    if x > a || y > b || (x == 0 && y == 0) {
+        return None;
+    }
+    Some((a as u64) * (y as u64) < (x as u64) * (b as u64))
+}
+
+/// 0 for no answer, 1 for not above and 2 for above.
+fn code(a: u32, b: u32, x: u32, y: u32) -> u8 {
+    match above_baseline(a, b, x, y) {
+        None => 0,
+        Some(false) => 1,
+        Some(true) => 2,
+    }
+}
+
+/// The exit status is 0 if every check holds, or else the number of the first that fails.
+fn main() -> u8 {
+    // The shared cases of R08, in ../core/cases.json.
+    if code(2, 6, 1, 1) != 2 { return 1; }
+    if code(6, 2, 1, 1) != 1 { return 2; }
+    if code(2, 2, 1, 1) != 1 { return 3; }
+    if code(2, 6, 0, 0) != 0 { return 4; }
+    if code(0, 2, 1, 1) != 0 { return 5; }
+    // Shares that differ only in the 20th decimal.
+    if code(4294967295, 4294967294, 4294967294, 4294967293) != 2 { return 6; }
+    if code(4294967294, 4294967295, 4294967293, 4294967294) != 1 { return 7; }
+    // All counts up to 4, against the two shares written out over a common denominator.
+    let mut n: u32 = 0;
+    while n < 625 {
+        let (a, b, x, y) = (n / 125, n / 25 % 5, n / 5 % 5, n % 5);
+        let expected = if x > a || y > b || x + y == 0 {
+            0
+        } else if a * (x + y) < x * (a + b) {
+            2
+        } else {
+            1
+        };
+        if code(a, b, x, y) != expected { return 8; }
+        n += 1;
+    }
+    0
+}

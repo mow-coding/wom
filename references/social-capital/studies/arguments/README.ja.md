@@ -17,6 +17,8 @@
 
 議論ごとの頁、規則、事例名を[items.tsv](items.tsv)に記した。23編では示した版の全体を確認した。F20は再録版、F17は第1章のウェブ版、F12は第1章、C12は著者原稿で確認した。C09は書誌と引用文献だけを確認した。
 
+一つの項目をたどる例としてF17のcを挙げる。[解説](#f17)で著者の区別を読み、`items.tsv`で規則`F17.reciprocity`と事例名を探す。事例と期待値は[classics.json](classics.json)に、規則は[classics.py](classics.py)と[classics.mjs](classics.mjs)にある。助けるときに何を期待したかと、後で誰が助けたかは別々に記録する。期待が記録されていなければ、実際に返礼があっても`unknown`となる。
+
 <a name="f06"></a>
 
 ## [F06](../../CATALOGUE.md#f06) · 一人で、あるいは協力して制裁できるか
@@ -323,7 +325,7 @@ python -B references/social-capital/studies/arguments/test_mutations.py
 | 06 | 実装 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 06 | 検証 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 | 07 | 規則、事例、検査、解説、翻訳、自己検証 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
-| 07 | 独立検証 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | 三度の独立検証 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | 検証結果の反映 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-同じClaudeが前の版を検証し、今回の版を実装した。07版はCodexが独立に検証し、修正後の版についても主要な論点を再確認した。最後の修正は自己検証だけを経ている。
+同じClaudeが前の版を検証し、今回の版を実装した。Codexは07版を三度検証した。一度目は120項目すべて、残りは一部の論点を扱った。三度目の検証後の修正は自己検証だけを経ている。

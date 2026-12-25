@@ -8,6 +8,7 @@ wom is an open research project that compares how programming languages express 
 
 - [Measurement and inference in social networks](references/social-capital/README.en.md)
 - [Arguments and executable counterexamples](references/social-capital/studies/claims/README.en.md)
+- [120 arguments from 28 works](references/social-capital/studies/arguments/README.en.md)
 - [Tie strength, constraint, mobilizable resources and homophily](references/social-capital/studies/core/README.en.md)
 - [Survey nonresponse and explicit non-nomination](examples/01-advice/README.en.md)
 - [Reported attempts to mediate and betweenness centrality](examples/02-third-party/README.en.md)

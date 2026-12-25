@@ -75,8 +75,8 @@ def family(less, more, relation):
 def invest(cost, own, others):
     """F06, S116-S118. A person who compares only private cost and benefit.
 
-    An act that just breaks even is not undertaken. Amounts are compared exactly as they are
-    written in decimals, whatever the unit of money. So .3 equals .2 + .1.
+    An act that just breaks even is not undertaken. Amounts are compared as exact
+    decimals, whatever the unit of money, so .3 equals .2 + .1. domain.written tells the limit.
     """
     require(number(cost, 0) and number(own, 0))
     require(isinstance(others, list) and all(number(x, 0) for x in others))

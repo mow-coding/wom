@@ -4,7 +4,7 @@
 
 [← wom](../README.es.md) · [05](../../review-05.tsv) · [JSON](cases.json) · [Python](rules.py) · [JavaScript](rules.mjs)
 
-Se distinguen las tesis de los trabajos de los ejemplos construidos para examinarlas. Salvo indicación expresa, las cifras son ficticias. En la revisión de la versión 06 se cotejó el texto completo de C15 y C11. C09 queda en suspenso porque no se pudo consultar su texto. Codex revisó la versión 07 de forma independiente y después volvió a examinar los puntos principales de la versión corregida. Las últimas correcciones solo han pasado comprobaciones internas. Otros argumentos figuran en [Argumentos de 28 obras](../../arguments/README.es.md).
+Se distinguen las tesis de los trabajos de los ejemplos construidos para examinarlas. Salvo indicación expresa, las cifras son ficticias. En la revisión de la versión 06 se cotejó el texto completo de C15 y C11. C09 queda en suspenso porque no se pudo consultar su texto. El alcance de la revisión y los participantes de la versión 07 figuran en el [registro de investigación](../../../../../RESEARCH.md#es). Otros argumentos figuran en [Argumentos de 28 obras](../../arguments/README.es.md).
 
 | Fuente y localización | Proposición | Implicación comprobable y límites |
 |---|---|---|

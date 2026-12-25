@@ -17,6 +17,8 @@
 
 항목마다 쪽, 규칙, 사례 이름을 [items.tsv](items.tsv)에 적었다. 원문은 23편에서 표시한 판본 전체를 확인했다. F20은 재수록본, F17은 1장 웹본, F12는 1장, C12는 저자 원고로 확인했다. C09는 서지와 인용 문헌만 확인했다.
 
+한 항목을 따라가는 예는 F17의 c다. [해설](#f17)에서 저자의 구분을 읽고, `items.tsv`에서 규칙 `F17.reciprocity`와 사례 이름을 찾는다. 사례와 기댓값은 [classics.json](classics.json)에, 규칙은 [classics.py](classics.py)와 [classics.mjs](classics.mjs)에 있다. 도울 때 무엇을 기대했는지와 나중에 누가 도왔는지는 따로 기록한다. 기대가 기록되지 않았으면 실제로 답례가 있었어도 `unknown`이다.
+
 <a name="f06"></a>
 
 ## [F06](../../CATALOGUE.md#f06) · 혼자 또는 함께 제재할 수 있는가
@@ -323,7 +325,7 @@ python -B references/social-capital/studies/arguments/test_mutations.py
 | 06 | 구현 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 06 | 검토 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 | 07 | 규칙, 사례, 검사, 해설, 번역, 자체 검사 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
-| 07 | 독립 검토 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | 독립 검토 세 번 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | 검토 반영 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-같은 Claude가 이전 판을 검토하고 이번 판을 구현했다. Codex는 07판을 독립적으로 검토하고, 고친 판의 주요 쟁점을 다시 확인했다. 마지막 수정은 자체 검사만 거쳤다.
+같은 Claude가 이전 판을 검토하고 이번 판을 구현했다. Codex는 07판을 세 번 검토했다. 첫 번째는 120개 항목 전체를, 나머지는 일부 쟁점을 다루었다. 세 번째 검토 뒤의 수정은 자체 검사만 거쳤다.

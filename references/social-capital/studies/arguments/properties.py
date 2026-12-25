@@ -12,7 +12,7 @@ from math import isclose, log
 import random
 from runpy import run_path
 
-from check import HERE, both, python
+from check import HERE, both, javascript, python
 
 ROOT = HERE.parent
 CORE = run_path(str(ROOT / "core/rules.py"))["RULES"]
@@ -376,6 +376,16 @@ def noh(rng):
         for r in ask("C01.project", (chain, 1), (flipped, 1)):
             x = [v for _, v in r["centrality"]]
             says(all(same(a, b) for a, b in zip(x, reversed(x))) and max(x) == 1, "267: a mirrored network, mirrored scores")
+    far = []
+    for first in (30, 1200):
+        # However far from the strong pair, a company that shares workers is not isolated.
+        chain = [[c, f"w{i}-{k}", 1] for i in range(11) for k in range(first if i == 0 else 1)
+                 for c in (f"c{i:02}", f"c{i + 1:02}")]
+        x = [v for _, v in ask("C01.project", (chain, 1))[0]["centrality"]]
+        says(min(x) > 0 and x[1:] == sorted(x[1:], reverse=True), "267: a linked company keeps a positive score")
+        far.append(chain)
+    js = javascript("fields", [["C01.project", [chain, 1]] for chain in far])
+    says(all(v > 0 for r in js for _, v in r["centrality"]), "267: the same in the other language")
 
 
 @work("C02")

@@ -31,7 +31,10 @@ def share(x):
 
 
 def written(x):
-    """The number exactly as it is written in decimals, so that .3 is .2 + .1 in any unit."""
+    """The shortest decimal that stands for this float, as an exact number. So .3 is .2 + .1.
+
+    Digits that a float cannot hold are lost before this, when the input is read.
+    """
     return Fraction(repr(x))
 
 

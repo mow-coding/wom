@@ -17,6 +17,8 @@ Esta pasta vincula a regras e casos 120 argumentos selecionados de 28 obras prin
 
 [items.tsv](items.tsv) traz as páginas, a regra e os casos de cada argumento. Em 23 obras, a edição indicada foi consultada por inteiro. F20 foi consultado em uma reimpressão, F17 em uma cópia na web do capítulo 1, F12 no capítulo 1 e C12 no manuscrito dos autores. De C09 foram consultadas apenas a referência bibliográfica e as obras citadas.
 
+Para acompanhar um item, tome F17 c como exemplo. Leia a distinção nas [notas](#f17) e procure em `items.tsv` a regra `F17.reciprocity` e os nomes dos casos. Os casos e resultados esperados estão em [classics.json](classics.json), e a regra, em [classics.py](classics.py) e [classics.mjs](classics.mjs). O que se esperava ao ajudar e quem ajudou depois são registrados separadamente. Se a expectativa não foi registrada, o resultado é `unknown`, mesmo que a ajuda tenha sido retribuída.
+
 <a name="f06"></a>
 
 ## [F06](../../CATALOGUE.md#f06) · Sancionar sozinho ou em conjunto
@@ -65,7 +67,7 @@ Regras · `F20.network` · `F20.accumulate`
 
 Portes (1998), 5–9, 15–21
 
-A capacidade de obter recursos, as pessoas que os fornecem e os próprios recursos são coisas distintas. `loan` interpreta um empréstimo sem credor possível como omissão na lista. Se a lista foi declarada completa, o registro é contraditório e é rejeitado. `motives` compara quatro fontes com o registro e mantém todas as possíveis quando falta informação. Se houver ao mesmo tempo um prazo de pagamento e uma garantia da comunidade, prevalece a garantia. Essa ordem é uma escolha nossa e não consta do texto. Em `hiring`, o fechamento que ajuda os membros exclui os demais. `claim` descarta definições do capital pelo seu resultado. Cumprir suas quatro condições não demonstra um efeito causal.
+A capacidade de obter recursos, as pessoas que os fornecem e os próprios recursos são coisas distintas. `loan` interpreta um empréstimo sem credor possível como omissão na lista. Se a lista foi declarada completa, o registro é contraditório e é rejeitado. `motives` compara quatro fontes com o registro e mantém todas as possíveis quando falta informação. Se houver ao mesmo tempo um cronograma de reembolso e uma garantia da comunidade, prevalece a garantia. Essa ordem é uma escolha nossa e não consta do texto. Em `hiring`, o fechamento que ajuda os membros exclui os demais. `claim` descarta definições do capital pelo seu resultado. Cumprir suas quatro condições não demonstra um efeito causal.
 
 Regras · `F10.loan` · `F10.motives` · `F10.hiring` · `F10.claim`
 
@@ -95,7 +97,7 @@ Regras · `F12.process`
 
 Putnam (2000), ch. 1
 
-As conexões de uma pessoa também podem afetar vizinhos com poucas conexões. As partes privada e compartilhada de `spillover` são pesos nossos, e a compartilhada pode ser negativa. As duas formas de reciprocidade que o autor distingue estão no que se espera ao ajudar. Esperar que quem foi ajudado retribua é reciprocidade específica. Confiar que alguém ajudará um dia é reciprocidade generalizada. `reciprocity` registra essa expectativa separadamente de quem de fato ajudou depois. Em `membership`, o número de membros cresce e depois cai quando há menos ingressos, mesmo com taxa de saída constante. A curva não permite identificar a causa de uma queda real. A fonte é uma cópia na web do capítulo 1, sem paginação.
+As conexões de uma pessoa também podem afetar vizinhos com poucas conexões. As partes privada e compartilhada de `spillover` são pesos nossos, e a compartilhada pode ser negativa. As duas formas de reciprocidade que o autor distingue estão no que se espera ao ajudar. Esperar que quem foi ajudado retribua é reciprocidade específica. Confiar que alguém ajudará um dia é reciprocidade generalizada. `reciprocity` registra essa expectativa separadamente de quem de fato ajudou depois. Em `membership`, o número de membros cresce e depois cai quando diminui o número de novos membros, mesmo com taxa de saída constante. A curva não permite identificar a causa de uma queda real. A fonte é uma cópia na web do capítulo 1, sem paginação.
 
 Regras · `F17.spillover` · `F17.reciprocity` · `F17.membership`
 
@@ -177,7 +179,7 @@ Regras · `F15.act` · `F15.depend` · `F15.trust` · `F15.sides`
 
 노혜령 · 황용석 (2018), 258–268, 272–278, 287–288
 
-As empresas de investimento e distribuição se conectam por meio dos profissionais de cinema que compartilham. `project` constrói a rede com os filmes de três anos, obtém a centralidade de autovetor e a associa ao público do ano seguinte. `stages` transcreve o modelo 3 das tabelas 6 e 7. Os coeficientes (erros-padrão) da centralidade e de seu quadrado são 2,58 (1,96) e −1,64 (1,11) no primeiro período, e 2,15 (1,22) e −2,54 (1,38) no segundo. Os dois do segundo período estão no nível p < 0,10. Os autores interpretam que estar no centro é vantajoso no início do mercado e que mais tarde uma centralidade excessiva se torna um peso. A curva estimada para o segundo período atinge o ponto de máximo quando a centralidade é de 0,423. Duas empresas o superam, 12 casos quando se conta por empresa e ano. A maior centralidade é 0,861 em todo o período e 0,750 em 2011–2016.
+As empresas de investimento e distribuição se conectam por meio dos profissionais de cinema que compartilham. `project` constrói a rede com os filmes de três anos, obtém a centralidade de autovetor e a associa ao público do ano seguinte. `stages` transcreve o modelo 3 das tabelas 6 e 7. Os coeficientes (erros-padrão) da centralidade e de seu quadrado são 2,58 (1,96) e −1,64 (1,11) no primeiro período, e 2,15 (1,22) e −2,54 (1,38) no segundo. Os dois do segundo período estão no nível p < 0,10. Os autores interpretam que estar no centro é vantajoso no início do mercado e que mais tarde uma centralidade excessiva se torna um peso. A curva estimada para o segundo período atinge o ponto de máximo quando a centralidade é de 0,423. Duas empresas apresentaram centralidade superior a 0,423, num total de 12 observações de empresa por ano. A maior centralidade é 0,861 em todo o período e 0,750 em 2011–2016.
 
 Regras · `C01.project` · `C01.curve` · `C01.stages`
 
@@ -323,7 +325,7 @@ Essas verificações não detectam uma nota cujo sentido tenha sido invertido. O
 | 06 | Implementação | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 06 | Revisão | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 | 07 | Regras, casos, verificações, notas, tradução e verificação interna | Anthropic Claude Code · `claude-opus-5-6` · `high` |
-| 07 | Revisão independente | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | Três revisões independentes | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | Mudanças após a revisão | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-O mesmo Claude revisou a versão anterior e implementou esta. O Codex revisou a versão 07 de forma independente e depois reexaminou os pontos principais da versão corrigida. As últimas correções passaram apenas por verificações internas.
+O mesmo Claude revisou a versão anterior e implementou esta. O Codex revisou a versão 07 três vezes. A primeira revisão abrangeu os 120 itens e as demais, questões específicas. As mudanças posteriores à terceira passaram apenas por verificações internas.

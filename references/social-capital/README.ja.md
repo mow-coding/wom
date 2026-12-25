@@ -12,7 +12,7 @@
 
 [版と検証範囲](studies/review-05.tsv) · [版ごとの検証範囲とAIの担当](studies/claims/README.ja.md#coverage)
 
-目録から選んだ主要文献28件のうち、Claude は05版の19件について原文または異版と照合した。9件は原文との照合が未了で、追加事例11件のうち4件も判断を保留した。06版の検証では27編の原文または異版を確認した。07版では[120の議論](studies/arguments/README.ja.md)を規則と事例に結びつけた。07版はCodexが独立に検証し、修正後の版についても主要な論点を再確認した。最後の修正は自己検証だけを経ている。
+目録から選んだ主要文献28件のうち、Claude は05版の19件について原文または異版と照合した。9件は原文との照合が未了で、追加事例11件のうち4件も判断を保留した。06版の検証では27編の原文または異版を確認した。07版では[120の議論](studies/arguments/README.ja.md)を規則と事例に結びつけた。07版の検証範囲と担当は[研究記録](../../RESEARCH.md#ja)に示した。
 
 実装間の一致と原文の読み取りの正確さを別々に検証する。5編の7項目を2組の判読記録と照合する。両実装に同じ誤りを入れる試験も3件用意した。
 
@@ -33,12 +33,20 @@ python -B references/social-capital/studies/ports/check.py
 
 F02の二つの命題とR08の比較式は、AnTTでも証明した。隣接する強い紐帯をもつ強い紐帯はブリッジになりえず、三つ目の紐帯も強ければ、強い紐帯のまとまりはクリークになる。三つ目が弱いとそうならない四人の反例も示した。証明が示すのは、前提から結論が導かれることだけである。人々が実際にそう振る舞うか、文献を正しく写したかは示さない。
 
-AnTTは、Anthropicが2026年12月に研究用として公開した言語[Rattle](https://github.com/anthropics/rattle)に付属する証明検査器である。コミット`3237c14`をLinuxでビルドして検査した。配布された実行ファイルがなく自分でビルドする必要があるため、任意の検査とした。Rattleで書いたプログラムはまだない。
+AnTTは、Anthropicが2026年12月に研究用として公開した言語[Rattle](https://github.com/anthropics/rattle)に付属する証明検査器である。コミット`3237c14`をLinuxでビルドして検査した。配布された実行ファイルがなく自分でビルドする必要があるため、任意の検査とした。
 
 [Bridge](studies/ports/granovetter/src/Bridge.antt) · [Clique](studies/ports/granovetter/src/Clique.antt) · [Homophily](studies/ports/granovetter/src/Homophily.antt)
 
 ```sh
 python -B references/social-capital/studies/ports/proofs.py path/to/rattle/antt
+```
+
+R08はRattleでも書いた。Rattleのコンパイラ全体はビルドせず、AnTTだけでコンパイルした。この方法は実行ファイルを作るだけで、関数の契約は証明しない。約17分かかり、メモリを4GBほど使う。
+
+[Rattle](studies/ports/homophily.rt)
+
+```sh
+python -B references/social-capital/studies/ports/rattle.py path/to/rattle
 ```
 
 ## 分析単位と根拠

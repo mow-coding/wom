@@ -50,7 +50,7 @@ python -B references/social-capital/studies/claims/check.py
 
 ## Review of revision 06 and implementation of revision 07
 
-The review of revision 06 read the 28 works again. It checked the entire stated edition of 23 and another edition or part of 4. The text of C09 could not be checked. Following the findings of that review, revision 07 connects 120 arguments to [rules and cases](../arguments/README.en.md).
+The review of revision 06 covered 28 works. It checked the entire stated edition of 23 and another edition or part of 4. The text of C09 could not be checked. Following the findings of that review, revision 07 connects 120 arguments to [rules and cases](../arguments/README.en.md).
 
 | Revision | Role | Tool · model · reasoning effort |
 |---|---|---|
@@ -60,4 +60,4 @@ The review of revision 06 read the 28 works again. It checked the entire stated 
 | 07 | Independent review | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | Changes after the review | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-The same Claude reviewed the previous revision and implemented this one. Codex independently reviewed revision 07 and then re-examined the main points in the corrected version. The last corrections have had internal checks only.
+The same Claude reviewed the previous revision and implemented this one. The review scope and contributors of revision 07 are in the [research record](../../../../RESEARCH.md#en).

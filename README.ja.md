@@ -8,6 +8,7 @@ wom（読み方は「オーム」）は、社会科学の文献に示された�
 
 - [社会ネットワークの測定と推論](references/social-capital/README.ja.md)
 - [論文の主張と実行可能な反例](references/social-capital/studies/claims/README.ja.md)
+- [28編から選んだ120の議論](references/social-capital/studies/arguments/README.ja.md)
 - [紐帯の強さ、制約、動員可能な資源、同類性](references/social-capital/studies/core/README.ja.md)
 - [調査の無回答と「該当者なし」という回答](examples/01-advice/README.ja.md)
 - [仲介の試みに関する報告と媒介中心性](examples/02-third-party/README.ja.md)

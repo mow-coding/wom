@@ -4,7 +4,7 @@
 
 [← wom](../README.en.md) · [05](../../review-05.tsv) · [JSON](cases.json) · [Python](rules.py) · [JavaScript](rules.mjs)
 
-The source claims are separate from the constructed tests. Numbers are synthetic unless identified as published. The review of revision 06 checked the full text of C15 and C11. C09 remains on hold because its text could not be checked. Codex independently reviewed revision 07 and then re-examined the main points in the corrected version. The last corrections have had internal checks only. Further arguments are in [Arguments of 28 works](../../arguments/README.en.md).
+The source claims are separate from the constructed tests. Numbers are synthetic unless identified as published. The review of revision 06 checked the full text of C15 and C11. C09 remains on hold because its text could not be checked. The review scope and contributors of revision 07 are in the [research record](../../../../../RESEARCH.md#en). Further arguments are in [Arguments of 28 works](../../arguments/README.en.md).
 
 | Source and location | Claim | Testable implication and limit |
 |---|---|---|

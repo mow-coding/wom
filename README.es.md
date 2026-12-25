@@ -8,6 +8,7 @@ wom es un proyecto abierto de investigación que compara la expresión de argume
 
 - [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
 - [Argumentos y contraejemplos ejecutables](references/social-capital/studies/claims/README.es.md)
+- [120 argumentos de 28 obras](references/social-capital/studies/arguments/README.es.md)
 - [Fuerza de los vínculos, restricción, recursos movilizables y homofilia](references/social-capital/studies/core/README.es.md)
 - [Falta de respuesta y declaración explícita de que no se nominó a nadie](examples/01-advice/README.es.md)
 - [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md)

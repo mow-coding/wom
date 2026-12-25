@@ -12,7 +12,7 @@ Esta coleção examina em que condições os laços observados podem indicar rec
 
 [Edições e escopo da revisão](studies/review-05.tsv) · [Escopo da revisão e participação da IA](studies/claims/README.pt-BR.md#coverage)
 
-Das 28 obras principais do catálogo, 19 foram cotejadas pelo Claude com os textos originais ou outras edições na versão 05. Em 9 casos o cotejo está pendente. Também foi adiada a avaliação de 4 dos 11 exemplos adicionais. Na revisão da versão 06, foram consultados o texto ou outra edição de 27 obras. A versão 07 vincula [120 argumentos](studies/arguments/README.pt-BR.md) a regras e casos. O Codex revisou a versão 07 de forma independente e depois reexaminou os pontos principais da versão corrigida. As últimas correções passaram apenas por verificações internas.
+Das 28 obras principais do catálogo, 19 foram cotejadas pelo Claude com os textos originais ou outras edições na versão 05. Em 9 casos o cotejo está pendente. Também foi adiada a avaliação de 4 dos 11 exemplos adicionais. Na revisão da versão 06, foram consultados o texto ou outra edição de 27 obras. A versão 07 vincula [120 argumentos](studies/arguments/README.pt-BR.md) a regras e casos. O escopo da revisão e os participantes da versão 07 estão no [registro de pesquisa](../../RESEARCH.md#pt-br).
 
 A concordância entre implementações e a fidelidade da transcrição são verificadas separadamente. Comparam-se 7 campos de 5 obras com dois registros de leitura. Em 3 testes, introduz-se o mesmo erro nas duas implementações.
 
@@ -33,12 +33,20 @@ python -B references/social-capital/studies/ports/check.py
 
 Dois enunciados de F02 e a comparação de R08 também foram demonstrados em AnTT. Um laço forte vizinho de outro laço forte não pode ser uma ponte, e, se o terceiro laço também é forte, os grupos de laços fortes são cliques. Uma rede de quatro pessoas mostra que isso pode não ocorrer quando o terceiro é fraco. Uma demonstração mostra apenas que a conclusão decorre das premissas. Não mostra que as pessoas agem assim nem que as obras foram lidas corretamente.
 
-AnTT é o verificador de demonstrações que acompanha o [Rattle](https://github.com/anthropics/rattle), uma linguagem que a Anthropic publicou para pesquisa em dezembro de 2026. As demonstrações foram verificadas com o commit `3237c14`, compilado no Linux. Não há executáveis publicados e é preciso compilá-lo, por isso esta verificação é opcional. Ainda não há nenhum programa escrito em Rattle.
+AnTT é o verificador de demonstrações que acompanha o [Rattle](https://github.com/anthropics/rattle), uma linguagem que a Anthropic publicou para pesquisa em dezembro de 2026. As demonstrações foram verificadas com o commit `3237c14`, compilado no Linux. Não há executáveis publicados e é preciso compilá-lo, por isso esta verificação é opcional.
 
 [Bridge](studies/ports/granovetter/src/Bridge.antt) · [Clique](studies/ports/granovetter/src/Clique.antt) · [Homophily](studies/ports/granovetter/src/Homophily.antt)
 
 ```sh
 python -B references/social-capital/studies/ports/proofs.py path/to/rattle/antt
+```
+
+R08 também está escrito em Rattle. Foi compilado apenas com o AnTT, sem construir o compilador completo do Rattle. Isso gera um executável, mas não demonstra nenhum contrato da função. Leva cerca de 17 minutos e usa cerca de 4 GB de memória.
+
+[Rattle](studies/ports/homophily.rt)
+
+```sh
+python -B references/social-capital/studies/ports/rattle.py path/to/rattle
 ```
 
 ## Unidades de análise e evidências

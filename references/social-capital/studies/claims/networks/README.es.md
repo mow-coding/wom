@@ -6,7 +6,7 @@
 
 Cada sección presenta un argumento de la bibliografía y un contraste con datos sintéticos diseñado para este proyecto. Se examinan las consecuencias de modificar un supuesto. No se han vuelto a estimar los modelos con los datos originales.
 
-En la revisión de la versión 06 se cotejaron las siete obras con sus textos. No se pudo consultar el apéndice en línea de C02. Codex revisó la versión 07 de forma independiente y después volvió a examinar los puntos principales de la versión corregida. Las últimas correcciones solo han pasado comprobaciones internas. Otros argumentos figuran en [Argumentos de 28 obras](../../arguments/README.es.md).
+En la revisión de la versión 06 se cotejaron las siete obras con sus textos. No se pudo consultar el apéndice en línea de C02. El alcance de la revisión y los participantes de la versión 07 figuran en el [registro de investigación](../../../../../RESEARCH.md#es). Otros argumentos figuran en [Argumentos de 28 obras](../../arguments/README.es.md).
 
 <a name="f15"></a>
 

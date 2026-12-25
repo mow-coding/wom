@@ -50,7 +50,7 @@ python -B references/social-capital/studies/claims/check.py
 
 ## 06版の検証と07版の実装
 
-06版の検証では28編を読み直した。23編は示した版の全体、4編は異版または一部を確認し、C09は原文を確認できなかった。この検証の指摘に従い、07版では120の議論を[規則と事例](../arguments/README.ja.md)に結びつけた。
+06版の検証では28編を対象とした。23編は示した版の全体、4編は異版または一部を確認し、C09は原文を確認できなかった。この検証の指摘に従い、07版では120の議論を[規則と事例](../arguments/README.ja.md)に結びつけた。
 
 | 版 | 担当 | ツール · モデル · 推論水準 |
 |---|---|---|
@@ -60,4 +60,4 @@ python -B references/social-capital/studies/claims/check.py
 | 07 | 独立検証 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | 検証結果の反映 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-同じClaudeが前の版を検証し、今回の版を実装した。07版はCodexが独立に検証し、修正後の版についても主要な論点を再確認した。最後の修正は自己検証だけを経ている。
+同じClaudeが前の版を検証し、今回の版を実装した。07版の検証範囲と担当は[研究記録](../../../../RESEARCH.md#ja)に示した。

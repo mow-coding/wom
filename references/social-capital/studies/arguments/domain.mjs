@@ -10,7 +10,8 @@ export const number = (x, low = -1e9, high = 1e9) => Number.isFinite(x) && x >= 
 export const bit = x => x === 0 || x === 1;
 export const whole = (x, high = 1e6) => Number.isInteger(x) && x >= 0 && x <= high;
 export const share = x => number(x, 0, 1);
-// The number exactly as it is written in decimals, in units of 1e-350.
+// The shortest decimal that stands for this float, as an exact number in units of 1e-350. Digits that
+// a float cannot hold are lost before this, when the input is read.
 export function written(x) {
   const [digits, power = "0"] = String(x).split("e"), [whole, part = ""] = digits.split(".");
   return BigInt(whole + part) * 10n ** BigInt(350 + Number(power) - part.length);

@@ -12,7 +12,7 @@
 
 [판본과 검토 범위](studies/review-05.tsv) · [판본별 검토와 AI 기여](studies/claims/README.md#coverage)
 
-광범위한 문헌 목록과 별도로 핵심 28건을 선정했다. Claude는 05판의 19건에서 원문 또는 다른 판본과 대조했다. 9건은 원문 대조 전이며 추가 사례 11건 중 4건도 판정을 보류했다. 06판 검토에서는 27편의 원문 또는 다른 판본을 확인했다. 07판에서는 [논증 120개](studies/arguments/README.md)를 규칙과 사례에 연결했다. Codex는 07판을 독립적으로 검토하고, 고친 판의 주요 쟁점을 다시 확인했다. 마지막 수정은 자체 검사만 거쳤다.
+광범위한 문헌 목록과 별도로 핵심 28건을 선정했다. Claude는 05판의 19건에서 원문 또는 다른 판본과 대조했다. 9건은 원문 대조 전이며 추가 사례 11건 중 4건도 판정을 보류했다. 06판 검토에서는 27편의 원문 또는 다른 판본을 확인했다. 07판에서는 [논증 120개](studies/arguments/README.md)를 규칙과 사례에 연결했다. 07판의 검토 범위와 담당은 [연구 기록](../../RESEARCH.md#ko)에 있다.
 
 검산은 두 구현이 내놓은 값의 일치와 문헌 판독의 정확성을 구분한다. 5편에서 두 작업의 판독 기록이 있는 7개 항목을 별도 대조한다. 두 구현에 같은 오류를 넣는 시험 3건도 함께 제공한다.
 
@@ -33,12 +33,20 @@ python -B references/social-capital/studies/ports/check.py
 
 F02의 두 명제와 R08의 비교식은 AnTT로도 증명했다. 이웃한 강한 유대가 있는 강한 유대는 다리가 될 수 없고, 셋째 유대까지 강하면 강한 유대의 묶음은 파벌이 된다. 셋째 유대가 약하면 그렇지 않은 네 사람의 반례도 있다. 증명은 전제에서 결론이 따라 나온다는 것만 보인다. 사람들이 실제로 그렇게 하는지, 문헌을 바르게 옮겼는지는 보이지 않는다.
 
-AnTT는 Anthropic이 2026년 12월 연구용으로 공개한 언어 [Rattle](https://github.com/anthropics/rattle)에 딸린 증명 검사기다. 커밋 `3237c14`를 Linux에서 빌드해 검사했다. 배포된 실행 파일이 없어 직접 빌드해야 하므로 선택 검사로 둔다. Rattle로 쓴 프로그램은 아직 없다.
+AnTT는 Anthropic이 2026년 12월 연구용으로 공개한 언어 [Rattle](https://github.com/anthropics/rattle)에 딸린 증명 검사기다. 커밋 `3237c14`를 Linux에서 빌드해 검사했다. 배포된 실행 파일이 없어 직접 빌드해야 하므로 선택 검사로 둔다.
 
 [Bridge](studies/ports/granovetter/src/Bridge.antt) · [Clique](studies/ports/granovetter/src/Clique.antt) · [Homophily](studies/ports/granovetter/src/Homophily.antt)
 
 ```sh
 python -B references/social-capital/studies/ports/proofs.py path/to/rattle/antt
+```
+
+R08은 Rattle로도 썼다. Rattle 컴파일러 전체를 만들지 않고 AnTT만으로 컴파일했다. 이 방법은 실행 파일만 만들며 함수의 계약을 증명하지 않는다. 약 17분이 걸리고 메모리를 4GB쯤 쓴다.
+
+[Rattle](studies/ports/homophily.rt)
+
+```sh
+python -B references/social-capital/studies/ports/rattle.py path/to/rattle
 ```
 
 ## 분석 단위와 근거

@@ -75,14 +75,14 @@ C10	bonding error	0.035	2006 journal, public full text	Table 5 model 2C	both	cod
 C10	bridging error	0.039	2006 journal, public full text	Table 5 model 2C	both	code
 C10	bonding by Black	0.296	2006 journal, public full text	Table 5 model 6	both	code
 C10	bonding, white respondents	-0.196	2006 journal, public full text	Table 5 model 6	both	code
-C10	bridging, white respondents	-0.070	2006 journal, public full text	Table 5 model 6	implementer	code
-C10	bonding by Asian	-0.190	2006 journal, public full text	Table 5 model 6	implementer	code
-C10	bonding by Native	-0.020	2006 journal, public full text	Table 5 model 6	implementer	code
-C10	bonding by Other	0.248	2006 journal, public full text	Table 5 model 6	implementer	code
-C10	bridging by Black	0.153	2006 journal, public full text	Table 5 model 6	implementer	code
-C10	bridging by Asian	-0.179	2006 journal, public full text	Table 5 model 6	implementer	code
-C10	bridging by Native	-0.044	2006 journal, public full text	Table 5 model 6	implementer	code
-C10	bridging by Other	-0.035	2006 journal, public full text	Table 5 model 6	implementer	code
+C10	bridging, white respondents	-0.070	2006 journal, public full text	Table 5 model 6	both	code
+C10	bonding by Asian	-0.190	2006 journal, public full text	Table 5 model 6	both	code
+C10	bonding by Native	-0.020	2006 journal, public full text	Table 5 model 6	both	code
+C10	bonding by Other	0.248	2006 journal, public full text	Table 5 model 6	both	code
+C10	bridging by Black	0.153	2006 journal, public full text	Table 5 model 6	both	code
+C10	bridging by Asian	-0.179	2006 journal, public full text	Table 5 model 6	both	code
+C10	bridging by Native	-0.044	2006 journal, public full text	Table 5 model 6	both	code
+C10	bridging by Other	-0.035	2006 journal, public full text	Table 5 model 6	both	code
 C12	spouse reduction	67	2008 journal and author manuscript	Figure 4	both	code
 C12	friend named by ego, smoking now	0.51	2008 online supplement	18 Table S8	reviewer	record
 C12	friend named by ego, smoking now, error	0.19	2008 online supplement	18 Table S8	reviewer	record

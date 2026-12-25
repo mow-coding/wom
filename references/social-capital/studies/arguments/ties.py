@@ -184,7 +184,7 @@ def supply(kinds):
     """R05, 580. Supporters of each kind are the number of ties times the share who help.
 
     50 ties of which .58 help equal 29 of which all do. Both are then named as largest.
-    Shares and amounts are compared exactly as they are written in decimals.
+    The two rankings compare exact decimals. supply and total are ordinary floats.
     """
     table(kinds, 3, key=True)
     require(kinds and all(whole(n) and share(p) for _, n, p in kinds))

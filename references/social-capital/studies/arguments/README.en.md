@@ -17,6 +17,8 @@ This folder connects 120 arguments selected from 28 core works to rules and case
 
 [items.tsv](items.tsv) gives pages, rule and case names for each argument. For 23 works the entire stated edition was checked. F20 was checked in a reprint, F17 in a web copy of chapter 1, F12 in chapter 1 and C12 in the author manuscript. For C09 only the bibliographic record and cited works were checked.
 
+To follow one entry, take F17 c. Read the distinction in the [notes](#f17), then find the rule `F17.reciprocity` and the case names in `items.tsv`. Cases and expected results are in [classics.json](classics.json), and the rule is in [classics.py](classics.py) and [classics.mjs](classics.mjs). What was expected when helping and who helped later are recorded separately. If the expectation was not recorded, the answer is `unknown` even when help was returned.
+
 <a name="f06"></a>
 
 ## [F06](../../CATALOGUE.md#f06) · Sanctioning alone or together
@@ -177,7 +179,7 @@ Rules · `F15.act` · `F15.depend` · `F15.trust` · `F15.sides`
 
 노혜령 · 황용석 (2018), 258–268, 272–278, 287–288
 
-Investment and distribution companies are connected through the film workers they share. `project` builds a network from three years of films, derives eigenvector centrality and pairs it with admissions in the following year. `stages` transcribes model 3 of Tables 6 and 7. The coefficients (standard errors) of centrality and its square are 2.58 (1.96) and −1.64 (1.11) in the earlier period and 2.15 (1.22) and −2.54 (1.38) in the later one. Both later coefficients are at the level p < 0.10. The authors read this as an advantage of central companies early in the market and a burden of excessive centrality later. The later coefficients put the peak at 0.423. Two companies lie above it, or 12 company years. The highest centrality is 0.861 over all years and 0.750 in 2011–2016.
+Investment and distribution companies are connected through the film workers they share. `project` builds a network from three years of films, derives eigenvector centrality and pairs it with admissions in the following year. `stages` transcribes model 3 of Tables 6 and 7. The coefficients (standard errors) of centrality and its square are 2.58 (1.96) and −1.64 (1.11) in the earlier period and 2.15 (1.22) and −2.54 (1.38) in the later one. Both later coefficients are at the level p < 0.10. The authors read this as an advantage of central companies early in the market and a burden of excessive centrality later. The later coefficients put the peak at 0.423. Two companies had a centrality above 0.423, in 12 company years. The highest centrality is 0.861 over all years and 0.750 in 2011–2016.
 
 Rules · `C01.project` · `C01.curve` · `C01.stages`
 
@@ -323,7 +325,7 @@ These checks cannot notice a note whose meaning has been reversed. The same impl
 | 06 | Implementation | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 06 | Review | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 | 07 | Rules, cases, checks, notes, translation and self-checks | Anthropic Claude Code · `claude-opus-5-6` · `high` |
-| 07 | Independent review | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | Three independent reviews | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | Changes after the review | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-The same Claude reviewed the previous revision and implemented this one. Codex independently reviewed revision 07 and then re-examined the main points in the corrected version. The last corrections have had internal checks only.
+The same Claude reviewed the previous revision and implemented this one. Codex reviewed revision 07 three times. The first review covered all 120 entries and the others selected points. Changes made after the third have had internal checks only.

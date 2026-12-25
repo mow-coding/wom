@@ -17,6 +17,8 @@ Esta carpeta vincula con reglas y casos 120 argumentos seleccionados de 28 obras
 
 [items.tsv](items.tsv) recoge las páginas, la regla y los casos de cada argumento. En 23 obras se consultó completa la edición indicada. F20 se consultó en una reimpresión, F17 en una copia web del capítulo 1, F12 en el capítulo 1 y C12 en el manuscrito de los autores. De C09 solo se consultaron la referencia bibliográfica y las obras citadas.
 
+Para seguir una entrada, sirve de ejemplo F17 c. Se lee la distinción en las [notas](#f17) y se buscan en `items.tsv` la regla `F17.reciprocity` y los nombres de los casos. Los casos y resultados esperados están en [classics.json](classics.json), y la regla, en [classics.py](classics.py) y [classics.mjs](classics.mjs). Lo que se esperaba al ayudar y quién ayudó más tarde se registran por separado. Si no se registró la expectativa, el resultado es `unknown` aunque la ayuda se haya devuelto.
+
 <a name="f06"></a>
 
 ## [F06](../../CATALOGUE.md#f06) · Sancionar a solas o en conjunto
@@ -95,7 +97,7 @@ Reglas · `F12.process`
 
 Putnam (2000), ch. 1
 
-Las conexiones de una persona también pueden afectar a vecinos con pocas conexiones. Las partes privada y compartida de `spillover` son ponderaciones nuestras, y la compartida puede ser negativa. Las dos formas de reciprocidad que distingue el autor residen en lo que se espera al ayudar. Esperar que devuelva la ayuda quien la recibió es reciprocidad específica. Confiar en que alguien ayudará algún día es reciprocidad generalizada. `reciprocity` registra esa expectativa aparte de quién ayudó después de hecho. En `membership`, el número de miembros crece y después cae cuando se incorporan menos miembros nuevos, aunque la tasa de abandono sea constante. La curva no permite identificar la causa de un descenso real. La fuente es una copia web del capítulo 1 sin paginación.
+Las conexiones de una persona también pueden afectar a vecinos con pocas conexiones. Las partes privada y compartida de `spillover` son ponderaciones nuestras, y la compartida puede ser negativa. Las dos formas de reciprocidad que distingue el autor residen en lo que se espera al ayudar. Esperar que devuelva la ayuda quien la recibió es reciprocidad específica. Confiar en que alguien ayudará algún día es reciprocidad generalizada. `reciprocity` registra esa expectativa por separado de quién ayudó realmente más tarde. En `membership`, el número de miembros crece y después cae cuando se incorporan menos miembros nuevos, aunque la tasa de abandono sea constante. La curva no permite identificar la causa de un descenso real. La fuente es una copia web del capítulo 1 sin paginación.
 
 Reglas · `F17.spillover` · `F17.reciprocity` · `F17.membership`
 
@@ -177,7 +179,7 @@ Reglas · `F15.act` · `F15.depend` · `F15.trust` · `F15.sides`
 
 노혜령 · 황용석 (2018), 258–268, 272–278, 287–288
 
-Las empresas de inversión y distribución se conectan a través de los profesionales de cine que comparten. `project` construye la red con las películas de tres años, obtiene la centralidad de vector propio y la empareja con los espectadores del año siguiente. `stages` transcribe el modelo 3 de las tablas 6 y 7. Los coeficientes (errores estándar) de la centralidad y de su cuadrado son 2,58 (1,96) y −1,64 (1,11) en el primer período, y 2,15 (1,22) y −2,54 (1,38) en el segundo. Los dos del segundo período están en el nivel p < 0,10. Los autores interpretan que ocupar el centro es ventajoso al inicio del mercado y que más tarde una centralidad excesiva se vuelve una carga. La curva estimada para el segundo período alcanza su máximo cuando la centralidad es de 0,423. Dos empresas lo superan, 12 casos si se cuentan por empresa y año. La centralidad más alta es 0,861 en todo el período y 0,750 en 2011–2016.
+Las empresas de inversión y distribución se conectan a través de los profesionales de cine que comparten. `project` construye la red con las películas de tres años, obtiene la centralidad de vector propio y la empareja con los espectadores del año siguiente. `stages` transcribe el modelo 3 de las tablas 6 y 7. Los coeficientes (errores estándar) de la centralidad y de su cuadrado son 2,58 (1,96) y −1,64 (1,11) en el primer período, y 2,15 (1,22) y −2,54 (1,38) en el segundo. Los dos del segundo período están en el nivel p < 0,10. Los autores interpretan que ocupar el centro es ventajoso al inicio del mercado y que más tarde una centralidad excesiva se vuelve una carga. La curva estimada para el segundo período alcanza su máximo cuando la centralidad es de 0,423. Dos empresas registraron una centralidad superior a 0,423, con 12 observaciones de empresa y año en total. La centralidad más alta es 0,861 en todo el período y 0,750 en 2011–2016.
 
 Reglas · `C01.project` · `C01.curve` · `C01.stages`
 
@@ -323,7 +325,7 @@ Estas comprobaciones no detectan una nota cuyo sentido se haya invertido. El mis
 | 06 | Implementación | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 06 | Revisión | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 | 07 | Reglas, casos, comprobaciones, notas, traducción y comprobación interna | Anthropic Claude Code · `claude-opus-5-6` · `high` |
-| 07 | Revisión independiente | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | Tres revisiones independientes | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | Cambios tras la revisión | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-El mismo Claude revisó la versión anterior e implementó esta. Codex revisó la versión 07 de forma independiente y después volvió a examinar los puntos principales de la versión corregida. Las últimas correcciones solo han pasado comprobaciones internas.
+El mismo Claude revisó la versión anterior e implementó esta. Codex revisó la versión 07 tres veces. La primera revisión abarcó las 120 entradas y las demás, cuestiones concretas. Los cambios posteriores a la tercera solo han pasado comprobaciones internas.

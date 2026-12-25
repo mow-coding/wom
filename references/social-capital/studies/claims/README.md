@@ -50,7 +50,7 @@ python -B references/social-capital/studies/claims/check.py
 
 ## 06판 검토와 07판 구현
 
-06판 검토에서 28편을 다시 읽었다. 23편은 표시한 판본 전체를, 4편은 다른 판본이나 일부를 확인했고, C09는 원문을 확인하지 못했다. 이 검토에서 나온 지적에 따라 07판은 논증 120개를 [규칙과 사례](../arguments/README.md)에 연결했다.
+06판은 28편을 검토 대상으로 삼았다. 23편은 표시한 판본 전체를, 4편은 다른 판본이나 일부를 확인했고, C09는 원문을 확인하지 못했다. 이 검토에서 나온 지적에 따라 07판은 논증 120개를 [규칙과 사례](../arguments/README.md)에 연결했다.
 
 | 판 | 담당 | 도구 · 모델 · 추론 수준 |
 |---|---|---|
@@ -60,4 +60,4 @@ python -B references/social-capital/studies/claims/check.py
 | 07 | 독립 검토 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | 검토 반영 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-같은 Claude가 이전 판을 검토하고 이번 판을 구현했다. Codex는 07판을 독립적으로 검토하고, 고친 판의 주요 쟁점을 다시 확인했다. 마지막 수정은 자체 검사만 거쳤다.
+같은 Claude가 이전 판을 검토하고 이번 판을 구현했다. 07판의 검토 범위와 담당은 [연구 기록](../../../../RESEARCH.md#ko)에 있다.

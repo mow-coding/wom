@@ -6,7 +6,7 @@
 
 Each entry pairs a reported argument with a synthetic contrast designed for this project. The calculations isolate the implications of changing an assumption. They do not refit the published models.
 
-The review of revision 06 compared all seven works with their texts. The online appendix of C02 could not be checked. Codex independently reviewed revision 07 and then re-examined the main points in the corrected version. The last corrections have had internal checks only. Further arguments are in [Arguments of 28 works](../../arguments/README.en.md).
+The review of revision 06 compared all seven works with their texts. The online appendix of C02 could not be checked. The review scope and contributors of revision 07 are in the [research record](../../../../../RESEARCH.md#en). Further arguments are in [Arguments of 28 works](../../arguments/README.en.md).
 
 <a name="f15"></a>
 

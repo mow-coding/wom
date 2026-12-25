@@ -8,6 +8,7 @@
 
 - [사회연결망의 측정과 추론](references/social-capital/README.md)
 - [논문의 주장과 실행 가능한 반례](references/social-capital/studies/claims/README.md)
+- [28편에서 고른 논증 120개](references/social-capital/studies/arguments/README.md)
 - [유대의 강도, 제약, 동원 가능한 자원, 동류성](references/social-capital/studies/core/README.md)
 - [설문 무응답과 명시적 비지명](examples/01-advice/README.md)
 - [제3자의 조정 시도와 매개중심성](examples/02-third-party/README.md)

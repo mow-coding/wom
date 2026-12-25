@@ -50,7 +50,7 @@ Foram cotejadas com os textos 19 das 28 obras principais. Restam 9 pendentes. Os
 
 ## Revisão da versão 06 e implementação da 07
 
-Na revisão da versão 06, as 28 obras foram relidas. De 23 foi consultada por inteiro a edição indicada e de 4, outra edição ou uma parte. O texto de C09 não pôde ser consultado. A partir das observações dessa revisão, a versão 07 vincula 120 argumentos a [regras e casos](../arguments/README.pt-BR.md).
+A revisão da versão 06 abrangeu 28 obras. De 23 foi consultada por inteiro a edição indicada e de 4, outra edição ou uma parte. O texto de C09 não pôde ser consultado. A partir das observações dessa revisão, a versão 07 vincula 120 argumentos a [regras e casos](../arguments/README.pt-BR.md).
 
 | Versão | Função | Ferramenta · modelo · nível de raciocínio |
 |---|---|---|
@@ -60,4 +60,4 @@ Na revisão da versão 06, as 28 obras foram relidas. De 23 foi consultada por i
 | 07 | Revisão independente | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | Mudanças após a revisão | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-O mesmo Claude revisou a versão anterior e implementou esta. O Codex revisou a versão 07 de forma independente e depois reexaminou os pontos principais da versão corrigida. As últimas correções passaram apenas por verificações internas.
+O mesmo Claude revisou a versão anterior e implementou esta. O escopo da revisão e os participantes da versão 07 estão no [registro de pesquisa](../../../../RESEARCH.md#pt-br).
