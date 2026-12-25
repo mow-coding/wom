@@ -22,7 +22,7 @@ C06	networks	destinations	country pair	student volume versus number of origins	m
 C07	networks	moves	migration record	boundary and gross versus net flows	observed filings only
 C09	health	nonmembers	population subgroup	bounds from aggregate margins	no subgroup point estimate
 C23	health	efficacy	neighbourhood and occasion	collective expectations versus actual response	no occasion is distinct from non-intervention
-C10	health	groups	group participation	weighting and classification threshold	one component only
+C10	health	groups	group participation	weighting and classification threshold	one component only, and each index apart
 C12	health	cessation	social dyad	shared conditions versus influence	observational equivalence in two constructed worlds
 C16	health	ageing	person and wave	changing membership versus within-person change	constructed panel
 C15	health	roles	contact role by wave	role thresholds and diversity	illustrative trajectory

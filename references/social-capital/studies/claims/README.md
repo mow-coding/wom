@@ -31,7 +31,7 @@ python -B references/social-capital/studies/claims/check.py
 
 ## 05판의 원문 대조 범위
 
-핵심 28건 중 19건에서 원문과 대조했다. 9건은 대조 전이다. 아래 수준은 검토자가 확인한 범위를 나타낸다. 06판의 새 구현은 작성 도구의 자체 검사까지 마쳤다. 사람 연구자나 별도 AI가 새 구현을 검증한 것은 아니다.
+핵심 28건 중 19건에서 원문과 대조했다. 9건은 대조 전이다. 아래 수준은 검토자가 확인한 범위를 나타낸다. 표는 05판 검토 당시의 상태다.
 
 **A / B / C / D / E / F** · 해당 판본 전체 / 관련 부분 / 다른 판본 또는 제한된 부분 / 초록 / 서지·재인용 / 미확인
 
@@ -47,3 +47,17 @@ python -B references/social-capital/studies/claims/check.py
 **D–F · +11** · R23 R24 R31/X03 R15 R32 F04 R28 R30
 
 [06 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#ko) · [검토 기록](../review-05.tsv)
+
+## 06판 검토와 07판 구현
+
+06판 검토에서 28편을 다시 읽었다. 23편은 표시한 판본 전체를, 4편은 다른 판본이나 일부를 확인했고, C09는 원문을 확인하지 못했다. 이 검토에서 나온 지적에 따라 07판은 논증 120개를 [규칙과 사례](../arguments/README.md)에 연결했다.
+
+| 판 | 담당 | 도구 · 모델 · 추론 수준 |
+|---|---|---|
+| 06 | 구현 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 06 | 검토 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | 규칙, 사례, 검사, 해설, 번역, 자체 검사 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | 독립 검토 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | 검토 반영 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+
+같은 Claude가 이전 판을 검토하고 이번 판을 구현했다. Codex는 07판을 독립적으로 검토하고, 고친 판의 주요 쟁점을 다시 확인했다. 마지막 수정은 자체 검사만 거쳤다.

@@ -6,7 +6,7 @@
 
 Each entry pairs a reported argument with a synthetic contrast designed for this project. The calculations isolate the implications of changing an assumption. They do not refit the published models.
 
-The [independent review of revision 05](../../review-05.tsv) left source comparisons pending for C01, C02, C05 and C07. Their page references and coefficients follow the earlier readings. These new implementations await review.
+The review of revision 06 compared all seven works with their texts. The online appendix of C02 could not be checked. Codex independently reviewed revision 07 and then re-examined the main points in the corrected version. The last corrections have had internal checks only. Further arguments are in [Arguments of 28 works](../../arguments/README.en.md).
 
 <a name="f15"></a>
 
@@ -22,7 +22,7 @@ Stovel and Shaw argue that acquaintances may be brought together for a new purpo
 
 Prior-year eigenvector centrality of film investment and distribution companies was positively associated with admissions per release in the earlier period. The later period showed a reported inverted U. (pp. 264–268, 276–278)
 
-`support` · With the later coefficients, the endpoint slopes of 2.15x − 2.54x² imply an interior peak on the hypothetical interval [0, 1] and only decline on [0.5, 1]. A lag other than 1 year leaves the comparison undefined. An industry threshold would require evidence on the actual support and uncertainty.
+`support` · With the later coefficients, the endpoint slopes of 2.15x − 2.54x² imply an interior peak on the observed range [0, 0.861] of Table 3 and only decline on the hypothetical interval [0.5, 1]. A lag other than 1 year leaves the comparison undefined. Only two companies lie above the peak at 0.423 and both coefficients are significant only at p < 0.10, so the peak cannot serve as an industry threshold. The difference between the two periods is [compared separately](../../arguments/README.en.md#c01).
 
 <a name="c02"></a>
 

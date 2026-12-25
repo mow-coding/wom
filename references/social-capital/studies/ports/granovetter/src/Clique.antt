@@ -1,0 +1,82 @@
+-- SPDX-License-Identifier: Apache-2.0
+from Prim.Native.Nat use suc, zero, ℕ
+from granovetter.Bridge use Closed, Network, Tie, Walk
+from std.Bool use Bool, false, true
+from std.Logic use inl, inr, ◌⊎◌, ◌≢◌
+from std.Path use refl, subst, ◌≡◌
+
+-- 1373-1376. When two strong ties of one person are always closed by a STRONG tie,
+-- people joined by any chain of strong ties are tied directly. Each group is a clique.
+abbrev pub ClosedByStrong : {P : Type 0} → Network P → Type 0
+ClosedByStrong {P} N = (x y z : P) → y ≢ z → N.Strong x y → N.Strong x z → N.Strong y z
+
+pub cliques : {P : Type 0} (N : Network P) → ((x y : P) → (x ≡ y) ⊎ (x ≢ y)) → ClosedByStrong N
+    → (n : ℕ) (a b : P) → a ≢ b → Walk N.Strong n a b → N.Strong a b
+cliques N same closed zero a b a≢b p = absurd (a≢b p)
+cliques {P} N same closed (suc n) a b a≢b (c, ac, rest) =
+    go (same c b) (λ c≢b. cliques N same closed n c b c≢b rest)
+  where
+    go : (c ≡ b) ⊎ (c ≢ b) → (c ≢ b → N.Strong c b) → N.Strong a b
+    go (inl p) _ = subst (λ x. N.Strong a x) p ac
+    go (inr c≢b) joined = closed c a b a≢b (N.strong-sym a c ac) (joined c≢b)
+
+-- With no weak ties at all the two conditions agree.
+pub only-strong : {P : Type 0} (N : Network P) → ((x y : P) → ¬ (N.Weak x y)) → Closed N → ClosedByStrong N
+only-strong N none closed x y z y≢z xy xz = elim (closed x y z y≢z xy xz) [ inl s ↦ s | inr w ↦ absurd (none y z w) ]
+
+-- Closed alone is not enough. Strong A-B, B-C, C-D and weak A-C, B-D.
+-- No triad is forbidden and strong ties join A to D, yet A and D have no tie.
+pub data Person : Type 0 where
+  A : Person
+  B : Person
+  C : Person
+  D : Person
+
+pub strong : Person → Person → Bool
+strong A B = true
+strong B A = true
+strong B C = true
+strong C B = true
+strong C D = true
+strong D C = true
+strong _ _ = false
+
+pub weak : Person → Person → Bool
+weak A C = true
+weak C A = true
+weak B D = true
+weak D B = true
+weak _ _ = false
+
+pub chain-strong-sym : (x y : Person) → strong x y ≡ true → strong y x ≡ true
+unfolding strong
+chain-strong-sym = grind_qf
+
+pub chain-weak-sym : (x y : Person) → weak x y ≡ true → weak y x ≡ true
+unfolding weak
+chain-weak-sym = grind_qf
+
+pub chain-no-self : (x : Person) → ¬ (strong x x ≡ true)
+unfolding strong
+chain-no-self = grind_qf
+
+abbrev pub chain : Network Person
+chain = record {
+  Strong = λ x y. strong x y ≡ true;
+  Weak = λ x y. weak x y ≡ true;
+  strong-sym = chain-strong-sym;
+  weak-sym = chain-weak-sym;
+  no-self = chain-no-self;
+}
+
+pub chain-closed : Closed chain
+unfolding strong weak
+chain-closed = grind_qf
+
+pub chain-joined : Walk chain.Strong 3 A D
+unfolding strong
+chain-joined = (B, refl, (C, refl, (D, refl, refl)))
+
+pub chain-apart : ¬ (Tie chain A D)
+unfolding strong weak
+chain-apart = grind_qf

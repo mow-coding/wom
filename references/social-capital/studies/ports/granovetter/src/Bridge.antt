@@ -1,0 +1,60 @@
+-- SPDX-License-Identifier: Apache-2.0
+from Prim.Native.Nat use suc, zero, ℕ
+from std.Logic use inl, inr, ◌⊎◌, ◌≢◌
+from std.Path use refl, subst, ◌≡◌
+
+-- Ties are strong or weak. Any people, any number of them.
+pub record Network (P : Type 0) : Type 1 where
+  pub Strong : P → P → Type 0
+  pub Weak : P → P → Type 0
+  pub strong-sym : (x y : P) → Strong x y → Strong y x
+  pub weak-sym : (x y : P) → Weak x y → Weak y x
+  pub no-self : (x : P) → ¬ (Strong x x)
+
+abbrev pub Tie : {P : Type 0} → Network P → P → P → Type 0
+Tie N x y = N.Strong x y ⊎ N.Weak x y
+
+-- 1363. No forbidden triad: two strong ties of one person always leave a tie, of any strength.
+abbrev pub Closed : {P : Type 0} → Network P → Type 0
+Closed {P} N = (x y z : P) → y ≢ z → N.Strong x y → N.Strong x z → Tie N y z
+
+-- A walk of a given number of steps.
+abbrev pub Walk : {P : Type 0} → (P → P → Type 0) → ℕ → P → P → Type 0
+Walk E zero a b = a ≡ b
+Walk {P} E (suc n) a b = (c : P) × E a c × Walk E n c b
+
+-- Every tie except the one between a and b.
+abbrev pub Without : {P : Type 0} → Network P → P → P → P → P → Type 0
+Without N a b x y = Tie N x y × ¬ (((x ≡ a) × (y ≡ b)) ⊎ ((x ≡ b) × (y ≡ a)))
+
+-- 1364-1365. A bridge has no way around it. A local bridge has none of two steps.
+abbrev pub Bridge : {P : Type 0} → Network P → P → P → Type 0
+Bridge N a b = Tie N a b × ((n : ℕ) → ¬ (Walk (Without N a b) n a b))
+
+abbrev pub LocalBridge : {P : Type 0} → Network P → P → P → Type 0
+LocalBridge N a b = Tie N a b × ¬ (Walk (Without N a b) 2 a b)
+
+pub bridge-is-local : {P : Type 0} (N : Network P) (a b : P) → Bridge N a b → LocalBridge N a b
+bridge-is-local N a b h = (h.0, h.1 2)
+
+-- The way around: a to c to b, where c is the other strong contact of a.
+pub detour : {P : Type 0} (N : Network P) → Closed N → (a b c : P) → c ≢ b
+    → N.Strong a b → N.Strong a c → Walk (Without N a b) 2 a b
+detour {P} N closed a b c c≢b ab ac = (c, (inl ac, first), (b, (closed a c b c≢b ac ab, second), refl))
+  where
+    c≢a : c ≢ a
+    c≢a p = N.no-self a (subst (λ x. N.Strong a x) p ac)
+    first : ¬ (((a ≡ a) × (c ≡ b)) ⊎ ((a ≡ b) × (c ≡ a)))
+    first = elim [ inl h ↦ c≢b h.1 | inr h ↦ c≢a h.1 ]
+    second : ¬ (((c ≡ a) × (b ≡ b)) ⊎ ((c ≡ b) × (b ≡ a)))
+    second = elim [ inl h ↦ c≢a h.0 | inr h ↦ c≢b h.0 ]
+
+-- 1364. A strong tie of someone who has another strong tie is no local bridge, so no bridge.
+pub strong-is-no-local-bridge : {P : Type 0} (N : Network P) → Closed N → (a b c : P) → c ≢ b
+    → N.Strong a b → N.Strong a c → ¬ (LocalBridge N a b)
+strong-is-no-local-bridge N closed a b c c≢b ab ac h = h.1 (detour N closed a b c c≢b ab ac)
+
+pub strong-is-no-bridge : {P : Type 0} (N : Network P) → Closed N → (a b c : P) → c ≢ b
+    → N.Strong a b → N.Strong a c → ¬ (Bridge N a b)
+strong-is-no-bridge N closed a b c c≢b ab ac h =
+  strong-is-no-local-bridge N closed a b c c≢b ab ac (bridge-is-local N a b h)

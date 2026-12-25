@@ -57,6 +57,12 @@ def perturbations():
         rows = [["formal", 50]] + [["low", 30]] * (10 - high) + [["high", 60]] * high
         yield "F12", high, [rows], dict(between=3 * high - 20, within=30)
 
+    # F10. Receipt without a listed lender reveals a gap in the list, not a means to lend.
+    for means, received in product((0, 1), (0, 1)):
+        yield ("F10", (means, received), [[["A", 1, means]], received],
+               dict(willing=1, feasible=bool(means), received=bool(received),
+                    unlisted=(means, received) == (0, 1)))
+
     # R22. The same group with high trait level for A and low levels for B and C.
     # Reversing the arrows exchanges the two degree contrasts. The perceived
     # graph is held fixed, so changes in its overlap have a separate meaning.

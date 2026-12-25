@@ -4,7 +4,7 @@
   ["F15","same closure without introduction",[["A","B"],["A"],["A","B"],[]],{"openBefore":1,"openAfter":0,"closed":1,"introducedAndClosed":0}],
   ["F15","another task remains",[["A","B","C"],["A"],["A","B"],["B"]],{"openBefore":2,"openAfter":1,"closed":1,"introducedAndClosed":1}],
   ["F15","task outside scope",[["A"],[],[],["Z"]],"invalid"],
-  ["C01","hypothetical wide support",[2.15,-2.54,0,1,1],"interior peak"],
+  ["C01","observed range, Table 3",[2.15,-2.54,0,0.861,1],"interior peak"],
   ["C01","same coefficients narrow support",[2.15,-2.54,0.5,1,1],"decreasing"],
   ["C01","linear case",[2.58,0,0,1,1],"increasing"],
   ["C01","two years earlier",[2.15,-2.54,0,1,2],null],

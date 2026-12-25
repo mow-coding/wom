@@ -128,12 +128,13 @@ def diversity():
         return len({role for role in ["child"] * 3 if qualifies(role, interval)})
     counts = [roles("fortnightly"), roles("monthly"), int(qualifies("association", "monthly"))]
     assert counts == [1, 0, 1]
-    # Hypothetical curves over the observed domain. No fitted optimum is claimed.
+    # Hypothetical curves over the observed domain. The best number of roles rises with time,
+    # the direction of model 7 in Table 2. No fitted optimum is claimed.
     curves = []
     for t in (0, 1):
-        y = [7*d-d*d-2*t*d for d in range(9)]
+        y = [7*d-d*d+2*t*d for d in range(9)]
         curves.append([[i for i, v in enumerate(y) if v == max(y)], y[4]-y[3]])
-    assert curves == [[[3, 4], 0], [[2, 3], -2]]
+    assert curves == [[[3, 4], 0], [[4, 5], 2]]
     return {"example": {"role_counts": counts}, "synthetic_curves": curves}
 
 

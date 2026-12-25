@@ -6,7 +6,7 @@
 
 Cada sección presenta un argumento de la bibliografía y un contraste con datos sintéticos diseñado para este proyecto. Se examinan las consecuencias de modificar un supuesto. No se han vuelto a estimar los modelos con los datos originales.
 
-En la [revisión independiente de la versión 05](../../review-05.tsv) quedó pendiente el cotejo de C01, C02, C05 y C07 con los textos originales. Sus páginas y coeficientes proceden de lecturas previas. Estas nuevas implementaciones están pendientes de revisión.
+En la revisión de la versión 06 se cotejaron las siete obras con sus textos. No se pudo consultar el apéndice en línea de C02. Codex revisó la versión 07 de forma independiente y después volvió a examinar los puntos principales de la versión corregida. Las últimas correcciones solo han pasado comprobaciones internas. Otros argumentos figuran en [Argumentos de 28 obras](../../arguments/README.es.md).
 
 <a name="f15"></a>
 
@@ -22,7 +22,7 @@ Stovel y Shaw sostienen que dos personas que ya se conocen pueden recurrir a la 
 
 La centralidad de vector propio de las empresas de inversión y distribución cinematográfica del año anterior se asoció con la asistencia media por estreno. Se informó de una relación positiva en el primer período y de una U invertida en el segundo. (pp. 264–268, 276–278)
 
-`support` · Con los coeficientes del segundo período, las pendientes de 2,15x − 2,54x² en los extremos indican un máximo interior en el intervalo hipotético [0 – 1] y un descenso continuo en [0,5 – 1]. Si el desfase no es de 1 año, se suspende el cálculo. Identificar un umbral sectorial exigiría conocer el intervalo observado y la incertidumbre de las estimaciones.
+`support` · Con los coeficientes del segundo período, las pendientes de 2,15x − 2,54x² en los extremos indican un máximo interior en el intervalo observado [0; 0,861] de la tabla 3 y un descenso continuo en el intervalo hipotético [0,5; 1]. Si el desfase no es de 1 año, se suspende el cálculo. Solo dos empresas superan el máximo de 0,423 y ambos coeficientes alcanzan únicamente el nivel p < 0,10, por lo que el máximo no sirve como umbral sectorial. La diferencia entre los dos períodos se [compara por separado](../../arguments/README.es.md#c01).
 
 <a name="c02"></a>
 

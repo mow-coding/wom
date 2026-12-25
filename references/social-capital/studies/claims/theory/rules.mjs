@@ -54,7 +54,9 @@ function loan(sources, received) {
   fields(sources, 3, true);
   requireInput(bit(received) && sources.every(([, w, m]) => bit(w) && bit(m)));
   const willing = sources.filter(([, w]) => w);
-  return {willing: willing.length, feasible: willing.some(([, , m]) => m), received: !!received};
+  const lenders = willing.filter(([, , m]) => m).length;
+  return {willing: willing.length, feasible: lenders > 0, received: !!received,
+          unlisted: received > lenders};
 }
 
 function resources(contacts, used) {

@@ -40,7 +40,7 @@ Inferring social capital from assistance received and then invoking it to explai
 
 **Model assumptions** · `loan([[id, willing, means], …], received)` · For one borrower, record each potential lender’s willingness and means to provide the full amount separately. Exclude pooled loans.
 
-**Contrast and limits** · No loan may mean that nobody was willing or that willingness and means resided in different people. Even when one lender has both, receipt requires a separate observation.
+**Contrast and limits** · No loan may mean that nobody was willing or that willingness and means resided in different people. Even when one lender has both, receipt requires a separate observation. If a loan was received although nobody listed could give it, `unlisted` marks the gap in the list.
 
 <a name="f11"></a>
 
@@ -120,7 +120,7 @@ Personality may relate differently to network position and perception of structu
 
 [Brashears, Brashears & Harder (2020), 367–369, 375](../../theory/README.en.md#r03)
 
-Diversity depends on whose differences are measured. Independent source comparison is pending.
+Diversity depends on whose differences are measured. The review of revision 06 checked the full text.
 
 **Model assumptions** · `composition(ego, alters)` · Hold the discussion partners’ categories fixed at X, X, X, Y. Compare differences from ego with differences within pairs of alters. The second measure is our contrast.
 
@@ -128,7 +128,7 @@ Diversity depends on whose differences are measured. Independent source comparis
 
 ## Reproduction
 
-Each row contains the reference ID, case name, function arguments and expected result. Both languages check 3 scenarios and 1 invalid input per work, plus 95 perturbations for R05, F12 and R22. A proportion with a zero denominator is undefined. The absolute numerical tolerance is 10⁻¹².
+Each row contains the reference ID, case name, function arguments and expected result. Both languages check 3 scenarios and 1 invalid input per work, plus 99 perturbations for R05, F12 and R22. A proportion with a zero denominator is undefined. The absolute numerical tolerance is 10⁻¹².
 
 ```sh
 python -B references/social-capital/studies/claims/theory/check.py

@@ -40,7 +40,7 @@ Se incurre en circularidad al definir el capital social por la ayuda recibida y 
 
 **Supuestos del modelo** · `loan([[id, willing, means], …], received)` · Para una persona que solicita un préstamo se registran por separado la voluntad y la capacidad de cada contacto para prestar todo el importe. Se excluyen los préstamos conjuntos.
 
-**Contraste y límites** · Puede faltar el préstamo porque nadie quiere prestar o porque la voluntad y los medios recaen en personas distintas. Aunque coincidan en una persona, la entrega requiere una observación independiente.
+**Contraste y límites** · Puede faltar el préstamo porque nadie quiere prestar o porque la voluntad y los medios recaen en personas distintas. Aunque coincidan en una persona, la entrega requiere una observación independiente. Si se recibió un préstamo que nadie de la lista podía conceder, `unlisted` señala la omisión en la lista.
 
 <a name="f11"></a>
 
@@ -120,7 +120,7 @@ La personalidad puede relacionarse de manera distinta con la posición en la red
 
 [Brashears, Brashears & Harder (2020), 367–369, 375](../../theory/README.es.md#r03)
 
-La diversidad depende de a quién se compara. El cotejo independiente del texto está pendiente.
+La diversidad depende de a quién se compara. En la revisión de la versión 06 se cotejó el texto completo.
 
 **Supuestos del modelo** · `composition(ego, alters)` · Se mantienen fijas las categorías X, X, X, Y de los interlocutores. Se comparan las diferencias respecto de la persona encuestada con las diferencias entre pares de interlocutores. El segundo indicador es una alternativa del proyecto.
 
@@ -128,7 +128,7 @@ La diversidad depende de a quién se compara. El cotejo independiente del texto 
 
 ## Reproducción
 
-Cada fila contiene el identificador bibliográfico, el nombre del caso, los argumentos de la función y el resultado esperado. Ambos lenguajes comprueban 3 casos y 1 entrada no válida por obra, además de 95 variaciones de R05, F12 y R22. Las proporciones con denominador cero quedan sin definir. La tolerancia absoluta es de 10⁻¹².
+Cada fila contiene el identificador bibliográfico, el nombre del caso, los argumentos de la función y el resultado esperado. Ambos lenguajes comprueban 3 casos y 1 entrada no válida por obra, además de 99 variaciones de R05, F12 y R22. Las proporciones con denominador cero quedan sin definir. La tolerancia absoluta es de 10⁻¹².
 
 ```sh
 python -B references/social-capital/studies/claims/theory/check.py

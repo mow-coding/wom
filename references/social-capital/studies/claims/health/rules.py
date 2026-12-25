@@ -41,7 +41,11 @@ def efficacy(reports, opportunities, interventions):
 
 
 def groups(respondents, threshold, sd_changes):
-    """C10. Formal groups and a separate Table 5 model 2C contrast in SD units."""
+    """C10. Formal groups, and Table 5 model 2C for each index on its own.
+
+    The coefficients are per unit of the printed indices. The interval of bridging includes no
+    difference, so the two are not added. See arguments/ for errors and other models.
+    """
     require(count(threshold))
     totals = [0, 0, 0]
     for participation, composition, weight in rows(respondents, 3):
@@ -55,7 +59,7 @@ def groups(respondents, threshold, sd_changes):
     require(isinstance(sd_changes, list) and len(sd_changes) == 2
             and all(type(x) in (int, float) and -10 <= x <= 10 for x in sd_changes))
     bonding, bridging = sd_changes
-    return [[x / sum(totals) for x in totals], (-151*bonding - 53*bridging)/1000]
+    return [[x / sum(totals) for x in totals], [-151*bonding/1000, -53*bridging/1000]]
 
 
 def cessation(mechanism, environments, reversals, trials):

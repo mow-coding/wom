@@ -31,7 +31,7 @@ python -B references/social-capital/studies/claims/check.py
 
 ## Cotejo de las fuentes de la versión 05
 
-Se cotejaron 19 de las 28 obras principales con los textos. Quedan 9 pendientes. Los niveles reflejan el alcance del cotejo. Las implementaciones nuevas de la versión 06 solo se han sometido a pruebas internas. Queda pendiente una revisión independiente por otra IA o por especialistas humanos.
+Se cotejaron 19 de las 28 obras principales con los textos. Quedan 9 pendientes. Los niveles reflejan el alcance del cotejo. La tabla muestra la situación en la revisión de la versión 05.
 
 **A / B / C / D / E / F** · Edición completa / pasajes pertinentes / otra versión o fragmentos limitados / resumen / referencia o cita indirecta / sin verificar
 
@@ -47,3 +47,17 @@ Se cotejaron 19 de las 28 obras principales con los textos. Quedan 9 pendientes.
 **D–F · +11** · R23 R24 R31/X03 R15 R32 F04 R28 R30
 
 [06 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#es) · [Registro de revisión](../review-05.tsv)
+
+## Revisión de la versión 06 e implementación de la 07
+
+En la revisión de la versión 06 se releyeron las 28 obras. De 23 se consultó completa la edición indicada y de 4, otra edición o una parte. No se pudo consultar el texto de C09. A partir de las observaciones de esa revisión, la versión 07 vincula 120 argumentos con [reglas y casos](../arguments/README.es.md).
+
+| Versión | Función | Herramienta · modelo · nivel de razonamiento |
+|---|---|---|
+| 06 | Implementación | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 06 | Revisión | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | Reglas, casos, comprobaciones, notas, traducción y comprobación interna | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | Revisión independiente | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | Cambios tras la revisión | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+
+El mismo Claude revisó la versión anterior e implementó esta. Codex revisó la versión 07 de forma independiente y después volvió a examinar los puntos principales de la versión corregida. Las últimas correcciones solo han pasado comprobaciones internas.

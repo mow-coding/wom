@@ -12,7 +12,7 @@ This collection examines when observed ties can indicate social resources, broke
 
 [Editions and review coverage](studies/review-05.tsv) · [Review scope and AI contributions](studies/claims/README.en.md#coverage)
 
-Of 28 core works selected from the catalogue, 19 were compared with source passages or other editions by Claude for revision 05. Source comparison is pending for 9. Judgement was also deferred on 4 of 11 additional examples. Revision 06 awaits a new review.
+Of 28 core works selected from the catalogue, 19 were compared with source passages or other editions by Claude for revision 05. Source comparison is pending for 9. Judgement was also deferred on 4 of 11 additional examples. The review of revision 06 checked the text or another edition of 27 works. Revision 07 connects [120 arguments](studies/arguments/README.en.md) to rules and cases. Codex independently reviewed revision 07 and then re-examined the main points in the corrected version. The last corrections have had internal checks only.
 
 Cross-language agreement and transcription accuracy are checked separately. Seven fields from 5 works are compared against two sets of readings. Three tests introduce the same error in both implementations.
 
@@ -29,6 +29,16 @@ R08 has a Rust implementation to compare input types and precision. The optional
 
 ```sh
 python -B references/social-capital/studies/ports/check.py
+```
+
+Two statements of F02 and the comparison in R08 are also proved in AnTT. A strong tie next to another strong tie cannot be a bridge, and if the third tie is strong as well, groups of strong ties are cliques. A network of four people shows that this can fail when the third tie is weak. A proof shows only that the conclusion follows from its premises. It does not show that people behave so or that the works were read correctly.
+
+AnTT is the proof checker that comes with [Rattle](https://github.com/anthropics/rattle), a language Anthropic released for research in December 2026. The proofs were checked with commit `3237c14`, built on Linux. There are no published binaries and it has to be built, so this check is optional. There is no program written in Rattle yet.
+
+[Bridge](studies/ports/granovetter/src/Bridge.antt) · [Clique](studies/ports/granovetter/src/Clique.antt) · [Homophily](studies/ports/granovetter/src/Homophily.antt)
+
+```sh
+python -B references/social-capital/studies/ports/proofs.py path/to/rattle/antt
 ```
 
 ## Units and evidence

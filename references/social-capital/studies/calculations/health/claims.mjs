@@ -83,7 +83,7 @@ function roleCurve() {
   const roles = [childrenDomain(children.map(() => "fortnightly")),
                  childrenDomain(children.map(() => "monthly")), monthlyGroup(1)];
   const curves = [0, 1].map(t => {
-    const vertex = (7-2*t)/2;
+    const vertex = (7+2*t)/2;
     return [[Math.floor(vertex), Math.ceil(vertex)], 2*vertex-7];
   });
   return {example: {role_counts: roles}, synthetic_curves: curves};

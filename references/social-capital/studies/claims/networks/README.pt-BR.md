@@ -6,7 +6,7 @@
 
 Cada seção apresenta um argumento da literatura e um contraste com dados sintéticos elaborado para este projeto. Os cálculos examinam as consequências de alterar um pressuposto. Os modelos não foram reestimados com os dados originais.
 
-Na [revisão independente da versão 05](../../review-05.tsv), ficou pendente o cotejo de C01, C02, C05 e C07 com os textos originais. As páginas e os coeficientes dessas obras seguem as leituras anteriores. As novas implementações aguardam revisão.
+Na revisão da versão 06, as sete obras foram cotejadas com seus textos. O apêndice on-line de C02 não pôde ser consultado. O Codex revisou a versão 07 de forma independente e depois reexaminou os pontos principais da versão corrigida. As últimas correções passaram apenas por verificações internas. Outros argumentos estão em [Argumentos de 28 obras](../../arguments/README.pt-BR.md).
 
 <a name="f15"></a>
 
@@ -22,7 +22,7 @@ Segundo Stovel e Shaw, pessoas que já se conhecem podem recorrer à intermedia�
 
 A centralidade de autovetor das empresas de investimento e distribuição de filmes no ano anterior foi associada ao público médio por lançamento. A relação descrita foi positiva no primeiro período e em U invertido no segundo. (p. 264–268, 276–278)
 
-`support` · Com os coeficientes do segundo período, as inclinações de 2,15x − 2,54x² nos extremos indicam um máximo interno no intervalo hipotético [0 – 1] e um declínio contínuo em [0,5 – 1]. O cálculo é suspenso se a defasagem não for de 1 ano. Para identificar um limiar do setor seria necessário conhecer o intervalo observado e a incerteza das estimativas.
+`support` · Com os coeficientes do segundo período, as inclinações de 2,15x − 2,54x² nos extremos indicam um máximo interno no intervalo observado [0; 0,861] da tabela 3 e um declínio contínuo no intervalo hipotético [0,5; 1]. O cálculo é suspenso se a defasagem não for de 1 ano. Só duas empresas ficam acima do máximo de 0,423 e os dois coeficientes alcançam apenas o nível p < 0,10, de modo que o máximo não serve como limiar do setor. A diferença entre os dois períodos é [comparada separadamente](../../arguments/README.pt-BR.md#c01).
 
 <a name="c02"></a>
 

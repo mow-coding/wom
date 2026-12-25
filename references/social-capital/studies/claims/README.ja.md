@@ -31,7 +31,7 @@ python -B references/social-capital/studies/claims/check.py
 
 ## 05版の原文照合範囲
 
-主要文献28件のうち19件を原文と照合し、9件は未照合である。以下の区分は検証者が確認した範囲を示す。06版の新しい実装は内部検査のみを実施し、別のAIや人間の研究者による独立検証は未実施である。
+主要文献28件のうち19件を原文と照合し、9件は未照合である。以下の区分は検証者が確認した範囲を示す。表は05版の検証時点の状態である。
 
 **A / B / C / D / E / F** · 対象版全体／関連箇所／異版または一部のみ／要旨／書誌・間接引用／未確認
 
@@ -47,3 +47,17 @@ python -B references/social-capital/studies/claims/check.py
 **D–F · +11** · R23 R24 R31/X03 R15 R32 F04 R28 R30
 
 [06 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#ja) · [検証記録](../review-05.tsv)
+
+## 06版の検証と07版の実装
+
+06版の検証では28編を読み直した。23編は示した版の全体、4編は異版または一部を確認し、C09は原文を確認できなかった。この検証の指摘に従い、07版では120の議論を[規則と事例](../arguments/README.ja.md)に結びつけた。
+
+| 版 | 担当 | ツール · モデル · 推論水準 |
+|---|---|---|
+| 06 | 実装 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 06 | 検証 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | 規則、事例、検査、解説、翻訳、自己検証 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | 独立検証 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | 検証結果の反映 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+
+同じClaudeが前の版を検証し、今回の版を実装した。07版はCodexが独立に検証し、修正後の版についても主要な論点を再確認した。最後の修正は自己検証だけを経ている。

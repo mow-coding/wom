@@ -42,7 +42,7 @@ export function groups(people, cutoff, delta) {
   check(Array.isArray(delta) && delta.length === 2 &&
         delta.every(x => Number.isFinite(x) && Math.abs(x) <= 10))
   const shares = [bonding / total, bridging / total, (total - bonding - bridging) / total]
-  return [shares, -0.151*delta[0] - 0.053*delta[1]]
+  return [shares, [-0.151*delta[0], -0.053*delta[1]]]
 }
 
 export function cessation(model, environment, flips, trials) {

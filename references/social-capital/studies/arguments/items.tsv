@@ -1,0 +1,121 @@
+work	item	argument	status	standing	pages	rule	case	contrast
+F02	a	Stronger ties go with more shared contacts	kept	assumption	1361-1362	F02	partial-overlap	missing-edge
+F02	b	Without forbidden triads no strong tie next to another strong tie is a bridge	new	assumption	1363-1364	F02.structure	two groups and a weak bridge	strong star
+F02	c	Bridges and local bridges of some degree	kept	definition	1364-1365	F02	cycle	triangle
+F02	d	Removing a weak tie costs more transmission on average	new	assumption	1365-1366, n. 8	F02.transmission	weak pendant	strong pendant
+F02	e	A network of strong ties alone breaks into cliques	new	assumption	1373-1376	F02.structure	two groups and a weak bridge	strong tie with no other strong tie
+F20	a	Volume depends on the network that can be mobilized and on what each contact holds	kept	definition	21	F20	restored-access	larger
+F20	b	Recognition has to be mutual before a contact can be used	new	definition	21-22	F20.network	recognition and upkeep	unknown recognition
+F20	c	Connections lapse without an unceasing effort of sociability	new	assumption	22	F20.accumulate	no upkeep	more time to spend
+F20	d	The labour yields more to those who already have more	new	assumption	22-23	F20.accumulate	returns grow with capital	equal returns
+F06	a	Closure lets those harmed combine to sanction, unless one can do so alone	new	assumption	S105-S106	F06.sanction	closed	one is enough
+F06	b	Closure between generations concerns parents of friends	kept	definition	S106-S107	F06	coordination-possible	open
+F06	c	Obligations are worth what trustworthiness makes of them	new	definition	S102	F06.credit	many slips and no trust	trust and no slips
+F06	d	Parents' human capital reaches a child through their relation	new	assumption	S110, n. 4	F06.family	no relation	some relation
+F06	e	A public good draws too little private investment	new	assumption	S116-S118	F06.invest	benefit goes to others	privately worthwhile
+R05	a	Different kinds of support come from different ties	kept	finding	562, 566-567	R05	emotional	financial
+R05	b	Strength and parent-child ties have to be compared together	new	finding	559-560, 573	R05.explain	parent-child ties behind strength	who the member is
+R05	c	Supply is the share who help times the number of ties	new	finding	580	R05.supply	similar shares, unequal numbers	equal numbers
+R05	d	Traits of the relationship differ from traits of the member	new	definition	559-560	R05.explain	who the member is	parent-child ties behind strength
+F08	a	Constraint from direct and indirect investment	kept	definition	341, 347	F08	redundancy	star
+F08	b	Competition and legitimacy, which peers indicate, lower the value	new	assumption	345-346	F08.contingency	peers only indicate	peers matter by themselves
+F08	c	Value is a correlation inside a category and no personal gain	new	definition	355	F08.category	large gain	only human capital differs
+F08	d	An opportunity to broker is not yet its use	new	definition	342	F08.brokerage	chance not taken	one connection made
+F10	a	Holders, donors and resources are three things	kept	definition	5-6	F10	willing-no-means	possible-not-delivered
+F10	b	Four sources of a transfer	new	definition	7-9, Figure 1	F10.motives	anonymous gift in one church	repayment unknown
+F10	c	One source can bring both benefit and harm	new	finding	15-18	F10.hiring	kept inside	open
+F10	d	Four cautions against circular explanation	new	definition	19-21	F10.claim	civic city	all four met
+F11	a	Three propositions, each with its own test	new	finding	470-471	F11.propositions	contact status matters	only origin matters
+F11	b	Access differs from mobilization	kept	definition	471-473	F11	higher-contact	lower-contact
+F11	c	A model whose routes have signs	new	assumption	473, Figure 1	F11.routes	from network resources	no arrow back
+F11	d	Using a contact at all differs from the status of the contact	new	finding	481-482	F11.propositions	contact status matters	only origin matters
+F17	a	Private and public returns, also for people with few ties	new	assumption	ch. 1	F17.spillover	isolated in a connected place	harm to the neighbours
+F17	b	Bonding and bridging are matters of degree on each dimension	kept	definition	ch. 1	F17	coexistence	separation
+F17	c	Specific and generalized reciprocity	new	definition	ch. 1	F17.reciprocity	trust in a return some day	a bargain that was kept
+F17	d	Membership rose and then fell as fewer people joined	new	finding	ch. 1	F17.membership	rise and decline	entries replace exits
+F12	1	Capital is a resource invested and mobilized	new	definition	ch. 1, 3	F12.process	mobilized without a return	invested, return unknown
+F12	2	Accessed and mobilized capital in the job search, Table 6.1	held	finding	ch. 6	-	-	-
+R08	a	Homophily beyond the pool of possible contacts	kept	definition	419	R08	minority	majority
+R08	b	The excess is no evidence of preference	new	definition	419 n. 5	R08.baselines	similar only because of the units	similar inside mixed units
+R08	c	Formation and ending are confounded in one cross-section	new	finding	435-438	R08.turnover	unlike ties ended	similar ties formed
+R08	d	Several sources work side by side	new	finding	429-435	R08.consolidation	all through the second attribute	remains at equal B
+R13	a	Earlier worldview and later friends, given the earlier friends	new	finding	1602-1606	R13.forward	later friends differ	only the earlier friends differ
+R13	b	Friends did not predict the later worldview, and ties among adults did	new	finding	1608-1610, Table 2	R13.second	friends who use substances	ties among the adults
+R13	c	A coefficient is relative to the reference response	new	definition	1605-1606, Table 1	R13.published	against the reference	two other responses
+R13	d	New friends and friends who behave anew look alike	kept	definition	1603-1604	R13	replacement	behavior
+R07	a	Closeness, presence, exchange and trust are recorded apart	new	operational	1311, 1328-1329	R07.disposable	brief, close and distrustful	eleven months
+R07	b	Ties are formed, used and burned in turn	kept	finding	1311, 1316-1318	R07	reciprocal-ended	followup-stops
+R07	c	Kin fail in several ways, and not asking is no refusal	new	finding	1306-1311	R07.kin	silence and refusal	nobody was asked
+R07	d	The people observed do not represent all poor families	explained	interpretation	1327	-	-	-
+R22	a	Results are kept apart by trait, measure and design	new	finding	Table 2	R22.synthesis	extroversion and size	one study, two results
+R22	b	Positive, negative, not significant and not assessed	new	definition	Table 2 and notes	R22.synthesis	nobody looked	only results that were not significant
+R22	c	Perception of a network differs from its structure	kept	definition	1-2, 17	R22	misperceived	nominated
+R22	d	Traits may bear on making ties and on keeping them	new	finding	8, 16	R22.formation	forms more, keeps no more	keeps more, forms no more
+R03	a	Opportunity, preference and ability in one design	new	assumption	356-359	R03.together	opportunity explains the gap in preference	another outcome, another predictor
+R03	b	Outcomes have different predictors	new	finding	370, Table 2	R03.related	number known	racial diversity
+R03	c	Density with closeness, where not knowing is missing	new	definition	368	R03.density	one pair unknown to ego	nothing known
+R03	d	A difference before the treatment is not its effect	new	finding	367, 371	R03.order	difference before the treatment	difference only after it
+R03	e	Diversity is judged against who can be met	new	finding	371 n. 21	R03.available	member of the majority	member of the minority
+F15	a	A position differs from an act that lets something pass	new	definition	141	F15.act	a position and nothing more	the gap remains and something passes
+F15	b	A middleman keeps the gap and a catalyst closes it	new	definition	145-146	F15.act	an introduction uses up the opportunity	a new tie without a record of introduction
+F15	c	Cohesive groups are wary of outsiders, and visible gain invites suspicion	new	assumption	144, 146, 154	F15.trust	loss only in cohesive groups	the same loss everywhere
+F15	d	Brokerage joins groups and can keep them apart	new	assumption	150, 153	F15.sides	joined and still apart	joined and no longer apart
+C01	1	Companies are linked through shared film workers	new	definition	264	C01.project	shared with two others	the third year back counts and the fourth does not
+C01	2	Centrality of the year before	kept	operational	267-268	C01	observed range, Table 3	two years earlier
+C01	3	The same position helps early and burdens later	new	finding	258-261, 277-278	C01.stages	the later stage	the earlier stage
+C01	4	An inverted U and firms beyond its turn	new	finding	274-278	C01.curve	later stage, two companies past the turn	later stage without them
+C02	1	Lower billing defers to higher billing	kept	operational	36-39	C02	history includes role 11	premature truncation
+C02	2	Status depends on the status of those who defer	new	definition	37-39	C02.status	one chooser each, of unequal status	number only
+C02	3	Only earlier nominations in the same craft count	new	operational	39	C02.record	nominated in another craft	nominated in the same year
+C02	4	Experience works through status	new	finding	43-44	C02.mediated	through status	remains at equal status
+C02	5	Team, sorting and rivalry	new	finding	34-35, 45-47	C02.within	the same actor does better	good actors get good teams
+C04	1	Being named and naming others	new	definition	33-34	C04.directions	named and naming	the other way round
+C04	2	Nominations weighted by closeness	kept	operational	37-38	C04	same count lower rating	unrated nomination
+C04	3	Time to interruption with censoring	kept	operational	38	C04	right censoring	returns after interruption
+C04	4	Lower hazard with more closeness received	kept	finding	40, Table 2	C04	returns after interruption	same count lower rating
+C04	5	The view of others predicts where one's own does not	new	finding	40-42, Tables 2-4	C04.foretell	being named as close	naming others as close
+C05	1	A directed network for each kind of problem	new	definition	923-927	C05.waves	the centre moves in one problem only	-
+C05	2	Three waves in one term	new	finding	927-937	C05.waves	more help in the middle of the term	asked and nobody named
+C05	3	Being named means being a source of help	kept	definition	931-932	C05	different leaders	same leaders
+C05	4	Centres of the networks hardly overlap	kept	finding	938	C05	different leaders	dense rank 2
+C05	5	Being alone without a problem or without help	new	interpretation	935, 937	C05.alone	two meanings of no tie	a helper is not alone
+C06	1	Direction from origin to destination	kept	definition	73-75	C06	one origin passing threshold	same arrivals with upstream link
+C06	2	Number of students and number of ties	kept	definition	77-79	C06	same arrivals two origins	one origin passing threshold
+C06	3	Position reflects the position of neighbours	kept	operational	76-79	C06	same arrivals with upstream link	one origin passing threshold
+C06	4	Fewer than five students are not zero	kept	operational	75 n. 2	C06	same arrivals below threshold	-
+C06	5	Countries without data on arrivals	kept	operational	77, table note	C06	unreported flow	-
+C07	1	Weighted moves between districts, without those inside	kept	operational	97-98	C07	city boundary	extended boundary
+C07	2	Where many live alone is not where many move	new	finding	114-115	C07.position	Seocho and Nowon	many live there and many move
+C07	3	Age groups move differently	new	finding	93, 103-114	C07.moves	ages move in opposite directions	young only
+C09	1	A property of places and the traits of their residents	new	definition	C21, 1190	C09.composition	the tied are ill there too	isolated people live there
+C09	2	Inequality, distrust and mortality	held	finding	C22, 1496	C09.pathway	correlations of Table 1	all through distrust
+C23	1	Cohesion and shared expectations of control	kept	definition	152	C23	low expectations	mixed
+C23	2	Efficacy differs by task	new	definition	153	C23.tasks	one place, two tasks	nobody answered
+C23	3	Dense ties are not control	new	finding	150-153, 157	C23.control	dense ties without control	ties matter and efficacy does not
+C23	4	Events in a place, not acts of its residents	new	finding	159	C23.places	residents act elsewhere	residents act at home
+C23	5	Control that needs no use is not observed	kept	operational	156	C23	no occasion	no response to an occasion
+C23	6	Partial mediation and feedback	new	assumption	155-161, 177	C23.feedback	partly through efficacy, and back	all through efficacy
+C10	1	Alike or unlike in all three respects	kept	operational	Methods	C10	weighted	mixed
+C10	2	Participation at or above the median	kept	operational	Methods	C10	weighted	higher threshold
+C10	3	Community and individual levels	new	finding	Table 5, model 4	C10.levels	the community beyond own ties	those with ties live among ties
+C10	4	Both forms in one model	new	finding	Table 5, model 2C	C10.association	bonding, both in the model	bridging alone points the other way
+C10	5	Bridging cannot be told from no difference	new	finding	Table 5, model 2C	C10.association	bridging, both in the model	bonding, both in the model
+C10	6	Bonding relates to health differently by race	new	finding	Table 5, model 6	C10.race	bonding, Black respondents	bonding, other respondents
+C12	1	A baseline that keeps the network and the number of smokers	new	operational	Methods	C12.clustering	one smoking triangle	smokers spread over both
+C12	2	Selection, shared setting and influence	new	assumption	Methods, Discussion	C12.explanations	influence	shared setting
+C12	3	Who named whom	new	finding	Results, Figure 4	C12.direction	named friend quits first	both quit in one interval
+C12	4	Whole clusters stop together	new	finding	Results	C12.collective	one cluster quits together	one leaves each cluster
+C12	5	Smokers move to the edge of the network	new	finding	Results	C12.position	smoker at the edge	smoker at the centre
+C16	1	Contact and loneliness are two dimensions	kept	definition	476	C16	falling mean despite rising symptoms	lower threshold
+C16	2	The outcome leaves out the item on loneliness	new	operational	477	C16.items	correlation out of nothing	everyone equally lonely
+C16	3	Age group by period	new	finding	483, Table 4	C16.periods	aged 45 to 64	aged 75 or above
+C16	4	Less contact came with less loneliness	new	finding	481	C16.apart	less contact, less loneliness	the averages hide different people
+C15	1	Size and diversity	new	definition	4, 9-10	C15.network	three children and a spouse	four roles
+C15	2	A threshold for regular contact	kept	operational	9-10	C15	monthly	repeated qualifying children
+C15	3	Two mechanisms lead to different expectations	new	assumption	6-7	C15.added	a new role helps	more of the same helps
+C15	4	Change within the same person	new	operational	12	C15.added	a new role helps	a role lost
+C15	5	The relation shifts with time	new	finding	15-17, Table 2	C15.trajectory	high diversity after six years	high diversity at the start
+C11	1	Answers are averaged into a value for the place	kept	operational	71-72	C11	high trust	equal person weights
+C11	2	What remains after composition	new	finding	80-81, Table 4	C11.composition	the difference remains	the difference is who lives there
+C11	3	A place's value depends on its own respondents	new	operational	72 n. 9	C11.pooled	one answer moves the place	someone without an answer
+C11	4	The association differs by class	new	finding	83-85, Table 5	C11.gap	wider in log odds, narrower in probability	a positive interaction

@@ -40,7 +40,7 @@ Há circularidade quando se define o capital social pela ajuda recebida e se usa
 
 **Pressupostos do modelo** · `loan([[id, willing, means], …], received)` · Para uma pessoa que solicita um empréstimo, registram-se separadamente a disposição e a capacidade de cada contato para emprestar o valor integral. Excluem-se empréstimos conjuntos.
 
-**Comparação e limites** · Pode não haver empréstimo porque ninguém quer emprestar ou porque a disposição e os meios se encontram em pessoas diferentes. Mesmo quando coincidem, o recebimento exige uma observação própria.
+**Comparação e limites** · Pode não haver empréstimo porque ninguém quer emprestar ou porque a disposição e os meios se encontram em pessoas diferentes. Mesmo quando coincidem, o recebimento exige uma observação própria. Se houve um empréstimo que ninguém da lista poderia conceder, `unlisted` indica a omissão na lista.
 
 <a name="f11"></a>
 
@@ -120,7 +120,7 @@ A personalidade pode se relacionar de modos distintos com a posição na rede e 
 
 [Brashears, Brashears & Harder (2020), 367–369, 375](../../theory/README.pt-BR.md#r03)
 
-A diversidade depende de quem se compara. O cotejo independente do texto está pendente.
+A diversidade depende de quem se compara. Na revisão da versão 06, o texto completo foi cotejado.
 
 **Pressupostos do modelo** · `composition(ego, alters)` · Mantêm-se fixas as categorias X, X, X, Y dos interlocutores. Comparam-se as diferenças em relação à pessoa entrevistada com as diferenças entre pares de interlocutores. O segundo indicador é uma alternativa do projeto.
 
@@ -128,7 +128,7 @@ A diversidade depende de quem se compara. O cotejo independente do texto está p
 
 ## Reprodução
 
-Cada linha contém o identificador da referência, o nome do caso, os argumentos da função e o resultado esperado. As duas linguagens verificam 3 casos e 1 entrada inválida por obra, além de 95 variações de R05, F12 e R22. Proporções com denominador zero ficam indefinidas. A tolerância absoluta é de 10⁻¹².
+Cada linha contém o identificador da referência, o nome do caso, os argumentos da função e o resultado esperado. As duas linguagens verificam 3 casos e 1 entrada inválida por obra, além de 99 variações de R05, F12 e R22. Proporções com denominador zero ficam indefinidas. A tolerância absoluta é de 10⁻¹².
 
 ```sh
 python -B references/social-capital/studies/claims/theory/check.py

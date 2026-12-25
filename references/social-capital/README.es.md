@@ -12,7 +12,7 @@ Esta colección examina en qué condiciones los vínculos observados sirven como
 
 [Ediciones y alcance de la revisión](studies/review-05.tsv) · [Alcance de la revisión y participación de la IA](studies/claims/README.es.md#coverage)
 
-De las 28 obras principales del catálogo, Claude cotejó 19 con los textos originales u otras ediciones para la versión 05. Quedan 9 sin cotejo textual. También se aplazó el dictamen sobre 4 de los 11 ejemplos adicionales. La versión 06 está pendiente de revisión.
+De las 28 obras principales del catálogo, Claude cotejó 19 con los textos originales u otras ediciones para la versión 05. Quedan 9 sin cotejo textual. También se aplazó el dictamen sobre 4 de los 11 ejemplos adicionales. En la revisión de la versión 06 se consultó el texto u otra edición de 27 obras. La versión 07 vincula [120 argumentos](studies/arguments/README.es.md) con reglas y casos. Codex revisó la versión 07 de forma independiente y después volvió a examinar los puntos principales de la versión corregida. Las últimas correcciones solo han pasado comprobaciones internas.
 
 La concordancia entre implementaciones y la fidelidad de la transcripción se comprueban por separado. Se cotejan 7 campos de 5 obras con dos registros de lectura. En 3 pruebas se introduce el mismo error en ambas implementaciones.
 
@@ -29,6 +29,16 @@ Para comparar tipos de entrada y precisión se implementó R08 también en Rust.
 
 ```sh
 python -B references/social-capital/studies/ports/check.py
+```
+
+Dos enunciados de F02 y la comparación de R08 también se demostraron en AnTT. Un vínculo fuerte contiguo a otro vínculo fuerte no puede ser un puente, y si el tercer vínculo también es fuerte, los grupos de vínculos fuertes son camarillas. Una red de cuatro personas muestra que puede no ocurrir si el tercero es débil. Una demostración solo muestra que la conclusión se sigue de las premisas. No muestra que las personas actúen así ni que las obras se hayan leído correctamente.
+
+AnTT es el verificador de demostraciones incluido en [Rattle](https://github.com/anthropics/rattle), un lenguaje que Anthropic publicó con fines de investigación en diciembre de 2026. Las demostraciones se verificaron con la revisión `3237c14`, compilada en Linux. No hay ejecutables publicados y es necesario compilarlo, por lo que esta comprobación es opcional. Todavía no hay ningún programa escrito en Rattle.
+
+[Bridge](studies/ports/granovetter/src/Bridge.antt) · [Clique](studies/ports/granovetter/src/Clique.antt) · [Homophily](studies/ports/granovetter/src/Homophily.antt)
+
+```sh
+python -B references/social-capital/studies/ports/proofs.py path/to/rattle/antt
 ```
 
 ## Unidades de análisis y evidencia

@@ -63,7 +63,10 @@ def support(ties):
 
 
 def loan(sources, received):
-    """F10. Each potential lender has its own willingness and means to cover the loan."""
+    """F10. Each potential lender has its own willingness and means to cover the loan.
+
+    unlisted marks a loan that nobody on the list could have made. The list is then incomplete.
+    """
     require(bit(received))
     fields(sources, 3)
     unique(sources)
@@ -71,7 +74,8 @@ def loan(sources, received):
         require(bit(willing) and bit(means))
     willing_n = sum(w for _, w, _ in sources)
     can_fund = any(w and m for _, w, m in sources)
-    return dict(willing=willing_n, feasible=can_fund, received=bool(received))
+    return dict(willing=willing_n, feasible=can_fund, received=bool(received),
+                unlisted=bool(received) and not can_fund)
 
 
 def resources(contacts, used):

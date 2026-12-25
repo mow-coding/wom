@@ -31,7 +31,7 @@ python -B references/social-capital/studies/claims/check.py
 
 ## Cotejo das fontes da versão 05
 
-Foram cotejadas com os textos 19 das 28 obras principais. Restam 9 pendentes. Os níveis indicam o alcance do cotejo. As novas implementações da versão 06 passaram apenas por verificações internas. Ainda não houve revisão independente por outra IA ou por pesquisadores humanos.
+Foram cotejadas com os textos 19 das 28 obras principais. Restam 9 pendentes. Os níveis indicam o alcance do cotejo. A tabela mostra a situação na revisão da versão 05.
 
 **A / B / C / D / E / F** · Edição completa / trechos pertinentes / outra versão ou trechos limitados / resumo / referência ou citação indireta / sem verificação
 
@@ -47,3 +47,17 @@ Foram cotejadas com os textos 19 das 28 obras principais. Restam 9 pendentes. Os
 **D–F · +11** · R23 R24 R31/X03 R15 R32 F04 R28 R30
 
 [06 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#pt-br) · [Registro da revisão](../review-05.tsv)
+
+## Revisão da versão 06 e implementação da 07
+
+Na revisão da versão 06, as 28 obras foram relidas. De 23 foi consultada por inteiro a edição indicada e de 4, outra edição ou uma parte. O texto de C09 não pôde ser consultado. A partir das observações dessa revisão, a versão 07 vincula 120 argumentos a [regras e casos](../arguments/README.pt-BR.md).
+
+| Versão | Função | Ferramenta · modelo · nível de raciocínio |
+|---|---|---|
+| 06 | Implementação | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 06 | Revisão | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | Regras, casos, verificações, notas, tradução e verificação interna | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | Revisão independente | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | Mudanças após a revisão | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+
+O mesmo Claude revisou a versão anterior e implementou esta. O Codex revisou a versão 07 de forma independente e depois reexaminou os pontos principais da versão corrigida. As últimas correções passaram apenas por verificações internas.

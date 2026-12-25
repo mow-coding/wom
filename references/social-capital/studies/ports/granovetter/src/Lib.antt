@@ -1,0 +1,6 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- F02. Granovetter (1973), 1363-1365 and 1373-1376, as statements about any network.
+-- A theorem here follows from its hypotheses. Whether people behave so is an empirical question.
+pub mod Bridge
+pub mod Clique
+pub mod Homophily

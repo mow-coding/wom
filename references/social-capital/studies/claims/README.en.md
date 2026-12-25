@@ -31,7 +31,7 @@ python -B references/social-capital/studies/claims/check.py
 
 ## Source coverage for revision 05
 
-19 of 28 core works were compared with source texts. For 9 the comparison remains open. The levels below describe the reviewer’s access. The new implementations in 06 have passed internal checks only. No independent AI or human scholarly review has assessed this revision.
+19 of 28 core works were compared with source texts. For 9 the comparison remains open. The levels below describe the reviewer’s access. The table shows the state at the review of revision 05.
 
 **A / B / C / D / E / F** · Entire edition examined / relevant passages / other edition or limited passages / abstract / bibliography or secondary citation / unavailable
 
@@ -47,3 +47,17 @@ python -B references/social-capital/studies/claims/check.py
 **D–F · +11** · R23 R24 R31/X03 R15 R32 F04 R28 R30
 
 [06 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#en) · [Review record](../review-05.tsv)
+
+## Review of revision 06 and implementation of revision 07
+
+The review of revision 06 read the 28 works again. It checked the entire stated edition of 23 and another edition or part of 4. The text of C09 could not be checked. Following the findings of that review, revision 07 connects 120 arguments to [rules and cases](../arguments/README.en.md).
+
+| Revision | Role | Tool · model · reasoning effort |
+|---|---|---|
+| 06 | Implementation | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 06 | Review | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | Rules, cases, checks, notes, translation and self-checks | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | Independent review | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | Changes after the review | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+
+The same Claude reviewed the previous revision and implemented this one. Codex independently reviewed revision 07 and then re-examined the main points in the corrected version. The last corrections have had internal checks only.
