@@ -1,0 +1,103 @@
+{
+  "toolchain_commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "antt_sha256": "dee9d8687a06b05f75030ae4950b6d312e4580e064de880d61fd7fed69749aee",
+  "driver": "stage0 --unproved",
+  "programs": {
+    "overlap.rt": {
+      "source_sha256": "ce0b6318e4d5b290a46e61d5b5748e54070adbe4df154f3c611b77d7314194f7",
+      "binary_sha256": "2a2d29b02bf8a7e181ff1070388a00650081b75aac66e228c9d2826b08e61ecd",
+      "fixed": 14,
+      "grid": {
+        "H02": 4802
+      },
+      "exit_code": 0,
+      "contracts_verified": false,
+      "skipped_project": 0,
+      "front_skipped_core": 101,
+      "backend_uncompiled": 0
+    },
+    "measurement.rt": {
+      "source_sha256": "c344e2f158091ff982702fa21157c7a8033bc4faee7934696af97eeefc2e07a0",
+      "binary_sha256": "b0f993b7945fdc208890e0c10c2f3a9b7dc4d17168bfc82a9bd164a63839f6b0",
+      "fixed": 59,
+      "grid": {
+        "H15": 729,
+        "H30": 1024
+      },
+      "exit_code": 0,
+      "contracts_verified": false,
+      "skipped_project": 0,
+      "front_skipped_core": 101,
+      "backend_uncompiled": 0
+    },
+    "households.rt": {
+      "source_sha256": "384b4eeba66176591c4472f23f8e869d12faef23782596ee21ebeef0bf39fe97",
+      "binary_sha256": "7c783c98c9be609a4fffe3dd2eb89747b62c46853106494f460796194042a5c6",
+      "fixed": 194,
+      "grid": {},
+      "exit_code": 0,
+      "contracts_verified": false,
+      "skipped_project": 0,
+      "front_skipped_core": 101,
+      "backend_uncompiled": 0,
+      "cases": {
+        "family": 22,
+        "interval": 23,
+        "a02": 13,
+        "bound": 60,
+        "living": 8,
+        "change": 68
+      }
+    },
+    "indicators.rt": {
+      "source_sha256": "a6bfcc52eb2bcb64bc6f238abda6ed996cd25690f1eddf49f540435ad555fb5f",
+      "binary_sha256": "5a8146631b2099d5aac0a59c363b643c7a35f731ed6b6e4e6c164bf730493726",
+      "fixed": 225,
+      "grid": {},
+      "exit_code": 0,
+      "contracts_verified": false,
+      "skipped_project": 0,
+      "front_skipped_core": 101,
+      "backend_uncompiled": 0,
+      "cases": {
+        "contact": 12,
+        "screen": 11,
+        "marriage": 10,
+        "ratio_gate": 16,
+        "visits": 5,
+        "resources": 16,
+        "partner": 13,
+        "interaction": 12,
+        "mediation": 4,
+        "descriptions": 4,
+        "rest_choice": 9,
+        "residence": 9,
+        "period": 17,
+        "generations": 13,
+        "retirement": 27,
+        "provider": 4,
+        "isolated": 11,
+        "overlap": 32
+      }
+    },
+    "main.rt": {
+      "source_sha256": "7b66c12adeb2894c388fecfc2c264c1c5c80a3760dfc99abed1c3e5a915ed93a",
+      "binary_sha256": "6c17562faf0d9a159d3ed9fe6c12f07a5b4bdc637a468b4c75d09889270bcfae",
+      "fixed": 148,
+      "grid": {},
+      "exit_code": 0,
+      "contracts_verified": false,
+      "skipped_project": 0,
+      "front_skipped_core": 101,
+      "backend_uncompiled": 0,
+      "cases": {
+        "rest_item": 99,
+        "rest_sum": 6,
+        "span": 5,
+        "orientation": 11,
+        "contact_class": 20,
+        "adequate": 7
+      }
+    }
+  }
+}

@@ -43,3 +43,5 @@ python -B check.py
 ```
 
 [OpenAI Codex · `gpt-6.3-astra` · `ultra` · 판본별 검토와 AI 기여](../../../../RESEARCH.md#ko)
+
+[05판 전체의 검토 단계](../../../../RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (초기 대조), `medium` (작업 중단·상태 정리) · `claude-opus-5-6` · `high` (추가 대조·최종 판정)

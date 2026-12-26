@@ -6,6 +6,7 @@ wom（読み方は「オーム」）は、社会科学の文献に示された�
 
 ## 研究資料
 
+- [社会関係と健康](references/health-networks/README.ja.md) · [文献34件と検証例](references/health-networks/STUDIES.ja.md) · [08](RESEARCH.md#ja-08)
 - [社会ネットワークの測定と推論](references/social-capital/README.ja.md)
 - [論文の主張と実行可能な反例](references/social-capital/studies/claims/README.ja.md)
 - [28編から選んだ120の議論](references/social-capital/studies/arguments/README.ja.md)
@@ -27,6 +28,13 @@ python -B references/social-capital/studies/claims/check.py
 ## 検証と参加
 
 [検証範囲とAIの担当](RESEARCH.md#ja) · [参加方法](CONTRIBUTING.md#ja) · [引用情報](CITATION.cff) · [利用条件](LICENSING.md#ja)
+
+実装と検証の担当は版ごとに異なる。
+
+- [01](RESEARCH.md#ja-01) · OpenAI Codex · `gpt-6.3-astra` · `high` → `ultra`
+- [02–08](RESEARCH.md#ja-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [05](RESEARCH.md#ja-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (中断・引き継ぎのみ)
+- [05–08](RESEARCH.md#ja-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 研究上の主張を引用する際は、原著と訂正の有無を確認してください。コードの引用にはコミットと事例IDを明記してください。
 

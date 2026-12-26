@@ -73,4 +73,6 @@ python -B references/social-capital/studies/core/check.py
 
 The optional [networkx_check.py](networkx_check.py) compared 2,916 F02 edges and 1,024 F08 networks with NetworkX 3.6.1. Path length ignores tie strength. Agreement between programs leaves source interpretation and measurement validity open to review.
 
-Implementation, analysis, translation and internal checks · [OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#en)
+- [Implementation, commentary, translation and internal checks for 06](../../../../RESEARCH.md#en-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Review of 06 and implementation of 07](../../../../RESEARCH.md#en-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Independent review of 07](../../../../RESEARCH.md#en-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

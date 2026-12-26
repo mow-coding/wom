@@ -140,3 +140,8 @@ python references/social-capital/twins.py
 書誌情報を修正したら、[生成プログラム](build.py) を `--check` なしで実行します。この検査では、論文の結論が妥当かどうかや、外部リンクが現在も開けるかどうかは判定しません。
 
 研究者が研究課題と対象範囲を定めた。OpenAI Codex の主セッションと3つの補助セッションは、いずれも `gpt-6.3-astra`（推論レベル `ultra`）を使用し、文献の選定、各主張と出典の照合、事例の設計、実装、翻訳および自己検証を分担した。 05の初回公開時点では、Claude および外部の研究者による独立した検証は完了していなかった。 [研究記録とAIの設定](../../RESEARCH.md#ja)
+
+05版の初回公開後、Anthropic Claude Code が原文と実装を照合した。`claude-fable-5-2` は `max` で初期検証を担当し、`medium` は作業の中断と進捗の記録にのみ用いた。`claude-opus-5-6` は `high` で追加の照合と反例の検討を行い、最終判断を報告書にまとめた。 [05版の原文照合の範囲](../../RESEARCH.md#ja-05)
+
+- [06版の検証と07版の実装](../../RESEARCH.md#ja-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [07版の独立検証](../../RESEARCH.md#ja-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

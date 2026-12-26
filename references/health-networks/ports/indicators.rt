@@ -1,0 +1,388 @@
+// SPDX-License-Identifier: Apache-2.0
+//! Bounded projections. See coverage.tsv for each observation unit and precondition.
+#![dialect(Rust)]
+
+// H02/H05. Published alternative codings, not claimed as their monthly conversion.
+// Hundreds: tie absent. Tens: at least monthly. Units: ordinal score, 10 for first.
+pub fn contact(k: u32) -> u32 {
+    if k == 0 || k > 10 { return 999; }
+    if k == 10 { return 101; }
+    if k == 9 { return 2; }
+    if k >= 6 { return k - 3; }
+    if k == 1 { return 20; }
+    if k == 2 { return 18; }
+    if k == 3 { return 19; }
+    if k == 4 { return 16; }
+    17
+}
+
+// H03. Screen on estimated MoCA, not on unconverted survey scores.
+pub fn screen(raw: u32, x: u32) -> u32 {
+    if raw > 1 || x > 30 { return 99; }
+    if raw == 1 { if x > 20 { return 99; } return 0; }
+    if x < 18 { return 1; }
+    if x <= 22 { return 2; }
+    3
+}
+
+// H04. History reduced to first dissolution kind, count, current marriage.
+// kind: 0 none, 1 divorce, 2 widowhood.
+pub fn marriage(n: u32, kind: u32, current: u32) -> u32 {
+    if current > 1 || kind > 2 { return 99; }
+    if n == 0 { if kind != 0 { return 99; } return current; }
+    if kind == 0 { return 99; }
+    if n >= 2 { return 6 + current; }
+    2 * kind + current
+}
+
+// H05. Ratio admissibility. Equal row counts alone do not identify a sample.
+pub fn ratio_gate(n: u32, m: u32, same_sample: u32, same_model: u32, nonzero: u32) -> u32 {
+    if n == 0 || m == 0 || same_sample > 1 || same_model > 1 || nonzero > 1 { return 99; }
+    if n != m { return 0; }
+    same_sample * same_model * nonzero
+}
+
+// H06. Maternal predicted ideation in tenths of a percent, by youth reports.
+pub fn visits(incoming: u32, outgoing: u32) -> u32 {
+    if incoming > 1 || outgoing > 1 { return 99; }
+    if incoming == 1 { if outgoing == 1 { return 21; } return 22; }
+    if outgoing == 1 { return 24; }
+    27
+}
+
+// H09. Only the no-partner, no-child cell pools young and adult extras.
+pub fn resources(p: u32, c: u32, extra: u32) -> u32 {
+    if p > 1 || c > 1 || extra > 3 { return 99; }
+    if extra == 3 { return 98; }
+    if p + c == 0 && extra != 0 { return 3; }
+    100 * p + 10 * c + extra
+}
+
+// H10. Valid denominator of positive-quality scale, including named-partner item.
+pub fn partner(other: u32, answered: u32, linked: u32) -> u32 {
+    if other > 4 || answered > 1 || linked > 1 { return 99; }
+    other + answered * linked
+}
+
+// H13. Two occasions. Return both centered first contributions multiplied by 4,
+// shifted by 25. Equal output digits mean the two orders agree on occasion 1.
+pub fn interaction(x: u32, y: u32, a: u32, b: u32) -> u32 {
+    if x > 1 || y > 1 || a > 10 || b > 10 { return 9999; }
+    let first = 25 + 2 * x * a - 2 * y * b;
+    let second = 25 + x * a + y * b - x * b - y * a;
+    100 * first + second
+}
+
+// H14. Reported conditional indirect-effect point estimate in millionths.
+// Add 100000 for signed storage, add 1000000 if CI contains zero.
+pub fn mediation(female: u32, reverse: u32) -> u32 {
+    if female > 1 || reverse > 1 { return 9999999; }
+    let effect = (423 - 363 * female) * 135;
+    let base = 100000 + female * 1000000;
+    if reverse == 1 { base - effect } else { base + effect }
+}
+
+// H17. Abstract countermodel, not an empirical grouping. Bits A,B,C = 1,2,4.
+pub fn descriptions(s: u32, d: u32) -> u32 {
+    if s > 1 || d > 1 { return 99; }
+    if s == 0 { return 4; }
+    if d == 1 { return 6; }
+    1
+}
+
+// H18. Usually alone, prefers alone. 2 is unknown. 0 with, 1 unwilling, 2 willing.
+pub fn rest_choice(alone: u32, prefers: u32) -> u32 {
+    if alone > 2 || prefers > 2 { return 99; }
+    if alone == 0 { return 0; }
+    if alone == 2 || prefers == 2 { return 98; }
+    1 + prefers
+}
+
+// H20. Direction: 0 stable, 1 pre, 2 post. Transition month 0 is ambiguous.
+pub fn period(direction: u32, months: u32) -> u32 {
+    if direction > 2 { return 99; }
+    if direction == 0 { if months != 0 { return 99; } return 0; }
+    if months == 0 { return 98; }
+    let d = 10 * direction;
+    if months <= 12 { return d + 1; }
+    if months <= 36 { return d + 2; }
+    if months <= 84 { return d + 3; }
+    d + 4
+}
+
+// H21. Crossing partner status with other co-residents.
+pub fn residence(p: u32, extra: u32) -> u32 {
+    if p > 2 || extra > 2 { return 99; }
+    if p == 2 || extra == 2 { return 98; }
+    2 * p + extra
+}
+
+// H22. Grandchild ages for a nonempty list anchored to the focal respondent.
+pub fn generations(child: u32, youngest: u32, oldest: u32) -> u32 {
+    if child > 1 || youngest > oldest { return 99; }
+    if child == 0 { return 0; }
+    if oldest < 18 { return 1; }
+    if youngest >= 19 { return 2; }
+    98
+}
+
+// H26. Prior employment, current paid employment, active search. 2 missing.
+pub fn retirement(prior: u32, paid: u32, search: u32) -> u32 {
+    if prior > 2 || paid > 2 || search > 2 { return 99; }
+    if prior != 1 || paid == 2 { return 98; }
+    if paid == 1 { return 0; }
+    if search == 2 { return 98; }
+    if search == 1 { return 1; }
+    2
+}
+
+// H27. One named provider. Flags encode outside household, outside family.
+pub fn provider(kin: u32, home: u32) -> u32 {
+    if kin > 1 || home > 1 { return 99; }
+    3 - 2 * kin - home
+}
+
+// H28. Any expected support rules out absence on all three dimensions.
+pub fn isolated(yes: u32, missing: u32) -> u32 {
+    if yes > 3 || missing > 3 { return 99; }
+    if yes + missing > 3 { return 99; }
+    if yes > 0 { return 0; }
+    if missing > 0 { return 98; }
+    1
+}
+
+// H33. Main companion is a proxy, never an extra observation.
+pub fn overlap(companion: u32, present: u32, missing: u32) -> u32 {
+    if companion == 0 || companion > 6 || present > 3 || missing > 3 { return 99; }
+    if present + missing > 3 { return 99; }
+    11 * present + missing
+}
+
+fn main() -> u8 {
+    if contact(1) != 20 { return 1; }
+    if contact(2) != 18 { return 2; }
+    if contact(3) != 19 { return 3; }
+    if contact(4) != 16 { return 4; }
+    if contact(5) != 17 { return 5; }
+    if contact(6) != 3 { return 6; }
+    if contact(7) != 4 { return 7; }
+    if contact(8) != 5 { return 8; }
+    if contact(9) != 2 { return 9; }
+    if contact(10) != 101 { return 10; }
+    if contact(0) != 999 { return 11; }
+    if contact(11) != 999 { return 12; }
+    if screen(0, 0) != 1 { return 13; }
+    if screen(0, 17) != 1 { return 14; }
+    if screen(0, 18) != 2 { return 15; }
+    if screen(0, 22) != 2 { return 16; }
+    if screen(0, 23) != 3 { return 17; }
+    if screen(0, 30) != 3 { return 18; }
+    if screen(1, 0) != 0 { return 19; }
+    if screen(1, 18) != 0 { return 20; }
+    if screen(1, 20) != 0 { return 21; }
+    if screen(0, 31) != 99 { return 22; }
+    if screen(1, 21) != 99 { return 23; }
+    if marriage(0, 0, 0) != 0 { return 24; }
+    if marriage(0, 0, 1) != 1 { return 25; }
+    if marriage(1, 1, 0) != 2 { return 26; }
+    if marriage(1, 1, 1) != 3 { return 27; }
+    if marriage(1, 2, 0) != 4 { return 28; }
+    if marriage(1, 2, 1) != 5 { return 29; }
+    if marriage(2, 1, 0) != 6 { return 30; }
+    if marriage(2, 2, 1) != 7 { return 31; }
+    if marriage(2, 1, 1) != 7 { return 32; }
+    if marriage(1, 0, 1) != 99 { return 33; }
+    if ratio_gate(20, 20, 0, 0, 0) != 0 { return 34; }
+    if ratio_gate(20, 20, 0, 0, 1) != 0 { return 35; }
+    if ratio_gate(20, 20, 0, 1, 0) != 0 { return 36; }
+    if ratio_gate(20, 20, 0, 1, 1) != 0 { return 37; }
+    if ratio_gate(20, 20, 1, 0, 0) != 0 { return 38; }
+    if ratio_gate(20, 20, 1, 0, 1) != 0 { return 39; }
+    if ratio_gate(20, 20, 1, 1, 0) != 0 { return 40; }
+    if ratio_gate(20, 20, 1, 1, 1) != 1 { return 41; }
+    if ratio_gate(20, 21, 0, 0, 0) != 0 { return 42; }
+    if ratio_gate(20, 21, 0, 0, 1) != 0 { return 43; }
+    if ratio_gate(20, 21, 0, 1, 0) != 0 { return 44; }
+    if ratio_gate(20, 21, 0, 1, 1) != 0 { return 45; }
+    if ratio_gate(20, 21, 1, 0, 0) != 0 { return 46; }
+    if ratio_gate(20, 21, 1, 0, 1) != 0 { return 47; }
+    if ratio_gate(20, 21, 1, 1, 0) != 0 { return 48; }
+    if ratio_gate(20, 21, 1, 1, 1) != 0 { return 49; }
+    if visits(0, 0) != 27 { return 50; }
+    if visits(0, 1) != 24 { return 51; }
+    if visits(1, 0) != 22 { return 52; }
+    if visits(1, 1) != 21 { return 53; }
+    if resources(0, 0, 0) != 0 { return 54; }
+    if resources(0, 0, 1) != 3 { return 55; }
+    if resources(0, 0, 2) != 3 { return 56; }
+    if resources(0, 0, 3) != 98 { return 57; }
+    if resources(0, 1, 0) != 10 { return 58; }
+    if resources(0, 1, 1) != 11 { return 59; }
+    if resources(0, 1, 2) != 12 { return 60; }
+    if resources(0, 1, 3) != 98 { return 61; }
+    if resources(1, 0, 0) != 100 { return 62; }
+    if resources(1, 0, 1) != 101 { return 63; }
+    if resources(1, 0, 2) != 102 { return 64; }
+    if resources(1, 0, 3) != 98 { return 65; }
+    if resources(1, 1, 0) != 110 { return 66; }
+    if resources(1, 1, 1) != 111 { return 67; }
+    if resources(1, 1, 2) != 112 { return 68; }
+    if resources(1, 1, 3) != 98 { return 69; }
+    if partner(0, 0, 0) != 0 { return 70; }
+    if partner(0, 0, 1) != 0 { return 71; }
+    if partner(0, 1, 0) != 0 { return 72; }
+    if partner(0, 1, 1) != 1 { return 73; }
+    if partner(3, 0, 0) != 3 { return 74; }
+    if partner(3, 0, 1) != 3 { return 75; }
+    if partner(3, 1, 0) != 3 { return 76; }
+    if partner(3, 1, 1) != 4 { return 77; }
+    if partner(4, 0, 0) != 4 { return 78; }
+    if partner(4, 0, 1) != 4 { return 79; }
+    if partner(4, 1, 0) != 4 { return 80; }
+    if partner(4, 1, 1) != 5 { return 81; }
+    if interaction(0, 0, 0, 1) != 2525 { return 82; }
+    if interaction(0, 0, 8, 2) != 2525 { return 83; }
+    if interaction(0, 0, 10, 10) != 2525 { return 84; }
+    if mediation(0, 0) != 157105 { return 85; }
+    if descriptions(0, 0) != 4 { return 86; }
+    if interaction(0, 1, 0, 1) != 2326 { return 87; }
+    if interaction(0, 1, 8, 2) != 2119 { return 88; }
+    if interaction(0, 1, 10, 10) != 525 { return 89; }
+    if mediation(0, 1) != 42895 { return 90; }
+    if descriptions(0, 1) != 4 { return 91; }
+    if interaction(1, 0, 0, 1) != 2524 { return 92; }
+    if interaction(1, 0, 8, 2) != 4131 { return 93; }
+    if interaction(1, 0, 10, 10) != 4525 { return 94; }
+    if mediation(1, 0) != 1108100 { return 95; }
+    if descriptions(1, 0) != 1 { return 96; }
+    if interaction(1, 1, 0, 1) != 2325 { return 97; }
+    if interaction(1, 1, 8, 2) != 3725 { return 98; }
+    if interaction(1, 1, 10, 10) != 2525 { return 99; }
+    if mediation(1, 1) != 1091900 { return 100; }
+    if descriptions(1, 1) != 6 { return 101; }
+    if rest_choice(0, 0) != 0 { return 102; }
+    if residence(0, 0) != 0 { return 103; }
+    if rest_choice(0, 1) != 0 { return 104; }
+    if residence(0, 1) != 1 { return 105; }
+    if rest_choice(0, 2) != 0 { return 106; }
+    if residence(0, 2) != 98 { return 107; }
+    if rest_choice(1, 0) != 1 { return 108; }
+    if residence(1, 0) != 2 { return 109; }
+    if rest_choice(1, 1) != 2 { return 110; }
+    if residence(1, 1) != 3 { return 111; }
+    if rest_choice(1, 2) != 98 { return 112; }
+    if residence(1, 2) != 98 { return 113; }
+    if rest_choice(2, 0) != 98 { return 114; }
+    if residence(2, 0) != 98 { return 115; }
+    if rest_choice(2, 1) != 98 { return 116; }
+    if residence(2, 1) != 98 { return 117; }
+    if rest_choice(2, 2) != 98 { return 118; }
+    if residence(2, 2) != 98 { return 119; }
+    if period(0, 0) != 0 { return 120; }
+    if period(1, 0) != 98 { return 121; }
+    if period(1, 1) != 11 { return 122; }
+    if period(1, 12) != 11 { return 123; }
+    if period(1, 13) != 12 { return 124; }
+    if period(1, 36) != 12 { return 125; }
+    if period(1, 37) != 13 { return 126; }
+    if period(1, 84) != 13 { return 127; }
+    if period(1, 85) != 14 { return 128; }
+    if period(2, 0) != 98 { return 129; }
+    if period(2, 1) != 21 { return 130; }
+    if period(2, 12) != 21 { return 131; }
+    if period(2, 13) != 22 { return 132; }
+    if period(2, 36) != 22 { return 133; }
+    if period(2, 37) != 23 { return 134; }
+    if period(2, 84) != 23 { return 135; }
+    if period(2, 85) != 24 { return 136; }
+    if generations(0, 4, 17) != 0 { return 137; }
+    if generations(0, 17, 18) != 0 { return 138; }
+    if generations(0, 18, 18) != 0 { return 139; }
+    if generations(0, 18, 19) != 0 { return 140; }
+    if generations(0, 17, 21) != 0 { return 141; }
+    if generations(0, 19, 21) != 0 { return 142; }
+    if generations(1, 4, 17) != 1 { return 143; }
+    if generations(1, 17, 18) != 98 { return 144; }
+    if generations(1, 18, 18) != 98 { return 145; }
+    if generations(1, 18, 19) != 98 { return 146; }
+    if generations(1, 17, 21) != 98 { return 147; }
+    if generations(1, 19, 21) != 2 { return 148; }
+    if retirement(0, 0, 0) != 98 { return 149; }
+    if retirement(0, 0, 1) != 98 { return 150; }
+    if retirement(0, 0, 2) != 98 { return 151; }
+    if retirement(0, 1, 0) != 98 { return 152; }
+    if retirement(0, 1, 1) != 98 { return 153; }
+    if retirement(0, 1, 2) != 98 { return 154; }
+    if retirement(0, 2, 0) != 98 { return 155; }
+    if retirement(0, 2, 1) != 98 { return 156; }
+    if retirement(0, 2, 2) != 98 { return 157; }
+    if retirement(1, 0, 0) != 2 { return 158; }
+    if retirement(1, 0, 1) != 1 { return 159; }
+    if retirement(1, 0, 2) != 98 { return 160; }
+    if retirement(1, 1, 0) != 0 { return 161; }
+    if retirement(1, 1, 1) != 0 { return 162; }
+    if retirement(1, 1, 2) != 0 { return 163; }
+    if retirement(1, 2, 0) != 98 { return 164; }
+    if retirement(1, 2, 1) != 98 { return 165; }
+    if retirement(1, 2, 2) != 98 { return 166; }
+    if retirement(2, 0, 0) != 98 { return 167; }
+    if retirement(2, 0, 1) != 98 { return 168; }
+    if retirement(2, 0, 2) != 98 { return 169; }
+    if retirement(2, 1, 0) != 98 { return 170; }
+    if retirement(2, 1, 1) != 98 { return 171; }
+    if retirement(2, 1, 2) != 98 { return 172; }
+    if retirement(2, 2, 0) != 98 { return 173; }
+    if retirement(2, 2, 1) != 98 { return 174; }
+    if retirement(2, 2, 2) != 98 { return 175; }
+    if provider(0, 0) != 3 { return 176; }
+    if provider(0, 1) != 2 { return 177; }
+    if provider(1, 0) != 1 { return 178; }
+    if provider(1, 1) != 0 { return 179; }
+    if isolated(0, 0) != 1 { return 180; }
+    if overlap(1, 0, 0) != 0 { return 181; }
+    if overlap(3, 0, 0) != 0 { return 182; }
+    if overlap(6, 0, 0) != 0 { return 183; }
+    if isolated(0, 1) != 98 { return 184; }
+    if overlap(1, 0, 1) != 1 { return 185; }
+    if overlap(3, 0, 1) != 1 { return 186; }
+    if overlap(6, 0, 1) != 1 { return 187; }
+    if isolated(0, 2) != 98 { return 188; }
+    if overlap(1, 0, 2) != 2 { return 189; }
+    if overlap(3, 0, 2) != 2 { return 190; }
+    if overlap(6, 0, 2) != 2 { return 191; }
+    if isolated(0, 3) != 98 { return 192; }
+    if overlap(1, 0, 3) != 3 { return 193; }
+    if overlap(3, 0, 3) != 3 { return 194; }
+    if overlap(6, 0, 3) != 3 { return 195; }
+    if isolated(1, 0) != 0 { return 196; }
+    if overlap(1, 1, 0) != 11 { return 197; }
+    if overlap(3, 1, 0) != 11 { return 198; }
+    if overlap(6, 1, 0) != 11 { return 199; }
+    if isolated(1, 1) != 0 { return 200; }
+    if overlap(1, 1, 1) != 12 { return 201; }
+    if overlap(3, 1, 1) != 12 { return 202; }
+    if overlap(6, 1, 1) != 12 { return 203; }
+    if isolated(1, 2) != 0 { return 204; }
+    if overlap(1, 1, 2) != 13 { return 205; }
+    if overlap(3, 1, 2) != 13 { return 206; }
+    if overlap(6, 1, 2) != 13 { return 207; }
+    if isolated(2, 0) != 0 { return 208; }
+    if overlap(1, 2, 0) != 22 { return 209; }
+    if overlap(3, 2, 0) != 22 { return 210; }
+    if overlap(6, 2, 0) != 22 { return 211; }
+    if isolated(2, 1) != 0 { return 212; }
+    if overlap(1, 2, 1) != 23 { return 213; }
+    if overlap(3, 2, 1) != 23 { return 214; }
+    if overlap(6, 2, 1) != 23 { return 215; }
+    if isolated(3, 0) != 0 { return 216; }
+    if overlap(1, 3, 0) != 33 { return 217; }
+    if overlap(3, 3, 0) != 33 { return 218; }
+    if overlap(6, 3, 0) != 33 { return 219; }
+    if visits(1, 2) != 99 { return 220; }
+    if partner(5, 0, 0) != 99 { return 221; }
+    if isolated(2, 2) != 99 { return 222; }
+    if overlap(0, 1, 0) != 99 { return 223; }
+    if overlap(3, 2, 2) != 99 { return 224; }
+    if generations(1, 19, 12) != 99 { return 225; }
+    0
+}

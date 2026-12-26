@@ -49,3 +49,5 @@ python examples/02-third-party/check.py
 **Next empirical question.** Among people with the same network position, who was asked to mediate, who tried, and who had authority to decide? Those are three different observations.
 
 [Sources, edition checks and AI contributions](SOURCES.md#en) · [Back to wom](../../README.en.md)
+
+[Implementation and review](../../RESEARCH.md#en-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · the lead and five supporting sessions

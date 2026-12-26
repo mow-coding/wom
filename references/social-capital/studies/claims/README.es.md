@@ -35,6 +35,10 @@ Se cotejaron 19 de las 28 obras principales con los textos. Quedan 9 pendientes.
 
 **A / B / C / D / E / F** · Edición completa / pasajes pertinentes / otra versión o fragmentos limitados / resumen / referencia o cita indirecta / sin verificar
 
+Tras la publicación de la versión 05, Anthropic Claude Code cotejó la implementación con las fuentes. `claude-fable-5-2` utilizó `max` para la revisión inicial y `medium` solo para interrumpir el trabajo y documentar su estado. `claude-opus-5-6` utilizó `high` para ampliar el cotejo, examinar contraejemplos y emitir el dictamen final.
+
+De las 28 obras principales, Fable realizó el primer cotejo de 7 y Opus el de 12. Opus verificó los hallazgos de esas 7 obras y cotejó también 3 de los 11 casos adicionales. [Contribuciones por versión](../../../../RESEARCH.md#es-05)
+
 [05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/mow-coding/wom/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
 
 | 05 | A | B | C | D | E | F |
@@ -45,8 +49,6 @@ Se cotejaron 19 de las 28 obras principales con los textos. Quedan 9 pendientes.
 **D–F · 28** · F12 R03 C01 C02 C05 C07 C09 C15 C11
 
 **D–F · +11** · R23 R24 R31/X03 R15 R32 F04 R28 R30
-
-[06 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#es) · [Registro de revisión](../review-05.tsv)
 
 ## Revisión de la versión 06 e implementación de la 07
 
@@ -61,3 +63,5 @@ La revisión de la versión 06 abarcó 28 obras. De 23 se consultó completa la 
 | 07 | Cambios tras la revisión | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
 El mismo Claude revisó la versión anterior e implementó esta. El alcance de la revisión y los participantes de la versión 07 figuran en el [registro de investigación](../../../../RESEARCH.md#es).
+
+Tras la tercera revisión, Opus introdujo correcciones y añadió la implementación de R08 en Rattle. En la versión publicada `03535d7`, la sesión principal de Codex y una sesión de apoyo comprobaron algunos cálculos, parte de la documentación y el código de R08 compatible con Rust. No recompilaron Rattle ni repitieron el cotejo íntegro de las fuentes. [Contribuciones por versión](../../../../RESEARCH.md#es-07)

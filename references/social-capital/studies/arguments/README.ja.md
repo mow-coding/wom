@@ -328,4 +328,6 @@ python -B references/social-capital/studies/arguments/test_mutations.py
 | 07 | 三度の独立検証 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | 検証結果の反映 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-同じClaudeが前の版を検証し、今回の版を実装した。Codexは07版を三度検証した。一度目は120項目すべて、残りは一部の論点を扱った。三度目の検証後の修正は自己検証だけを経ている。
+同じClaudeが前の版を検証し、今回の版を実装した。Codexは07版を三度検証した。一度目は120項目すべて、残りは一部の論点を扱った。
+
+第3回の検証後、Opus が修正を加え、R08 を Rattle で実装した。公開版 `03535d7` について、Codex の主セッションと補助セッション1件が計算と文書の一部、R08 の Rust 互換コードを確認した。Rattle の再コンパイルと全原文の再照合は行っていない。 [版ごとの担当記録](../../../../RESEARCH.md#ja-07)

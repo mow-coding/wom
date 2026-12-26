@@ -26,7 +26,7 @@
 
 [C13](CATALOGUE.md#c13)의 결론을 적용해 보자. 두 사람이 같은 환경 변화에 반응했을 수도 있고 처음부터 비슷한 사람끼리 친구가 됐을 수도 있다. 함께 변했다는 관찰만으로 한 사람의 금연이 다른 사람의 흡연을 바꿨다고 결론 내리기 어렵다.
 
-[← 참고문헌으로 돌아가기](README.md)
+[← 참고문헌으로 돌아가기](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
 
 <a name="en"></a>
 
@@ -52,7 +52,7 @@ In Model 2, residents of low-trust states had 1.41 times the odds of reporting f
 
 Consider the conclusion of [C13](CATALOGUE.md#c13). Both friends might have responded to a shared change in their environment, or similar people might have become friends in the first place. The timing alone cannot establish that one friend influenced the other.
 
-[← Back to the references](README.en.md)
+[← Back to the references](README.en.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
 
 <a name="ja"></a>
 
@@ -78,7 +78,7 @@ Consider the conclusion of [C13](CATALOGUE.md#c13). Both friends might have resp
 
 [C13](CATALOGUE.md#c13) の結論を踏まえると、二人が共通の環境の変化に反応した可能性も、もともと似た人同士が友人になった可能性もある。同じ時期に変化したという観察だけでは、一方の禁煙が他方の行動を変えたとはいえない。
 
-[← 参考文献に戻る](README.ja.md)
+[← 参考文献に戻る](README.ja.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ja-03)
 
 <a name="es"></a>
 
@@ -104,7 +104,7 @@ En el modelo 2, la razón de momios de declarar una salud regular o mala fue de 
 
 Según la conclusión de [C13](CATALOGUE.md#c13), cabe considerar un cambio ambiental compartido o la tendencia a entablar amistad entre personas similares. La simultaneidad por sí sola no demuestra influencia.
 
-[← Volver a las referencias](README.es.md)
+[← Volver a las referencias](README.es.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#es-03)
 
 <a name="pt-br"></a>
 
@@ -130,4 +130,4 @@ No modelo 2, a razão de chances de relatar saúde regular ou ruim foi de 1,41 a
 
 A conclusão de [C13](CATALOGUE.md#c13) sugere considerar mudanças ambientais compartilhadas e a tendência de pessoas semelhantes se tornarem amigas. A simultaneidade, por si só, não demonstra influência.
 
-[← Voltar às referências](README.pt-BR.md)
+[← Voltar às referências](README.pt-BR.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#pt-br-03)

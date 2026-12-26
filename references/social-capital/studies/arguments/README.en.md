@@ -328,4 +328,6 @@ These checks cannot notice a note whose meaning has been reversed. The same impl
 | 07 | Three independent reviews | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | Changes after the review | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-The same Claude reviewed the previous revision and implemented this one. Codex reviewed revision 07 three times. The first review covered all 120 entries and the others selected points. Changes made after the third have had internal checks only.
+The same Claude reviewed the previous revision and implemented this one. Codex reviewed revision 07 three times. The first review covered all 120 entries and the others selected points.
+
+After the third review, Opus made corrections and added the Rattle implementation of R08. On published revision `03535d7`, the lead Codex session and one supporting session checked selected calculations, documentation and the Rust-compatible code for R08. They did not recompile Rattle or repeat the full source review. [Contributions by revision](../../../../RESEARCH.md#en-07)

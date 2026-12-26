@@ -158,3 +158,5 @@ Brashears, Brashears & Harder (2020) · *Where you are, what you want, and what 
 ---
 
 연구자가 범위를 정했다. OpenAI Codex(`gpt-6.3-astra`, 추론 수준 `ultra`)가 해설·번역·구현과 자체 검사를 맡았다. 두 언어의 일치는 원자료 재분석을 뜻하지 않는다. [검토자별 모델·추론 수준과 원문 대조 범위](../../../../RESEARCH.md#ko)를 별도로 기록했다.
+
+[05판 전체의 검토 단계](../../../../RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (초기 대조), `medium` (작업 중단·상태 정리) · `claude-opus-5-6` · `high` (추가 대조·최종 판정)

@@ -14,6 +14,8 @@
 
 연구자가 주제와 공개 원칙을 정했습니다. OpenAI Codex가 가설·문헌 대조·구현·번역과 검사를 분담했고 별도 Codex 검토에서 상수 예측과의 비교를 추가했습니다. Claude와 외부 전문가의 검토는 받지 않았습니다. 아래에 서지와 실행 환경을 기록합니다.
 
+[구현과 검토](../../RESEARCH.md#ko-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · 실행 기록에서 주 세션과 보조 세션 5개의 설정을 확인했다.
+
 [← wom](README.md)
 
 <a name="en"></a>
@@ -27,6 +29,8 @@
 **A direct citation.** Before hypothesis 2, Opper and Zou [4] cite Simmel p. 170 in a discussion of how mutual contacts can bring a different perspective. Their measure of embeddedness is Burt’s contact-specific constraint. Our example measures betweenness. We did not reproduce their empirical results. For [5–6] we checked only citation links.
 
 The initiator selected the topic and disclosure rules. OpenAI Codex sessions developed the hypothesis, audited sources, implemented, translated and tested. A separate Codex review prompted the constant-prediction comparison. No Claude or external expert review. References and environment follow.
+
+[Implementation and review](../../RESEARCH.md#en-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · Session records confirm the settings for the lead and five supporting sessions.
 
 [← wom](README.en.md)
 
@@ -42,6 +46,8 @@ The initiator selected the topic and disclosure rules. OpenAI Codex sessions dev
 
 発案者が主題と公開方針を決め、OpenAI Codex が仮説、文献照合、実装、翻訳、検査を担当しました。別の Codex による検討を受け、同じ回答を返す規則との比較を加えました。Claude と外部専門家による査読はありません。書誌と環境は下記のとおりです。
 
+[実装と検証](../../RESEARCH.md#ja-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · 主セッションと補助セッション5件の設定を実行記録で確認した。
+
 [← wom](README.ja.md)
 
 <a name="es"></a>
@@ -56,6 +62,8 @@ The initiator selected the topic and disclosure rules. OpenAI Codex sessions dev
 
 Quien inició el proyecto eligió el tema y las reglas de publicación. OpenAI Codex se encargó de la hipótesis, las fuentes, la implementación, las traducciones y las pruebas. Otra revisión de Codex motivó la comparación con una respuesta constante. No hubo revisión de Claude ni de especialistas externos. Las fuentes y el entorno figuran abajo.
 
+[Implementación y revisión](../../RESEARCH.md#es-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · Los registros confirman la configuración de la sesión principal y de las cinco sesiones de apoyo.
+
 [← wom](README.es.md)
 
 <a name="pt-br"></a>
@@ -69,6 +77,8 @@ Quien inició el proyecto eligió el tema y las reglas de publicación. OpenAI C
 **Citação direta.** Antes da hipótese 2, Opper e Zou [4] citam a p. 170 de Simmel ao discutir como contatos em comum podem trazer outra perspectiva. Medem a inserção de um contato na rede pela restrição específica de Burt. Nosso exemplo mede intermediação. Não reproduzimos os resultados empíricos. Em [5–6] conferimos apenas os vínculos de citação.
 
 Quem iniciou o projeto escolheu o tema e as regras de publicação. O OpenAI Codex cuidou da hipótese, das fontes, da implementação, das traduções e dos testes. Outra revisão do Codex motivou a comparação com uma resposta constante. Não houve revisão do Claude nem de especialistas externos. As fontes e o ambiente estão abaixo.
+
+[Implementação e revisão](../../RESEARCH.md#pt-br-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · Os registros confirmam a configuração da sessão principal e das cinco sessões de apoio.
 
 [← wom](README.pt-BR.md)
 
@@ -88,4 +98,4 @@ Quem iniciou o projeto escolheu o tema e as regras de publicação. O OpenAI Cod
 - Python 3.12.10 · Node.js 24.14.0 · SQLite 3.49.1 · [NetworkX 3.6.1](https://pypi.org/project/networkx/3.6.1/) (BSD-3-Clause).
 - `python -m pip install networkx==3.6.1` (isolated Python 3.12 environment).
 - `python examples/02-third-party/check.py`
-- OpenAI Codex · lead session settings from Codex · `gpt-6.3-astra` · `ultra`. Separate Codex sessions for source checks, code, review and translation. Individual helper settings, service tier and costs not captured.
+- OpenAI Codex · `gpt-6.3-astra` · `ultra`. Later checks of session metadata confirmed these settings for the lead and all five supporting sessions. Their tasks included source checks, implementation, review and translation.

@@ -35,6 +35,10 @@ python -B references/social-capital/studies/claims/check.py
 
 **A / B / C / D / E / F** · Entire edition examined / relevant passages / other edition or limited passages / abstract / bibliography or secondary citation / unavailable
 
+After revision 05 was published, Anthropic Claude Code checked the implementation against the sources. `claude-fable-5-2` used `max` for the initial review and `medium` only to stop work and record progress. `claude-opus-5-6` used `high` for further comparisons, counterexamples and the final assessment.
+
+Of the 28 core works, Fable made the first comparison for 7 and Opus for 12. Opus checked the earlier findings for those 7 works and also compared 3 of the 11 additional cases. [Contributions by revision](../../../../RESEARCH.md#en-05)
+
 [05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/mow-coding/wom/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
 
 | 05 | A | B | C | D | E | F |
@@ -45,8 +49,6 @@ python -B references/social-capital/studies/claims/check.py
 **D–F · 28** · F12 R03 C01 C02 C05 C07 C09 C15 C11
 
 **D–F · +11** · R23 R24 R31/X03 R15 R32 F04 R28 R30
-
-[06 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#en) · [Review record](../review-05.tsv)
 
 ## Review of revision 06 and implementation of revision 07
 
@@ -61,3 +63,5 @@ The review of revision 06 covered 28 works. It checked the entire stated edition
 | 07 | Changes after the review | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
 The same Claude reviewed the previous revision and implemented this one. The review scope and contributors of revision 07 are in the [research record](../../../../RESEARCH.md#en).
+
+After the third review, Opus made corrections and added the Rattle implementation of R08. On published revision `03535d7`, the lead Codex session and one supporting session checked selected calculations, documentation and the Rust-compatible code for R08. They did not recompile Rattle or repeat the full source review. [Contributions by revision](../../../../RESEARCH.md#en-07)

@@ -1,0 +1,21 @@
+source_id	page	from_model	to_model	term	contrast_group	printed_p	prose
+H20	1028	1	2	main	pre_le1	<0.05	significant
+H20	1028	2	3	main	post_3_7		not_significant
+H20	1028	2	3	main	post_gt7		not_significant
+H20	1028	2	3	interaction	post_gt7		not_significant
+H20	1029	5	6	men	pre_gt7	<0.05	significant
+H20	1029	5	6	men	pre_3_7		not_significant
+H20	1029	5	6	men	pre_1_3		not_significant
+H20	1029	5	6	men	pre_le1		not_significant
+H20	1029	5	6	men	post_le1		not_significant
+H20	1029	5	6	men	post_1_3		not_significant
+H20	1029	5	6	men	post_3_7		not_significant
+H20	1029	5	6	men	post_gt7		not_significant
+H20	1029	7	8	women	pre_gt7	<0.001	significant_decrease
+H20	1029	7	8	women	pre_3_7	<0.05	excluded_in_prose
+H20	1029	7	8	women	pre_1_3	<0.001	significant_decrease
+H20	1029	7	8	women	pre_le1	<0.001	significant_decrease
+H20	1029	7	8	women	post_le1	<0.05	significant
+H20	1029	7	8	women	post_1_3		not_significant
+H20	1029	7	8	women	post_3_7		not_significant
+H20	1029	7	8	women	post_gt7		not_significant

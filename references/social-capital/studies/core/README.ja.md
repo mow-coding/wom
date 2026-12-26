@@ -73,4 +73,6 @@ python -B references/social-capital/studies/core/check.py
 
 任意で実行できる [networkx_check.py](networkx_check.py) では、F02の紐帯2,916本とF08のネットワーク1,024通りについて NetworkX 3.6.1 と結果を照合した。経路の長さに紐帯の強さは反映していない。計算結果が一致しても、文献の解釈と測定の妥当性は別途検討する必要がある。
 
-実装・解説・翻訳・自己検証 · [OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#ja)
+- [06版の実装・解説・翻訳・自己検証](../../../../RESEARCH.md#ja-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [06版の検証と07版の実装](../../../../RESEARCH.md#ja-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [07版の独立検証](../../../../RESEARCH.md#ja-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

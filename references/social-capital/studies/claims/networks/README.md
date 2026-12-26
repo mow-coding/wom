@@ -74,4 +74,6 @@ Stovel과 Shaw는 기존 지인끼리도 새로운 목적의 중개가 가능하
 python -B references/social-capital/studies/claims/networks/check.py
 ```
 
-[구현·번역·자체 검사 및 AI 기여 기록](../../../../../RESEARCH.md#ko)
+- [06판 구현·해설·번역·자체 검사](../../../../../RESEARCH.md#ko-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [06판 검토와 07판 구현](../../../../../RESEARCH.md#ko-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [07판 독립 검토](../../../../../RESEARCH.md#ko-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

@@ -24,7 +24,7 @@ Hallinan과 Williams는 같은 학교 같은 학년에서 학생 A가 B를 친�
 
 Wellman과 Wortley의 연구에서 **강한 관계 중** 정서적 도움을 준 비율은 72%였다. 반대로 **정서적 도움을 준 관계 중** 강한 관계의 비율은 63%였다. 두 번째 비율로 건수를 구하려면 도움을 준 관계가 몇 건인지 알아야 한다. 표 주석의 전체 관계 수에 바로 63%를 곱할 수 없다. [R05](CATALOGUE.md#r05) 566쪽, 567쪽 표 2.
 
-[← 한국어](README.md)
+[← 한국어](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
 
 <a name="en"></a>
 
@@ -50,7 +50,7 @@ Homophily, the tendency for similar people to be friends, can reflect whom peopl
 
 Wellman and Wortley reported that 72% of **strong ties** provided emotional support. Conversely, 63% of **ties providing emotional support** were strong. To recover a count from 63%, we need the number of supportive ties. Multiplying the table note’s overall count by 63% would use the wrong denominator. [R05](CATALOGUE.md#r05), p. 566, Table 2 on p. 567.
 
-[← English](README.en.md)
+[← English](README.en.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
 
 <a name="ja"></a>
 
@@ -76,7 +76,7 @@ HallinanとWilliamsは同じ学校の同学年の生徒について、AがBを�
 
 WellmanとWortleyの研究では、**強いつながりのうち**、情緒的な支援があった割合は72%だった。逆に、**情緒的な支援があったつながりのうち**、強いつながりは63%だった。63%から件数を求めるには、支援があったつながりの総数が必要だ。表の注にある全関係数にそのまま63%を掛けると分母を取り違える。[R05](CATALOGUE.md#r05) 566頁、567頁の表2。
 
-[← 日本語](README.ja.md)
+[← 日本語](README.ja.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ja-03)
 
 <a name="es"></a>
 
@@ -102,7 +102,7 @@ La homofilia, la tendencia a tener amistades con personas similares, puede refle
 
 Según Wellman y Wortley, el 72 % de los **vínculos fuertes** brindó apoyo emocional. A la inversa, el 63 % de los **vínculos que brindaron apoyo emocional** era fuerte. Para calcular la cantidad hay que aplicar el 63 % a estos últimos. Usar el total de vínculos de la nota de la tabla cambiaría el denominador. [R05](CATALOGUE.md#r05), p. 566 y tabla 2, p. 567.
 
-[← Español](README.es.md)
+[← Español](README.es.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#es-03)
 
 <a name="pt-br"></a>
 
@@ -128,4 +128,4 @@ A homofilia, a tendência a ter amigos parecidos conosco, pode refletir quem esc
 
 Segundo Wellman e Wortley, 72% dos **vínculos fortes** ofereceram apoio emocional. No sentido inverso, 63% dos **vínculos que ofereceram apoio emocional** eram fortes. Para calcular a quantidade, precisamos aplicar os 63% a estes últimos. Usar o total de vínculos da nota da tabela mudaria o denominador. [R05](CATALOGUE.md#r05), p. 566 e tabela 2, p. 567.
 
-[← Português (Brasil)](README.pt-BR.md)
+[← Português (Brasil)](README.pt-BR.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#pt-br-03)

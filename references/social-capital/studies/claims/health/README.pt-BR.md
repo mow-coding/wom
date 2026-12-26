@@ -34,4 +34,6 @@ Executar na raiz do repositório. Python e JavaScript verificam separadamente 35
 python -B references/social-capital/studies/claims/health/check.py
 ```
 
-Implementação, traduções e verificações internas · [OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../../RESEARCH.md#pt-br)
+- [Implementação, comentários, tradução e verificações internas da versão 06](../../../../../RESEARCH.md#pt-br-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Revisão da versão 06 e implementação da 07](../../../../../RESEARCH.md#pt-br-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Revisão independente da versão 07](../../../../../RESEARCH.md#pt-br-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

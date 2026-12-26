@@ -1,0 +1,80 @@
+source_id	page	table	term	contrast_group	model	stars	estimate	se
+H20	1027	2	interaction	post_1_3	2		0.013	0.154
+H20	1027	2	interaction	post_1_3	3		0.032	0.162
+H20	1027	2	interaction	post_1_3	4		-0.429	0.235
+H20	1027	2	interaction	post_3_7	2		-0.251	0.158
+H20	1027	2	interaction	post_3_7	3		-0.206	0.167
+H20	1027	2	interaction	post_3_7	4	**	-0.693	0.235
+H20	1027	2	interaction	post_gt7	2	**	-0.515	0.184
+H20	1027	2	interaction	post_gt7	3	*	-0.436	0.193
+H20	1027	2	interaction	post_gt7	4	***	-0.957	0.253
+H20	1027	2	interaction	post_le1	2	*	0.448	0.186
+H20	1027	2	interaction	post_le1	3	*	0.475	0.193
+H20	1027	2	interaction	post_le1	4		0.006	0.265
+H20	1027	2	interaction	pre_1_3	2		0.127	0.151
+H20	1027	2	interaction	pre_1_3	3		0.160	0.159
+H20	1027	2	interaction	pre_1_3	4		-0.316	0.236
+H20	1027	2	interaction	pre_3_7	2		0.103	0.135
+H20	1027	2	interaction	pre_3_7	3		0.171	0.144
+H20	1027	2	interaction	pre_3_7	4		-0.340	0.226
+H20	1027	2	interaction	pre_gt7	2		0.005	0.149
+H20	1027	2	interaction	pre_gt7	3		0.101	0.158
+H20	1027	2	interaction	pre_gt7	4		-0.437	0.237
+H20	1027	2	interaction	pre_le1	2	*	0.442	0.211
+H20	1027	2	interaction	pre_le1	3	*	0.537	0.219
+H20	1027	2	main	post_1_3	1	***	0.433	0.061
+H20	1027	2	main	post_1_3	2	**	0.422	0.139
+H20	1027	2	main	post_1_3	3	**	0.438	0.147
+H20	1027	2	main	post_3_7	1	*	0.138	0.057
+H20	1027	2	main	post_3_7	2	*	0.358	0.147
+H20	1027	2	main	post_3_7	3		0.313	0.154
+H20	1027	2	main	post_gt7	1		-0.096	0.070
+H20	1027	2	main	post_gt7	2	*	0.339	0.169
+H20	1027	2	main	post_gt7	3		0.270	0.177
+H20	1027	2	main	post_le1	1	***	0.860	0.075
+H20	1027	2	main	post_le1	2	**	0.502	0.166
+H20	1027	2	main	post_le1	3	**	0.512	0.173
+H20	1027	2	main	pre_1_3	1	*	0.137	0.060
+H20	1027	2	main	pre_1_3	2		0.032	0.137
+H20	1027	2	main	pre_1_3	3		0.088	0.144
+H20	1027	2	main	pre_3_7	1	***	0.168	0.053
+H20	1027	2	main	pre_3_7	2		0.084	0.123
+H20	1027	2	main	pre_3_7	3		0.066	0.131
+H20	1027	2	main	pre_gt7	1	***	0.202	0.058
+H20	1027	2	main	pre_gt7	2		0.197	0.135
+H20	1027	2	main	pre_gt7	3		0.159	0.143
+H20	1027	2	main	pre_le1	1	***	0.334	0.078
+H20	1027	2	main	pre_le1	2		-0.040	0.194
+H20	1027	2	main	pre_le1	3		-0.011	0.200
+H20	1030	3	men	post_1_3	5	**	0.408	0.147
+H20	1030	3	men	post_1_3	6	**	0.403	0.139
+H20	1030	3	men	post_3_7	5		0.279	0.154
+H20	1030	3	men	post_3_7	6	*	0.336	0.147
+H20	1030	3	men	post_gt7	5		0.230	0.177
+H20	1030	3	men	post_gt7	6		0.308	0.169
+H20	1030	3	men	post_le1	5	**	0.484	0.172
+H20	1030	3	men	post_le1	6	**	0.489	0.166
+H20	1030	3	men	pre_1_3	5		0.068	0.144
+H20	1030	3	men	pre_1_3	6		0.060	0.137
+H20	1030	3	men	pre_3_7	5		0.087	0.126
+H20	1030	3	men	pre_3_7	6		0.135	0.118
+H20	1030	3	men	pre_gt7	5		0.124	0.150
+H20	1030	3	men	pre_gt7	6		0.187	0.147
+H20	1030	3	men	pre_le1	5		-0.030	0.199
+H20	1030	3	men	pre_le1	6		-0.031	0.193
+H20	1030	3	women	post_1_3	7	***	0.496	0.072
+H20	1030	3	women	post_1_3	8	***	0.445	0.068
+H20	1030	3	women	post_3_7	7	*	0.141	0.068
+H20	1030	3	women	post_3_7	8	*	0.129	0.063
+H20	1030	3	women	post_gt7	7		-0.115	0.083
+H20	1030	3	women	post_gt7	8		-0.143	0.078
+H20	1030	3	women	post_le1	7	***	1.007	0.089
+H20	1030	3	women	post_le1	8	***	0.956	0.085
+H20	1030	3	women	pre_1_3	7	***	0.259	0.070
+H20	1030	3	women	pre_1_3	8	*	0.143	0.067
+H20	1030	3	women	pre_3_7	7	***	0.234	0.061
+H20	1030	3	women	pre_3_7	8	**	0.178	0.056
+H20	1030	3	women	pre_gt7	7	***	0.248	0.076
+H20	1030	3	women	pre_gt7	8	*	0.166	0.072
+H20	1030	3	women	pre_le1	7	***	0.542	0.090
+H20	1030	3	women	pre_le1	8	***	0.385	0.087

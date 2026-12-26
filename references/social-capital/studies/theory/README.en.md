@@ -158,3 +158,5 @@ Look up a reference ID in each implementation to compare the calculations.
 ---
 
 The researcher set the scope. OpenAI Codex (`gpt-6.3-astra`, reasoning effort `ultra`) prepared the analysis, translations, implementations and internal checks. Agreement across languages does not amount to a reanalysis of the original data. [Reviewers, settings and source coverage](../../../../RESEARCH.md#en).
+
+[Review stages for revision 05 as a whole](../../../../RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (initial comparison), `medium` (stopping work and recording progress) · `claude-opus-5-6` · `high` (further comparisons and final assessment)

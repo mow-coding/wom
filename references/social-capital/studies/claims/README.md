@@ -35,6 +35,10 @@ python -B references/social-capital/studies/claims/check.py
 
 **A / B / C / D / E / F** · 해당 판본 전체 / 관련 부분 / 다른 판본 또는 제한된 부분 / 초록 / 서지·재인용 / 미확인
 
+05판 공개 후 Anthropic Claude Code가 원문과 구현을 대조했다. `claude-fable-5-2`는 `max`로 초기 검토를 맡았고 `medium`은 작업 중단과 진행 상황 정리에만 썼다. `claude-opus-5-6`는 `high`로 추가 대조와 반례 검사를 거쳐 최종 판정을 내렸다.
+
+핵심 28편 중 최초 대조를 맡은 편수는 Fable 7편, Opus 12편이다. Opus는 앞선 7편의 지적을 재확인하고 추가 사례 11건 중 3건도 대조했다. [판본별 기여 기록](../../../../RESEARCH.md#ko-05)
+
 [05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/mow-coding/wom/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
 
 | 05 | A | B | C | D | E | F |
@@ -45,8 +49,6 @@ python -B references/social-capital/studies/claims/check.py
 **D–F · 28** · F12 R03 C01 C02 C05 C07 C09 C15 C11
 
 **D–F · +11** · R23 R24 R31/X03 R15 R32 F04 R28 R30
-
-[06 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#ko) · [검토 기록](../review-05.tsv)
 
 ## 06판 검토와 07판 구현
 
@@ -61,3 +63,5 @@ python -B references/social-capital/studies/claims/check.py
 | 07 | 검토 반영 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
 같은 Claude가 이전 판을 검토하고 이번 판을 구현했다. 07판의 검토 범위와 담당은 [연구 기록](../../../../RESEARCH.md#ko)에 있다.
+
+세 번째 검토 뒤 Opus가 수정하고 R08의 Rattle 구현을 추가했다. 공개판 `03535d7`에서 Codex 주 세션과 보조 세션 1개가 일부 계산과 문서, R08의 Rust 호환 코드를 점검했다. 이때 Rattle을 다시 컴파일하거나 원문 전체를 재검토하지 않았다. [판본별 기여 기록](../../../../RESEARCH.md#ko-07)

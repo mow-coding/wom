@@ -73,4 +73,6 @@ python -B references/social-capital/studies/core/check.py
 
 A verificação opcional [networkx_check.py](networkx_check.py) comparou 2.916 laços de F02 e 1.024 redes de F08 com o NetworkX 3.6.1. O comprimento dos caminhos foi calculado sem levar em conta a força dos laços. A interpretação das fontes e a validade da mensuração requerem uma avaliação específica, mesmo quando os programas coincidem.
 
-Implementação, análise, tradução e verificações internas · [OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#pt-br)
+- [Implementação, comentários, tradução e verificações internas da versão 06](../../../../RESEARCH.md#pt-br-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Revisão da versão 06 e implementação da 07](../../../../RESEARCH.md#pt-br-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Revisão independente da versão 07](../../../../RESEARCH.md#pt-br-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

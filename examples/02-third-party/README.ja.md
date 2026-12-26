@@ -51,3 +51,5 @@ python examples/02-third-party/check.py
 **次に実際の調査で確かめたいこと。** ネットワーク上で同じ位置を占める人のうち、誰が仲介を頼まれ、誰が仲介を試み、誰が決定権を持っていたのでしょうか。それぞれ別々に観測する必要があります。
 
 [出典、版の確認、AI の貢献](SOURCES.md#ja) · [wom に戻る](../../README.ja.md)
+
+[実装と検証](../../RESEARCH.md#ja-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · 主セッションと補助セッション5件

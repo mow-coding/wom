@@ -134,4 +134,6 @@ Each row contains the reference ID, case name, function arguments and expected r
 python -B references/social-capital/studies/claims/theory/check.py
 ```
 
-Implementation, notes, translation and self-checks · [OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../../RESEARCH.md#en)
+- [Implementation, commentary, translation and internal checks for 06](../../../../../RESEARCH.md#en-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Review of 06 and implementation of 07](../../../../../RESEARCH.md#en-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Independent review of 07](../../../../../RESEARCH.md#en-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

@@ -41,3 +41,5 @@ python -B check.py
 ```
 
 [OpenAI Codex · `gpt-6.3-astra` · `ultra` · Escopo da revisão e participação da IA](../../../../RESEARCH.md#pt-br)
+
+[Etapas de revisão do conjunto da versão 05](../../../../RESEARCH.md#pt-br-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (conferência inicial), `medium` (interrupção e registro do andamento) · `claude-opus-5-6` · `high` (conferência complementar e parecer final)

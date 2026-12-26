@@ -26,3 +26,5 @@ python -B examples/01-advice/check.py
 ```
 
 [NetworkX](compare_networkx.py) · [검토 범위와 AI 기여](../../RESEARCH.md#ko)
+
+[구현과 검토](../../RESEARCH.md#ko-01) · OpenAI Codex · `gpt-6.3-astra` · 주 세션은 `high`에서 `ultra`로 바꿨다. 보조 세션 3개는 모두 `ultra`를 사용했다.

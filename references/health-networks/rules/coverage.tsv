@@ -1,0 +1,88 @@
+study	group	rule	source_for_rule	cases	locator
+H01	a	H01.roles	text	6	pp.9–11 n.5–7
+H01	a	H01.curves	text	7	p.15 Table 2 M6, M7, pp.16–17
+H02	a	H02.symptoms	text	5	pp.477–478
+H02	a	H02.changes	text	5	pp. 480–483, Tables 2 and 4, supplementary Table 1
+H03	a	H03.screen	text	7	Methods, Independent Variable, note to Table 2
+H03	a	H03.ties	text	6	Table 3 and discussion of Figures 1–2
+H03	a	H03.resources	text	5	Methods Social Relationships ¶2
+H04	a	H04.marital	text	8	Measures Marital history, Table 2 M4, M8, S1
+H04	a	H04.incidence	text	6	Methods Cognitive impairment, Analytic Strategy
+H04	a	H04.predicted	text	6	Table 2 and discussion of Figures 1–2
+H05	a	H05.ratio	text	6	Equations 1–3, Table 3, 4
+H05	a	H05.paths	text	6	Equations 1–3, Discussion
+H06	a	H06.visit	text	5	pp.598–599, Table 2–3 M2, Figure 1
+H06	a	H06.time_contrast	text	8	Table 3 M3 pp.603–604, Figure 2
+H07	a	H07.roster	text	7	Methods, roster matching, Table 2
+H07	a	H07.turnover	text	5	Tables 2–3, comparison of 780 respondents in Results
+H07	a	H07.flow_total	text	5	Table 2, unweighted transitions
+H08	a	H08.item_stage	text	7	Table 1–6 and Methods
+H08	a	H08.weighted	text	6	Discussion and Table 1, 5
+H08	a	H08.selection	text	6	Table 2, 4, 6
+H09	a	H09.household	text	7	Table 1, notes b–f
+H09	a	H09.portfolio	text	9	Estimates by partner status and summary of hypotheses in Table 4
+H10	a	H10.scales	text	5	Methods, items 1–13, Tables 1–2
+H10	a	H10.dyad	text	6	Tables 1–2, sample with both responses
+H10	a	H10.pair_profile	text	7	Table 2, overall and paired-sample means by sex
+H11	b	h11_support	text	6	208–210
+H11	b	h11_slope	text	8	213 Table 2 M3–4, 216
+H12	b	h12_panel	text	6	264–266
+H12	b	h12_count	text	8	264–265, Table 1
+H12	b	h12_model	text	9	268 Table 2, 269
+H13	b	h13_contrast	text	15	4–7 Table 1–3 M1
+H13	b	h13_moderation	text	9	Table 2, 3 M3, 10–11 Table A1, A2
+H13	b	h13_order	text	5	5–6 §4.4, Table 2, 3
+H14	b	h14_path	text	5	34 H1–3, 39–42 Table 2–5
+H14	b	h14_gap	text	6	41–42 Table 4, 5, Figure 3
+H15	b	h15_types	text	6	pp. 256–259, note 2, Table 2
+H15	b	h15_pair	text	5	256–260, Table 2
+H15	b	h15_place	text	6	261–273
+H16	b	h16_edge	text	6	pp. 4–7, notes to Tables 3 and 4
+H16	b	h16_stage	text	9	8–12 Figure 2 and Table 2–4
+H16	b	h16_group	text	6	4, 16 Appendix Table 1
+H17	b	h17_dimensions	abstract	5	Chapter 8, abstract only, pp. 133–148
+H17	b	h17_implies	abstract	6	Chapter 8, abstract only, pp. 133–148
+H18	b	h18_support	text	7	61–63 Table 1, 2
+H18	b	h18_rest	text	6	61–63 Table 1, 2
+H18	b	h18_gap	text	10	64, 69–71 Table 4 M3, 6, 9 and Figure 2
+H19	b	h19_home	conference_and_abstract	9	Conference paper, p. 143
+H19	b	h19_report	conference_and_abstract	10	Conference paper, pp. 143–144, journal abstract
+H19	b	h19_abstract	conference_and_abstract	9	Journal abstract p. 29, conference paper p. 143
+H20	b	h20_period	text	15	1022–1024, 1027 Table 2
+H20	b	h20_score	text	6	1022–1023
+H20	b	h20_contrast	text	11	1027–1029 Table 2 M2, 4
+H21	c	H21.house	abstract	5	Abstract, p. 97
+H21	c	H21.time	abstract	5	Abstract, p. 97
+H22	c	H22.generation	text	9	9–10, 14 Table 2
+H22	c	H22.resources	text	5	10–14 Table 2
+H22	c	H22.evidence	text	6	p. 7 hypotheses, pp. 13–21 Tables 1, 3 and 4
+H23	c	H23.select	text	8	75–76 Table 4
+H23	c	H23.quality	text	5	80–81 Table 7
+H23	c	H23.align	text	5	H23 p. 90 Appendix 1 and Tables 4 and 6, H24 p. 47 Appendix 2
+H24	c	H24.total	text	7	18–22 Table 1, 47 Appendix 2
+H24	c	H24.support	text	5	pp. 18–20, social support items
+H24	c	H24.profile	text	6	27–29 Table 2, 3
+H25	c	H25.cut	text	6	127–132, 137 Table 5
+H25	c	H25.ratio	text	7	pp. 130–136, methods and identification assumptions, p. 143 Table 9
+H25	c	H25.specs	text	5	142 Table 8
+H26	c	H26.transition	text	7	10–11 Table 1, 22–24 Table 6–8
+H26	c	H26.measures	text	5	pp. 11–12, 15 measurement, pp. 17–20 Tables 3 and 4
+H26	c	H26.comparison	text	6	p. 12, Tables 3–5 and 8, p. 22 discussion
+H27	c	H27.providers	text	4	Book review, 208–213
+H27	c	H27.adjust	text	6	Book review, 211–212
+H28	c	H28.daily	text	6	p. 388, Figure XII-19, note 2
+H28	c	H28.available	text	5	393 Figure XII-27
+H28	c	H28.calendar	text	5	p. 387, note 1
+H28	c	H28.display	text	8	Figures XII-19 and XII-27, discussion p. 393
+H29	c	H29.classify	text	7	pp. 240–241, Figure VII-26 note 2 and Table VII-2
+H29	c	H29.distribution	text	5	240–241 Table VII-2, Figure VII-27
+H30	c	H30.strain	text	4	15–21 Figure 1.1, 66 Figure 3.2
+H30	c	H30.home	text	6	25–38 and 71–72
+H30	c	H30.resources	text	5	48–50 Table 2.2–2.4
+H30	c	H30.roles	text	7	60, 68–70 Figure 3.1 and Table 3.1
+H30	c	H30.selection	text	5	74–76 Table 3.3
+H30	c	H30.posterior	text	6	74–78 Table 3.3, 3.4
+H30	c	H30.outside	text	6	p. 69 note 5, pp. 95 and 110
+H30	c	H30.contrast	text	5	109, 114–115 Table 4.2, 4.3
+H34	d	counts	abstract	10	Publisher abstract, chapter pp. 178–201
+H34	d	strata	abstract	6	Publisher abstract, chapter pp. 178–201

@@ -74,3 +74,5 @@ Para el liderazgo, `true` indica coincidencia con el resumen en dirección y sig
 [Python](check.py) compara la estructura y los valores de los cuatro resultados con la salida de [JavaScript](claims.mjs). La tolerancia absoluta para decimales es de 10⁻¹². Un valor desconocido se distingue de 0. Los cuatro coincidieron. La comparación parte de los signos asignados al leer las fuentes. No se volvieron a estimar los modelos con los datos originales.
 
 [OpenAI Codex · `gpt-6.3-astra` · `ultra` · Alcance de la revisión y participación de la IA](../../../../RESEARCH.md#es)
+
+[Etapas de revisión del conjunto de la versión 05](../../../../RESEARCH.md#es-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (cotejo inicial), `medium` (interrupción y registro del estado del trabajo) · `claude-opus-5-6` · `high` (cotejo adicional y dictamen final)

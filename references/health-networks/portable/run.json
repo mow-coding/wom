@@ -1,0 +1,39 @@
+{
+  "inputs_sha256": "daddffe0d093c4f1bbef9c5f8b64690c60187bb3da2182be2e94eda7ec19aa33",
+  "combined_checks": "sha256 join of examples.txt, generate.py, spec.py, check.py, live.cjs and generated sources in filename order",
+  "cases": 1171,
+  "studies": 33,
+  "models": "OpenAI Codex gpt-6.3-astra ultra",
+  "common_rule": true,
+  "observed": [
+    {
+      "runtimes": "python sqlite node julia",
+      "exit": 0,
+      "output": [
+        "python 1171 ok",
+        "sqlite 1171 ok",
+        "node 1171 ok",
+        "projection 33 hand cases 281 distinct after expansions 1171",
+        "inputs daddffe0d093c4f1bbef9c5f8b64690c60187bb3da2182be2e94eda7ec19aa33",
+        "julia 1171 ok",
+        "removed native outputs"
+      ]
+    },
+    {
+      "runtimes": "python sqlite node rust csharp java R",
+      "exit": 0,
+      "output": [
+        "python 1171 ok",
+        "sqlite 1171 ok",
+        "node 1171 ok",
+        "projection 33 hand cases 281 distinct after expansions 1171",
+        "inputs daddffe0d093c4f1bbef9c5f8b64690c60187bb3da2182be2e94eda7ec19aa33",
+        "rust 1171 ok",
+        "csharp 1171 ok",
+        "java 1171 ok",
+        "R 1171 ok",
+        "removed native outputs"
+      ]
+    }
+  ]
+}

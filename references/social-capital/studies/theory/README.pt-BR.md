@@ -158,3 +158,5 @@ Procure o mesmo código bibliográfico nas duas implementações para comparar o
 ---
 
 A pessoa responsável pela pesquisa definiu o escopo. O OpenAI Codex (`gpt-6.3-astra`, nível de esforço de raciocínio `ultra`) realizou a análise, a tradução, a implementação e as verificações internas. A concordância entre linguagens não equivale a uma reanálise dos dados originais. [Modelos e configurações dos revisores e abrangência da conferência das fontes](../../../../RESEARCH.md#pt-br).
+
+[Etapas de revisão do conjunto da versão 05](../../../../RESEARCH.md#pt-br-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (conferência inicial), `medium` (interrupção e registro do andamento) · `claude-opus-5-6` · `high` (conferência complementar e parecer final)

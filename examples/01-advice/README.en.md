@@ -26,3 +26,5 @@ python -B examples/01-advice/check.py
 ```
 
 [NetworkX](compare_networkx.py) · [Review scope and AI contributions](../../RESEARCH.md#en)
+
+[Implementation and review](../../RESEARCH.md#en-01) · OpenAI Codex · `gpt-6.3-astra` · The lead session switched from `high` to `ultra`. All three supporting sessions used `ultra`.

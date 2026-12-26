@@ -6,6 +6,7 @@ wom is an open research project that compares how programming languages express 
 
 ## Research materials
 
+- [Social relationships and health](references/health-networks/README.en.md) · [34 works and test cases](references/health-networks/STUDIES.en.md) · [08](RESEARCH.md#en-08)
 - [Measurement and inference in social networks](references/social-capital/README.en.md)
 - [Arguments and executable counterexamples](references/social-capital/studies/claims/README.en.md)
 - [120 arguments from 28 works](references/social-capital/studies/arguments/README.en.md)
@@ -27,6 +28,13 @@ The suite compares selected arguments from 28 works in Python and JavaScript, in
 ## Verification and contributions
 
 [Review scope and AI contributions](RESEARCH.md#en) · [Contributing](CONTRIBUTING.md#en) · [Citation](CITATION.cff) · [Licensing](LICENSING.md#en)
+
+Implementation and review responsibilities changed across revisions.
+
+- [01](RESEARCH.md#en-01) · OpenAI Codex · `gpt-6.3-astra` · `high` → `ultra`
+- [02–08](RESEARCH.md#en-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [05](RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (handoff only)
+- [05–08](RESEARCH.md#en-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 For substantive claims, consult the original work and any corrections. For code, cite the commit and case ID.
 

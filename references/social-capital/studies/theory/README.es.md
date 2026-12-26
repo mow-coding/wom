@@ -158,3 +158,5 @@ Busca el mismo código bibliográfico en las dos implementaciones para comparar 
 ---
 
 La persona responsable de la investigación delimitó el estudio. OpenAI Codex (`gpt-6.3-astra`, nivel de razonamiento `ultra`) se encargó del análisis, la traducción, la programación y las comprobaciones internas. La coincidencia entre lenguajes no equivale a volver a analizar los datos originales. [Modelos y parámetros de los revisores y alcance del cotejo de fuentes](../../../../RESEARCH.md#es).
+
+[Etapas de revisión del conjunto de la versión 05](../../../../RESEARCH.md#es-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (cotejo inicial), `medium` (interrupción y registro del estado del trabajo) · `claude-opus-5-6` · `high` (cotejo adicional y dictamen final)

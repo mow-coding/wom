@@ -24,7 +24,7 @@
 
 별도 실험의 2017년 계획 [N29](CATALOGUE.md#n29) 초록은 목표를 30,000명으로 잡았다. 이 계획을 참고문헌 33번으로 인용한 2024년 결과 [N30](CATALOGUE.md#n30)에는 10,013가구의 24,702명이 등록됐다. 176개 마을을 무작위로 배정했고, 개입 대상을 고르는 단위는 가구였다.
 
-[← 참고문헌으로 돌아가기](README.md)
+[← 참고문헌으로 돌아가기](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
 
 <a name="en"></a>
 
@@ -48,7 +48,7 @@ In the Honduras trial published in 2015 [N28](CATALOGUE.md#n28), the authors dis
 
 The 2017 protocol abstract [N29](CATALOGUE.md#n29) for a separate trial set a target of 30,000 people. The 2024 results [N30](CATALOGUE.md#n30) cite that protocol as reference 33 and report 24,702 people enrolled in 10,013 households. Researchers randomized 176 villages and selected households for the intervention.
 
-[← Back to the references](README.en.md)
+[← Back to the references](README.en.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
 
 <a name="ja"></a>
 
@@ -72,7 +72,7 @@ The 2017 protocol abstract [N29](CATALOGUE.md#n29) for a separate trial set a ta
 
 別の実験の2017年の研究計画 [N29](CATALOGUE.md#n29) の要旨では目標を30,000人とした。この計画を文献33として引用した2024年の結果報告 [N30](CATALOGUE.md#n30) によると、10,013世帯の24,702人が登録された。無作為割り付けは176の村を単位として行い、介入対象は世帯単位で選んだ。
 
-[← 参考文献に戻る](README.ja.md)
+[← 参考文献に戻る](README.ja.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ja-03)
 
 <a name="es"></a>
 
@@ -96,7 +96,7 @@ El estudio de Honduras publicado en 2015 [N28](CATALOGUE.md#n28) explica la figu
 
 Otro ensayo se propuso incluir a 30.000 personas según el resumen del protocolo de 2017 [N29](CATALOGUE.md#n29). Los resultados de 2024 [N30](CATALOGUE.md#n30) citan ese protocolo como referencia 33 y registran 24.702 personas de 10.013 hogares. Se asignaron al azar 176 aldeas y se seleccionaron hogares para la intervención.
 
-[← Volver a las referencias](README.es.md)
+[← Volver a las referencias](README.es.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#es-03)
 
 <a name="pt-br"></a>
 
@@ -120,4 +120,4 @@ No experimento hondurenho publicado em 2015 [N28](CATALOGUE.md#n28), os autores 
 
 Outro estudo pretendia incluir 30.000 pessoas, segundo o resumo do protocolo de 2017 [N29](CATALOGUE.md#n29). Os resultados de 2024 [N30](CATALOGUE.md#n30) citam esse protocolo como referência 33 e registram 24.702 pessoas de 10.013 domicílios. O sorteio distribuiu 176 aldeias entre os grupos. A equipe selecionou domicílios para a intervenção.
 
-[← Voltar às referências](README.pt-BR.md)
+[← Voltar às referências](README.pt-BR.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#pt-br-03)

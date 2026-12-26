@@ -24,7 +24,7 @@ Coleman은 이사 때문에 5학년 이후 학교를 옮긴 횟수를 썼다. 0�
 
 Portes는 지역의 좋은 성과를 보고 사회자본이 풍부하다고 정한 뒤 그 사회자본으로 성과를 설명하는 순환을 지적한다([F10](CATALOGUE.md#f10), 19–21쪽). 학교 사례에 적용하면 중퇴 여부를 알기 전에 부모 간 연락을 별도로 조사할 수 있다. 전학 뒤에도 연락이 이어진 가정이 중요한 비교 대상이다.
 
-[← 목록으로](README.md)
+[← 목록으로](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
 
 <a name="en"></a>
 
@@ -48,7 +48,7 @@ Coleman counted school changes due to residential moves since fifth grade. Predi
 
 Portes identifies circular reasoning when good local outcomes define high social capital, which then explains those outcomes ([F10](CATALOGUE.md#f10), pp. 19–21). In the school example, we could measure parental contact separately before learning who drops out. Families who stayed in touch after a school change provide a useful comparison.
 
-[← Back to the guide](README.en.md)
+[← Back to the guide](README.en.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
 
 <a name="ja"></a>
 
@@ -72,7 +72,7 @@ Colemanは小学5年生以降に転居で学校を変わった回数を用いた
 
 Portesは、地域でよい成果が出たことを根拠に社会関係資本が豊かだと判断し、それで同じ成果を説明する循環を指摘する（[F10](CATALOGUE.md#f10)、19–21頁）。学校の例なら、中退の有無がわかる前に保護者同士の連絡を別に調べられる。転校後も連絡が続いた家庭が重要な比較対象になる。
 
-[← 一覧に戻る](README.ja.md)
+[← 一覧に戻る](README.ja.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ja-03)
 
 <a name="es"></a>
 
@@ -96,7 +96,7 @@ Coleman contó los cambios de escuela por mudanza desde quinto grado. Las tasas 
 
 Portes advierte del razonamiento circular de deducir un alto capital social de buenos resultados locales y usarlo para explicarlos ([F10](CATALOGUE.md#f10), pp. 19–21). Podemos medir el contacto entre padres antes de saber quién abandona la escuela. Conviene comparar a las familias que mantuvieron contacto tras un cambio con las demás.
 
-[← Volver a la guía](README.es.md)
+[← Volver a la guía](README.es.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#es-03)
 
 <a name="pt-br"></a>
 
@@ -120,4 +120,4 @@ Coleman contou trocas de escola por mudança residencial desde o quinto ano. As 
 
 Portes alerta para o raciocínio circular de inferir alto capital social dos bons resultados locais e usá-lo para explicá-los ([F10](CATALOGUE.md#f10), pp. 19–21). Podemos medir o contato entre os pais antes de saber quem abandona a escola. Famílias que mantiveram contato após a troca permitem uma comparação útil.
 
-[← Voltar ao guia](README.pt-BR.md)
+[← Voltar ao guia](README.pt-BR.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#pt-br-03)

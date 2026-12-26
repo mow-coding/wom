@@ -35,6 +35,10 @@ Foram cotejadas com os textos 19 das 28 obras principais. Restam 9 pendentes. Os
 
 **A / B / C / D / E / F** · Edição completa / trechos pertinentes / outra versão ou trechos limitados / resumo / referência ou citação indireta / sem verificação
 
+Após a publicação da versão 05, o Anthropic Claude Code comparou a implementação com as fontes. O modelo `claude-fable-5-2` usou `max` na revisão inicial e `medium` apenas para interromper o trabalho e registrar o andamento da revisão. O modelo `claude-opus-5-6` usou `high` para ampliar a comparação, examinar contraexemplos e emitir o parecer final.
+
+Das 28 obras principais, o Fable fez a primeira comparação em 7 e o Opus, em 12. O Opus conferiu os resultados das 7 obras anteriores e comparou também 3 dos 11 casos adicionais. [Contribuições por versão](../../../../RESEARCH.md#pt-br-05)
+
 [05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/mow-coding/wom/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
 
 | 05 | A | B | C | D | E | F |
@@ -45,8 +49,6 @@ Foram cotejadas com os textos 19 das 28 obras principais. Restam 9 pendentes. Os
 **D–F · 28** · F12 R03 C01 C02 C05 C07 C09 C15 C11
 
 **D–F · +11** · R23 R24 R31/X03 R15 R32 F04 R28 R30
-
-[06 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#pt-br) · [Registro da revisão](../review-05.tsv)
 
 ## Revisão da versão 06 e implementação da 07
 
@@ -61,3 +63,5 @@ A revisão da versão 06 abrangeu 28 obras. De 23 foi consultada por inteiro a e
 | 07 | Mudanças após a revisão | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
 O mesmo Claude revisou a versão anterior e implementou esta. O escopo da revisão e os participantes da versão 07 estão no [registro de pesquisa](../../../../RESEARCH.md#pt-br).
+
+Após a terceira revisão, o Opus fez correções e acrescentou a implementação de R08 em Rattle. Na versão publicada `03535d7`, a sessão principal do Codex e uma sessão de apoio verificaram alguns cálculos, parte da documentação e o código de R08 compatível com Rust. Não recompilaram o Rattle nem refizeram a conferência integral das fontes. [Contribuições por versão](../../../../RESEARCH.md#pt-br-07)

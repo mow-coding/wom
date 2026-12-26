@@ -328,4 +328,6 @@ python -B references/social-capital/studies/arguments/test_mutations.py
 | 07 | 독립 검토 세 번 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | 검토 반영 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-같은 Claude가 이전 판을 검토하고 이번 판을 구현했다. Codex는 07판을 세 번 검토했다. 첫 번째는 120개 항목 전체를, 나머지는 일부 쟁점을 다루었다. 세 번째 검토 뒤의 수정은 자체 검사만 거쳤다.
+같은 Claude가 이전 판을 검토하고 이번 판을 구현했다. Codex는 07판을 세 번 검토했다. 첫 번째는 120개 항목 전체를, 나머지는 일부 쟁점을 다루었다.
+
+세 번째 검토 뒤 Opus가 수정하고 R08의 Rattle 구현을 추가했다. 공개판 `03535d7`에서 Codex 주 세션과 보조 세션 1개가 일부 계산과 문서, R08의 Rust 호환 코드를 점검했다. 이때 Rattle을 다시 컴파일하거나 원문 전체를 재검토하지 않았다. [판본별 기여 기록](../../../../RESEARCH.md#ko-07)

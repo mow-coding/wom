@@ -73,4 +73,6 @@ python -B references/social-capital/studies/core/check.py
 
 선택 검사인 [networkx_check.py](networkx_check.py)는 NetworkX 3.6.1에서 F02의 유대 2,916개와 F08의 연결망 1,024개를 대조했다. 유대의 강도는 경로 길이에 반영하지 않았다. 프로그램이 일치해도 문헌 해석이나 측정의 타당성은 별도 검토가 필요하다.
 
-구현·해설·번역·자체 검사 · [OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../RESEARCH.md#ko)
+- [06판 구현·해설·번역·자체 검사](../../../../RESEARCH.md#ko-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [06판 검토와 07판 구현](../../../../RESEARCH.md#ko-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [07판 독립 검토](../../../../RESEARCH.md#ko-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

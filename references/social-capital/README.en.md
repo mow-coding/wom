@@ -140,3 +140,8 @@ python references/social-capital/twins.py
 After editing the source tables, run the [builder](build.py) without `--check`. It cannot establish whether a paper’s conclusions hold or external links currently resolve.
 
 The researcher defined the topic and scope. The lead OpenAI Codex session and three supporting sessions all used `gpt-6.3-astra` with reasoning effort set to `ultra`. They shared responsibility for selecting studies, checking claims against sources, designing examples, writing code, translating the text and checking their own work. At the time of the initial release of 05, independent reviews by Claude and by external researchers were still pending. [Research log and AI settings](../../RESEARCH.md#en)
+
+After revision 05 was published, Anthropic Claude Code checked the implementation against the sources. `claude-fable-5-2` used `max` for the initial review and `medium` only to stop work and record progress. `claude-opus-5-6` used `high` for further comparisons, counterexamples and the final assessment. [Source coverage in revision 05](../../RESEARCH.md#en-05)
+
+- [Review of 06 and implementation of 07](../../RESEARCH.md#en-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Independent review of 07](../../RESEARCH.md#en-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

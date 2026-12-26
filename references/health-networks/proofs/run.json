@@ -1,0 +1,49 @@
+{
+  "source_sha256_lf": "d4faa43ac0acaba727ef2b5852d93027164c3b5f6a3bfece9782ade176a275ea",
+  "examples_sha256_lf": "99395a93634c551f76473925f9ff075a6150774f31692bb85b75e7c800c3dd87",
+  "mutations_sha256": "89eab15043a55f9367ea0f3ca47af03c5555bd8e3861234efbc875e513f8401e",
+  "case_counts": {
+    "H23_H24": 95,
+    "H25": 4,
+    "H28": 18,
+    "H29": 324,
+    "H31": 125
+  },
+  "version": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "exit_code": 0,
+  "axiom_report": [
+    "'Wom.Scale.reverseTwice' does not depend on any axioms",
+    "'Wom.Scale.differentCases' does not depend on any axioms",
+    "'Wom.Scale.anxietyReversal' does not depend on any axioms",
+    "'Wom.Scale.separateItems' does not depend on any axioms",
+    "'Wom.Scale.strongest' does not depend on any axioms",
+    "'Wom.Scale.weakest' does not depend on any axioms",
+    "'Wom.Scale.printedExtremes' does not depend on any axioms",
+    "'Wom.Specification.quarticMatters' does not depend on any axioms",
+    "'Wom.Specification.noOverlap' does not depend on any axioms",
+    "'Wom.Specification.limited' does not depend on any axioms",
+    "'Wom.Specification.unrestricted' does not depend on any axioms",
+    "'Wom.Contact.duplicate' does not depend on any axioms",
+    "'Wom.Contact.orderIndependent' does not depend on any axioms",
+    "'Wom.Contact.conflict' does not depend on any axioms",
+    "'Wom.Contact.nonkinNeedsWork' does not depend on any axioms",
+    "'Wom.Contact.workExcluded' does not depend on any axioms",
+    "'Wom.Contact.nonresidentKin' does not depend on any axioms",
+    "'Wom.Contact.residentKin' does not depend on any axioms",
+    "'Wom.Rest.neutralIncluded' does not depend on any axioms",
+    "'Wom.Rest.priority' does not depend on any axioms",
+    "'Wom.Rest.middleIrrelevant' does not depend on any axioms",
+    "'Wom.Rest.blockedAgreement' does not depend on any axioms",
+    "'Wom.Rest.missingBarrier' does not depend on any axioms",
+    "'Wom.Rest.notEquivalent' does not depend on any axioms",
+    "'Wom.Rest.missingCapacity' does not depend on any axioms",
+    "'Wom.Rest.counts' does not depend on any axioms"
+  ],
+  "rejected": {
+    "agreement_direction": "<stdin>:23:14: error: The rfl tactic failed. Possible reasons:",
+    "omit_quartic": "<stdin>:79:3: error: application type mismatch",
+    "work_is_private": "<stdin>:145:7: error: application type mismatch",
+    "neutral_insufficient": "<stdin>:177:74: error: application type mismatch",
+    "web_wrong_item": "<stdin>:179:81: error: type mismatch"
+  }
+}

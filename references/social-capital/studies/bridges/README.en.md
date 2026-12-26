@@ -74,3 +74,5 @@ For leadership, `true` means agreement with the abstract on direction and sign, 
 [Python](check.py) compares the structure and values of all four results with the output of [JavaScript](claims.mjs). The absolute tolerance for decimals is 10⁻¹². Unknown is distinct from 0. All four matched. The comparison starts with signs assigned from reading the sources. The models were not refitted to the original data.
 
 [OpenAI Codex · `gpt-6.3-astra` · `ultra` · Review scope and AI contributions](../../../../RESEARCH.md#en)
+
+[Review stages for revision 05 as a whole](../../../../RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (initial comparison), `medium` (stopping work and recording progress) · `claude-opus-5-6` · `high` (further comparisons and final assessment)

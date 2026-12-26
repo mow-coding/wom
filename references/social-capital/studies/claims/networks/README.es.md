@@ -74,4 +74,6 @@ El comando se ejecuta desde la raíz del repositorio. Se contrastan por separado
 python -B references/social-capital/studies/claims/networks/check.py
 ```
 
-[Implementación, traducción, comprobaciones internas y participación de la IA](../../../../../RESEARCH.md#es)
+- [Implementación, comentarios, traducción y comprobaciones internas de la versión 06](../../../../../RESEARCH.md#es-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Revisión de la versión 06 e implementación de la 07](../../../../../RESEARCH.md#es-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Revisión independiente de la versión 07](../../../../../RESEARCH.md#es-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

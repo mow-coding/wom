@@ -51,3 +51,5 @@ Cada implementação produz 8 casos que satisfazem a regra, 8 contraexemplos e 8
 **Próxima pergunta para um estudo empírico.** Entre as pessoas que ocupavam a mesma posição na rede, quais foram convidadas a mediar o conflito, quais tentaram e quais tinham autoridade para decidir? São três observações distintas.
 
 [Fontes, conferência da edição e contribuições da IA](SOURCES.md#pt-br) · [Voltar a wom](../../README.pt-BR.md)
+
+[Implementação e revisão](../../RESEARCH.md#pt-br-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · a sessão principal e cinco sessões de apoio

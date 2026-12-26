@@ -6,6 +6,7 @@ wom é um projeto aberto de pesquisa que compara como diferentes linguagens de p
 
 ## Materiais de pesquisa
 
+- [Relações sociais e saúde](references/health-networks/README.pt-BR.md) · [34 obras e casos de teste](references/health-networks/STUDIES.pt-BR.md) · [08](RESEARCH.md#pt-br-08)
 - [Mensuração e inferência em redes sociais](references/social-capital/README.pt-BR.md)
 - [Argumentos e contraexemplos executáveis](references/social-capital/studies/claims/README.pt-BR.md)
 - [120 argumentos de 28 obras](references/social-capital/studies/arguments/README.pt-BR.md)
@@ -27,6 +28,13 @@ Comparam-se argumentos de 28 obras em Python e JavaScript, com contraexemplos e 
 ## Verificação e contribuições
 
 [Escopo da revisão e participação da IA](RESEARCH.md#pt-br) · [Como contribuir](CONTRIBUTING.md#pt-br) · [Citação](CITATION.cff) · [Licenças](LICENSING.md#pt-br)
+
+A distribuição das tarefas de implementação e revisão variou conforme a versão.
+
+- [01](RESEARCH.md#pt-br-01) · OpenAI Codex · `gpt-6.3-astra` · `high` → `ultra`
+- [02–08](RESEARCH.md#pt-br-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [05](RESEARCH.md#pt-br-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (apenas encerramento e transição)
+- [05–08](RESEARCH.md#pt-br-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 Ao citar resultados, consulte o trabalho original e as eventuais correções. Para citar o código, informe o identificador do commit e o do caso.
 

@@ -26,3 +26,5 @@ python -B examples/01-advice/check.py
 ```
 
 [NetworkX](compare_networkx.py) · [Alcance de la revisión y participación de la IA](../../RESEARCH.md#es)
+
+[Implementación y revisión](../../RESEARCH.md#es-01) · OpenAI Codex · `gpt-6.3-astra` · La sesión principal pasó de `high` a `ultra`. Las tres sesiones de apoyo utilizaron `ultra`.

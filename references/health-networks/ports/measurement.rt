@@ -1,0 +1,184 @@
+// SPDX-License-Identifier: Apache-2.0
+//! Finite measurement rules. Never turn invalid counts into negative evidence.
+#![dialect(Rust)]
+
+// H01. Children contacted regularly add people but just one role.
+// other is the number of distinct qualifying domains among the other ten.
+pub fn roles(other: u32, children: u32) -> u32 {
+    if other > 10 { return 99; }
+    if children == 0 { other } else { other + 1 }
+}
+
+// H07. Before/after counts alone cannot identify continuity. 0 means undefined.
+// 1 stable membership, 2 turnover at constant size, 3 size change.
+pub fn roster(linked: bool, before: u32, after: u32, common: u32) -> u32 {
+    if !linked || common > before || common > after { return 0; }
+    if before != after { return 3; }
+    if before == common { 1 } else { 2 }
+}
+
+// H08. Branch-ineligible (2), not returned (3), missing (4), observed (5).
+// 0 inconsistent or outside the completed-interview population.
+pub fn item(interview: bool, returned: bool, eligible: bool, answered: bool) -> u32 {
+    if !interview || (answered && (!returned || !eligible)) { return 0; }
+    if !returned { return 3; }
+    if !eligible { return 2; }
+    if answered { 5 } else { 4 }
+}
+
+// H11. Given only the number of supported functions and a proposed count of
+// distinct helpers, can exactly one helper per positive function realize it?
+// This restricted construction is a counterexample, not a survey assumption.
+pub fn helpers(f: u32, n: u32) -> u32 {
+    if f > 6 { return 0; }
+    if n > f || (f > 0 && n == 0) { 1 } else { 2 }
+}
+
+// H12. 99 invalid. 98 literal rule leaves raw count seven unassigned.
+// Do not silently top-code it on the basis of the printed range.
+pub fn breadth(types: u32) -> u32 {
+    if types > 12 { return 99; }
+    if types == 7 { return 98; }
+    if types > 7 { 6 } else { types }
+}
+
+// H15. 0 inconsistent, 1 below three, 2 at least three, 3 incomplete.
+pub fn support(yes: u32, unknown: u32) -> u32 {
+    if yes > 6 || unknown > 6 { return 0; }
+    if yes + unknown > 6 { return 0; }
+    if yes >= 3 { return 2; }
+    if yes + unknown < 3 { 1 } else { 3 }
+}
+
+// H16/H25. Local design window supplied by caller; integer months since birth.
+// 1/2 pre-cutoff without/with cover, 3/4 at or above without/with.
+// Membership status is observed, never inferred from assignment.
+pub fn threshold(age_months: u32, cutoff: u32, enrolled: bool) -> u32 {
+    if cutoff != 312 && cutoff != 780 { return 0; }
+    let group = if age_months < cutoff { 1 } else { 3 };
+    if enrolled { group + 1 } else { group }
+}
+
+// H23/H24. Four means in hundredths, on a common complete case set.
+// Numerator of overall rest capability; denominator 1900. 0 = not available.
+pub fn rest(same: bool, a: u32, d: u32, x: u32, r: u32) -> u32 {
+    if !same || a < 100 || a > 500 || d < 100 || d > 500 { return 0; }
+    if x < 100 || x > 500 || r < 100 || r > 500 { return 0; }
+    8*a + 3*d + 3*(600-x) + 5*r
+}
+
+// H29. 1 rests sufficiently, 2 insufficient, 3 borderline, 4 risk.
+// Missing capacity cannot undo sufficient rest. Otherwise require known capacity.
+pub fn class_of_rest(enough: bool, known: bool, adequate: u32) -> u32 {
+    if known && adequate > 2 { return 0; }
+    if enough { return 1; }
+    if !known { return 0; }
+    4 - adequate
+}
+
+// H30. Use the named/household intersection, not the total household size.
+// 99 unresolved. Scope: observed names within the five-slot instrument only.
+pub fn outside(complete: bool, named: u32, home: u32, common: u32) -> u32 {
+    if !complete || named > 5 || common > named || common > home { return 99; }
+    named - common
+}
+
+fn main() -> u8 {
+    if roles(1, 0) != 1 { return 1; }
+    if roles(1, 3) != 2 { return 2; }
+    if roles(10, 1) != 11 { return 3; }
+    if roles(11, 1) != 99 { return 4; }
+    if roles(10, 4294967295) != 11 { return 5; }
+    if roster(true, 3, 3, 3) != 1 { return 6; }
+    if roster(true, 3, 3, 2) != 2 { return 7; }
+    if roster(true, 3, 4, 3) != 3 { return 8; }
+    if roster(false, 3, 3, 0) != 0 { return 9; }
+    if roster(true, 1, 0, 1) != 0 { return 10; }
+    if item(true, true, true, true) != 5 { return 11; }
+    if item(true, true, false, false) != 2 { return 12; }
+    if item(true, true, true, false) != 4 { return 13; }
+    if item(true, false, true, false) != 3 { return 14; }
+    if item(true, false, true, true) != 0 { return 15; }
+    if item(false, false, false, false) != 0 { return 16; }
+    if helpers(6, 1) != 2 { return 17; }
+    if helpers(6, 6) != 2 { return 18; }
+    if helpers(6, 0) != 1 { return 19; }
+    if helpers(0, 0) != 2 { return 20; }
+    if helpers(0, 1) != 1 { return 21; }
+    if helpers(7, 1) != 0 { return 22; }
+    if breadth(0) != 0 { return 23; }
+    if breadth(6) != 6 { return 24; }
+    if breadth(7) != 98 { return 25; }
+    if breadth(8) != 6 { return 26; }
+    if breadth(12) != 6 { return 27; }
+    if breadth(13) != 99 { return 28; }
+    if support(2, 1) != 3 { return 29; }
+    if support(2, 0) != 1 { return 30; }
+    if support(3, 0) != 2 { return 31; }
+    if support(3, 4) != 0 { return 32; }
+    if support(4294967295, 1) != 0 { return 33; }
+    if threshold(311, 312, false) != 1 { return 34; }
+    if threshold(312, 312, false) != 3 { return 35; }
+    if threshold(311, 312, true) != 2 { return 36; }
+    if threshold(312, 312, true) != 4 { return 37; }
+    if threshold(779, 780, true) != 2 { return 38; }
+    if threshold(780, 780, false) != 3 { return 39; }
+    if threshold(780, 780, true) != 4 { return 40; }
+    if threshold(780, 650, true) != 0 { return 41; }
+    if rest(true, 324, 324, 285, 306) != 6039 { return 42; }
+    if rest(true, 100, 100, 500, 100) != 1900 { return 43; }
+    if rest(true, 500, 500, 100, 500) != 9500 { return 44; }
+    if rest(false, 324, 324, 285, 306) != 0 { return 45; }
+    if rest(true, 100, 100, 501, 100) != 0 { return 46; }
+    if class_of_rest(true, true, 0) != 1 { return 47; }
+    if class_of_rest(false, true, 0) != 4 { return 48; }
+    if class_of_rest(false, true, 1) != 3 { return 49; }
+    if class_of_rest(false, true, 2) != 2 { return 50; }
+    if class_of_rest(true, false, 0) != 1 { return 51; }
+    if class_of_rest(false, false, 0) != 0 { return 52; }
+    if class_of_rest(false, true, 3) != 0 { return 53; }
+    if outside(true, 3, 2, 1) != 2 { return 54; }
+    if outside(true, 0, 1, 0) != 0 { return 55; }
+    if outside(true, 6, 0, 0) != 99 { return 56; }
+    if outside(true, 1, 1, 2) != 99 { return 57; }
+    if outside(false, 3, 2, 1) != 99 { return 58; }
+    if outside(true, 5, 3, 3) != 2 { return 59; }
+    let mut i: u32 = 0;
+    while i < 729 {
+        let mut temp = i;
+        let mut positive: u32 = 0;
+        let mut negative: u32 = 0;
+        let mut j: u32 = 0;
+        while j < 6 {
+            let d = temp % 3;
+            if d == 1 { positive += 1; }
+            if d == 0 { negative += 1; }
+            temp = temp / 3;
+            j += 1;
+        }
+        let truth = if positive >= 3 { 2 } else if negative >= 4 { 1 } else { 3 };
+        if support(positive, 6 - positive - negative) != truth { return 90; }
+        i += 1;
+    }
+    let mut k: u32 = 0;
+    while k < 1024 {
+        let mut m = k;
+        let mut n: u32 = 0;
+        let mut h: u32 = 0;
+        let mut both: u32 = 0;
+        let mut out: u32 = 0;
+        let mut j: u32 = 0;
+        while j < 5 {
+            let d = m % 4;
+            if d == 1 || d == 3 { n += 1; }
+            if d >= 2 { h += 1; }
+            if d == 3 { both += 1; }
+            if d == 1 { out += 1; }
+            m = m / 4;
+            j += 1;
+        }
+        if outside(true, n, h, both) != out { return 91; }
+        k += 1;
+    }
+    0
+}

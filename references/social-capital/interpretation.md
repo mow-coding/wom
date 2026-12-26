@@ -22,7 +22,7 @@
 
 유럽 35개국 연구는 질문을 바꿨다. 타인을 덜 신뢰하는 사람들은 국가 평균 신뢰가 높은 곳에서 자신의 건강을 더 나쁘게 평가했다([N13](CATALOGUE.md#n13) 초록). 개인의 신뢰와 건강 사이의 연관성이 국가 맥락에 따라 달라지는 상호작용이다. 계산할 때 개인의 응답과 국가 평균을 따로 보존하자. 국가의 높은 신뢰가 건강을 해쳤다고 단정할 수는 없다.
 
-[← 목록으로](README.md)
+[← 목록으로](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
 
 <a name="en"></a>
 
@@ -44,7 +44,7 @@ A Seoul study covered 5,482 people in 2,742 households across 25 districts. Perc
 
 A study across 35 European countries asked a different question. Individuals with low trust reported worse health where national average trust was higher ([N13](CATALOGUE.md#n13), abstract). This interaction means the link between personal trust and health varied by national context. Keep individual responses and national averages separate. The result cannot establish that higher national trust harmed health.
 
-[← Back to the guide](README.en.md)
+[← Back to the guide](README.en.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
 
 <a name="ja"></a>
 
@@ -66,7 +66,7 @@ A study across 35 European countries asked a different question. Individuals wit
 
 欧州35か国の研究は別の問いを立てた。他者への信頼が低い人は、国の平均信頼度が高いところで自分の健康をより低く評価した（[N13](CATALOGUE.md#n13) 要旨）。個人の信頼と健康の関連が国の状況によって変わる交互作用だ。集計するときは個人の回答と国の平均を分けて残そう。国の信頼度の高さが健康を損ねたとは断定できない。
 
-[← 一覧に戻る](README.ja.md)
+[← 一覧に戻る](README.ja.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ja-03)
 
 <a name="es"></a>
 
@@ -88,7 +88,7 @@ En Seúl se estudiaron 5.482 personas de 2.742 hogares en 25 distritos. La dispo
 
 En 35 países europeos, las personas con poca confianza en los demás declararon peor salud donde la confianza media nacional era mayor ([N13](CATALOGUE.md#n13), resumen). Esta interacción indica que la asociación entre confianza personal y salud variaba según el contexto nacional. Conservemos por separado respuestas individuales y medias nacionales. El resultado no demuestra que una confianza nacional elevada perjudicara la salud.
 
-[← Volver a la guía](README.es.md)
+[← Volver a la guía](README.es.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#es-03)
 
 <a name="pt-br"></a>
 
@@ -110,4 +110,4 @@ Em Seul, a pesquisa abrangeu 5.482 pessoas em 2.742 domicílios de 25 distritos.
 
 Em 35 países europeus, pessoas com pouca confiança nos outros relataram pior saúde onde a confiança média nacional era maior ([N13](CATALOGUE.md#n13), resumo). Essa interação indica que a associação entre confiança individual e saúde variou conforme o contexto nacional. Guarde separadamente as respostas individuais e as médias nacionais. O resultado não demonstra que a confiança nacional elevada tenha prejudicado a saúde.
 
-[← Voltar ao guia](README.pt-BR.md)
+[← Voltar ao guia](README.pt-BR.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#pt-br-03)

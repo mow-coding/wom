@@ -140,3 +140,8 @@ python references/social-capital/twins.py
 서지 수정 후에는 [생성기](build.py)를 `--check` 없이 실행한다. 이 검사는 논문의 결론이나 외부 링크의 현재 접속 가능성을 판정하지 않는다.
 
 연구자가 주제와 범위를 정했다. OpenAI Codex의 주 세션과 보조 세션 3개가 모두 `gpt-6.3-astra`(추론 수준 `ultra`)를 사용해 문헌 선정, 근거 대조, 사례 설계, 구현, 번역과 자체 검사를 분담했다. 05 최초 공개 시점에는 Claude와 외부 연구자의 독립 검토가 완료되지 않았다. [연구 기록과 AI 설정](../../RESEARCH.md#ko)
+
+05판 공개 후 Anthropic Claude Code가 원문과 구현을 대조했다. `claude-fable-5-2`는 `max`로 초기 검토를 맡았고 `medium`은 작업 중단과 진행 상황 정리에만 썼다. `claude-opus-5-6`는 `high`로 추가 대조와 반례 검사를 거쳐 최종 판정을 내렸다. [05판 원문 대조 범위](../../RESEARCH.md#ko-05)
+
+- [06판 검토와 07판 구현](../../RESEARCH.md#ko-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [07판 독립 검토](../../RESEARCH.md#ko-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

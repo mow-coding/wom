@@ -26,3 +26,5 @@ python -B examples/01-advice/check.py
 ```
 
 [NetworkX](compare_networkx.py) · [検証範囲とAIの担当](../../RESEARCH.md#ja)
+
+[実装と検証](../../RESEARCH.md#ja-01) · OpenAI Codex · `gpt-6.3-astra` · 主セッションでは `high` から `ultra` に切り替えた。補助セッションは3件とも `ultra` を使用した。

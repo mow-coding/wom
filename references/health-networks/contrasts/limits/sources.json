@@ -1,0 +1,52 @@
+{
+  "H08": {
+    "doi": "10.1093/geronb/gbu044",
+    "locator": "S38–S50, Table 2 and Results, Biomeasure path",
+    "outcome": "Leave-behind questionnaire nonreturn among wave 2 interview participants",
+    "coding": "Path numbers start at 1. Percentages and percentage-point differences refer to nonreturn. The watch flag records assignment to a protocol.",
+    "inference": "The global F test, contrasts against path 1 and reported Scheffé bounds have separate fields. An absent bound is unknown."
+  },
+  "H09": {
+    "doi": "10.1177/0164027515581421",
+    "locator": "150–177, Table 2 and the regression for 1,077 unpartnered respondents, cited as Table 3 and headed Table 4 in the online text",
+    "population": "Older adults living with their own children and no additional residents. Comparisons use a co-resident partner alone or living alone as the respective references.",
+    "coding": "Network size, support, demands, household disorder and log income relative to needs. Higher demands and disorder are adverse. The marginal marker ‡ denotes p<.10.",
+    "inference": "Both contrasts lie outside the seven household hypotheses. A missing significance mark does not establish equality."
+  },
+  "H12": {
+    "doi": "10.1080/01639625.2024.2431063",
+    "locator": "264–265, measure definitions. 266, text. 268, Table 2",
+    "outcome": "Expected count of distinct reported behaviors",
+    "coding": "Models 1 and 2 compare each visit category with no visits, within and between people. Inbound refers to visits by relatives to Korea. Outbound refers to visits by the adolescent abroad. Model 3 uses visit by self-esteem interactions. The marker † denotes p<.10. Decisions use .05.",
+    "conflict": {
+      "predictor": "outbound_only",
+      "model": 2,
+      "contrast": "within",
+      "text_p": 0.66,
+      "table_mark": "†",
+      "exact_p_resolved": false
+    },
+    "inference": "The direction is compatible with a theoretical prediction. No mechanism is identified. The handling of a raw count of exactly seven remains unresolved."
+  },
+  "H20": {
+    "doi": "10.31888/JKGS.2022.42.5.1017",
+    "locator": "1025, variance expression. 1027, Table 2. 1028–1029, reported changes. 1030, Table 3",
+    "outcome": "Seven-item CES-D score, higher values indicate more symptoms",
+    "timing": "Before and after bereavement, absolute distances in years. le1 includes year 1, 1_3 means (1,3], 3_7 means (3,7], gt7 exceeds 7.",
+    "reference": "Continuing marriage except model 4, which uses the final year before loss. Models 2 and 3 use men as the reference for the female by period interaction.",
+    "direction": "Change equals the second estimate minus the first. The fuller models in 1→2, 2→3, 5→6 and 7→8 are 2, 2, 6 and 8.",
+    "conflict": {
+      "from_model": 7,
+      "to_model": 8,
+      "term": "women",
+      "period": "pre_3_7",
+      "prose": "excluded_in_prose",
+      "printed_p": "<0.05",
+      "resolved": false
+    },
+    "inference": "The article's reported tests of coefficient changes are separate from individual coefficient stars. A missing report is unclassified. The arithmetic checks both RMSE ratio directions. The absolute ratio computed when the radicand is positive supplies no new p-value.",
+    "formula": "Direct D = SE(full)^2 - SE(reduced)^2 × (RMSE(full) / RMSE(reduced))^2. Reciprocal exchanges the two RMSEs as a sensitivity check. A positive D allows the diagnostic |change| / sqrt(D).",
+    "bounds": "Each radicand is a [numerator, denominator] pair in squared CES-D points. Lower and upper bounds allow each printed SE and RMSE to vary independently by up to 0.0005.",
+    "result": "Both ratio conventions give negative upper bounds in 32 comparisons for models 2→3, 5→6 and 7→8. None of these yields a real-valued statistic from the displayed inputs. The 1→2 comparison gives positive lower bounds."
+  }
+}

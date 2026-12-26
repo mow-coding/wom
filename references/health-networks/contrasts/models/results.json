@@ -1,0 +1,1069 @@
+{
+  "inputs": {
+    "H01": [
+      [
+        0.028,
+        ""
+      ],
+      [
+        0.212,
+        "***"
+      ],
+      [
+        0.207,
+        "***"
+      ],
+      [
+        0.061,
+        "***"
+      ]
+    ],
+    "H03": {
+      "groups": [
+        [
+          -0.23,
+          -0.67,
+          0.3,
+          -0.36,
+          -0.3,
+          0.01
+        ],
+        [
+          -0.56,
+          -1.52,
+          0.53,
+          -0.66,
+          -1.15,
+          0.24
+        ]
+      ],
+      "family": [
+        65,
+        73
+      ]
+    },
+    "H07": {
+      "means": [
+        [
+          3.32,
+          3.29,
+          2.84,
+          2.76
+        ],
+        [
+          7.07,
+          7.02,
+          6.34,
+          6.36
+        ]
+      ],
+      "lost": [
+        3193,
+        17.1,
+        15.3
+      ]
+    },
+    "H10": [
+      5,
+      3,
+      5,
+      0.39,
+      -0.23
+    ],
+    "H13": {
+      "M/in/within/IRR": [
+        1.516,
+        "***"
+      ],
+      "M/in/within/B": [
+        0.03,
+        ""
+      ],
+      "M/in/between/IRR": [
+        2.143,
+        "***"
+      ],
+      "M/in/between/B": [
+        0.107,
+        ""
+      ],
+      "M/out/within/IRR": [
+        1.182,
+        ""
+      ],
+      "M/out/within/B": [
+        0.002,
+        ""
+      ],
+      "M/out/between/IRR": [
+        1.028,
+        ""
+      ],
+      "M/out/between/B": [
+        0.313,
+        "**"
+      ],
+      "M/both/within/IRR": [
+        1.441,
+        "*"
+      ],
+      "M/both/within/B": [
+        0.181,
+        "**"
+      ],
+      "M/both/between/IRR": [
+        1.286,
+        ""
+      ],
+      "M/both/between/B": [
+        0.292,
+        ""
+      ],
+      "F/in/within/IRR": [
+        1.171,
+        ""
+      ],
+      "F/in/within/B": [
+        0.066,
+        ""
+      ],
+      "F/in/between/IRR": [
+        2.245,
+        "**"
+      ],
+      "F/in/between/B": [
+        0.031,
+        ""
+      ],
+      "F/out/within/IRR": [
+        1.217,
+        ""
+      ],
+      "F/out/within/B": [
+        0.106,
+        "**"
+      ],
+      "F/out/between/IRR": [
+        2.041,
+        ""
+      ],
+      "F/out/between/B": [
+        -0.041,
+        ""
+      ],
+      "F/both/within/IRR": [
+        1.266,
+        ""
+      ],
+      "F/both/within/B": [
+        0.142,
+        "**"
+      ],
+      "F/both/between/IRR": [
+        2.34,
+        ""
+      ],
+      "F/both/between/B": [
+        0.112,
+        ""
+      ]
+    },
+    "H16": {
+      "mental_professional/CCT": [
+        -0.488,
+        "**",
+        "12months"
+      ],
+      "mental_professional/IK": [
+        -0.4692,
+        "**",
+        "12months"
+      ],
+      "health_professional/CCT": [
+        -0.517,
+        "",
+        "2weeks"
+      ],
+      "health_professional/IK": [
+        -0.1414,
+        "",
+        "2weeks"
+      ],
+      "medical_specialist/CCT": [
+        -0.3319,
+        "",
+        "12months"
+      ],
+      "medical_specialist/IK": [
+        -0.1817,
+        "",
+        "12months"
+      ]
+    },
+    "H22": {
+      "printed": {
+        "yes/child_adult_grandchild": true,
+        "yes/grandchild_no_child": false,
+        "yes/child_young_grandchild": false,
+        "no/child_adult_grandchild": true,
+        "no/grandchild_no_child": true,
+        "no/child_young_grandchild": false
+      },
+      "data": {
+        "yes/child": [
+          [
+            -14.562,
+            "***"
+          ],
+          [
+            -3.395,
+            "***"
+          ],
+          [
+            7.55,
+            "*"
+          ],
+          [
+            150.664,
+            "***"
+          ],
+          [
+            0.547,
+            "***"
+          ]
+        ],
+        "yes/grandchild_no_child": [
+          [
+            3.987,
+            ""
+          ],
+          [
+            -1.242,
+            ""
+          ],
+          [
+            -2.906,
+            ""
+          ],
+          [
+            -3.749,
+            ""
+          ],
+          [
+            -0.02,
+            ""
+          ]
+        ],
+        "yes/child_adult_grandchild": [
+          [
+            3.214,
+            ""
+          ],
+          [
+            1.75,
+            ""
+          ],
+          [
+            13.999,
+            "*"
+          ],
+          [
+            145.973,
+            "***"
+          ],
+          [
+            0.857,
+            "***"
+          ]
+        ],
+        "yes/child_young_grandchild": [
+          [
+            -4.014,
+            ""
+          ],
+          [
+            -1.536,
+            ""
+          ],
+          [
+            -4.554,
+            ""
+          ],
+          [
+            379.701,
+            "***"
+          ],
+          [
+            0.407,
+            "***"
+          ]
+        ],
+        "no/child": [
+          [
+            -20.789,
+            "***"
+          ],
+          [
+            -1.113,
+            ""
+          ],
+          [
+            12.702,
+            "*"
+          ],
+          [
+            120.581,
+            "***"
+          ],
+          [
+            0.695,
+            "***"
+          ]
+        ],
+        "no/grandchild_no_child": [
+          [
+            11.498,
+            ""
+          ],
+          [
+            -4.343,
+            ""
+          ],
+          [
+            -37.61,
+            "+"
+          ],
+          [
+            -11.128,
+            ""
+          ],
+          [
+            -0.419,
+            "+"
+          ]
+        ],
+        "no/child_adult_grandchild": [
+          [
+            0.419,
+            ""
+          ],
+          [
+            0.194,
+            ""
+          ],
+          [
+            20.322,
+            "*"
+          ],
+          [
+            129.813,
+            "***"
+          ],
+          [
+            0.914,
+            "***"
+          ]
+        ],
+        "no/child_young_grandchild": [
+          [
+            -7.969,
+            ""
+          ],
+          [
+            -0.332,
+            ""
+          ],
+          [
+            -15.321,
+            ""
+          ],
+          [
+            100.027,
+            "***"
+          ],
+          [
+            0.731,
+            "***"
+          ]
+        ]
+      }
+    },
+    "H24": {
+      "predicted": "lower",
+      "observed": "higher",
+      "facets": {
+        "20_39/self_rated_health": [
+          [
+            "autonomy",
+            -0.073,
+            ""
+          ],
+          [
+            "detachment",
+            0.168,
+            ""
+          ],
+          [
+            "anxiety",
+            -0.216,
+            "**"
+          ],
+          [
+            "resources",
+            0.042,
+            ""
+          ]
+        ],
+        "40_59/self_rated_health": [
+          [
+            "autonomy",
+            -0.002,
+            ""
+          ],
+          [
+            "detachment",
+            0.103,
+            ""
+          ],
+          [
+            "anxiety",
+            -0.075,
+            ""
+          ],
+          [
+            "resources",
+            0.103,
+            ""
+          ]
+        ],
+        "60plus/self_rated_health": [
+          [
+            "autonomy",
+            -0.039,
+            ""
+          ],
+          [
+            "detachment",
+            -0.011,
+            ""
+          ],
+          [
+            "anxiety",
+            -0.05,
+            ""
+          ],
+          [
+            "resources",
+            0.254,
+            "***"
+          ]
+        ],
+        "20_39/depressive_symptoms": [
+          [
+            "autonomy",
+            -0.034,
+            ""
+          ],
+          [
+            "detachment",
+            0.024,
+            ""
+          ],
+          [
+            "anxiety",
+            0.256,
+            "***"
+          ],
+          [
+            "resources",
+            -0.207,
+            "***"
+          ]
+        ],
+        "40_59/depressive_symptoms": [
+          [
+            "autonomy",
+            -0.13,
+            "*"
+          ],
+          [
+            "detachment",
+            -0.028,
+            ""
+          ],
+          [
+            "anxiety",
+            0.112,
+            "**"
+          ],
+          [
+            "resources",
+            -0.077,
+            ""
+          ]
+        ],
+        "60plus/depressive_symptoms": [
+          [
+            "autonomy",
+            -0.139,
+            "**"
+          ],
+          [
+            "detachment",
+            -0.013,
+            ""
+          ],
+          [
+            "anxiety",
+            0.091,
+            "*"
+          ],
+          [
+            "resources",
+            -0.081,
+            "*"
+          ]
+        ]
+      }
+    },
+    "H30": [
+      [
+        [
+          1.41,
+          -0.45,
+          "*",
+          "children",
+          "1",
+          2333
+        ],
+        [
+          3.88,
+          -0.3,
+          "",
+          "children",
+          "1",
+          2333
+        ]
+      ],
+      [
+        [
+          1.41,
+          -0.43,
+          "*",
+          "children",
+          "2",
+          2327
+        ],
+        [
+          3.88,
+          -0.14,
+          "",
+          "children",
+          "2",
+          2327
+        ]
+      ]
+    ]
+  },
+  "outputs": {
+    "H01": [
+      false,
+      true,
+      true,
+      true,
+      null,
+      {
+        "1a": true,
+        "1b": false
+      }
+    ],
+    "H03": [
+      [
+        true,
+        -0.06,
+        true,
+        true
+      ],
+      [
+        true,
+        -0.13,
+        true,
+        true
+      ],
+      8
+    ],
+    "H07": [
+      [
+        -0.03,
+        -0.08,
+        true
+      ],
+      [
+        -0.05,
+        0.02,
+        false
+      ],
+      [
+        3193,
+        17.1,
+        15.3,
+        null
+      ]
+    ],
+    "H10": [
+      13,
+      true,
+      true,
+      null,
+      [
+        "PRQ",
+        "NRQ",
+        "shared_activities"
+      ]
+    ],
+    "H13": {
+      "M/in/within/IRR": [
+        "IRR",
+        1.516,
+        "***",
+        "above",
+        null
+      ],
+      "M/in/within/B": [
+        "B",
+        0.03,
+        "",
+        "above",
+        null
+      ],
+      "M/in/between/IRR": [
+        "IRR",
+        2.143,
+        "***",
+        "above",
+        null
+      ],
+      "M/in/between/B": [
+        "B",
+        0.107,
+        "",
+        "above",
+        null
+      ],
+      "M/out/within/IRR": [
+        "IRR",
+        1.182,
+        "",
+        "above",
+        null
+      ],
+      "M/out/within/B": [
+        "B",
+        0.002,
+        "",
+        "above",
+        null
+      ],
+      "M/out/between/IRR": [
+        "IRR",
+        1.028,
+        "",
+        "above",
+        null
+      ],
+      "M/out/between/B": [
+        "B",
+        0.313,
+        "**",
+        "above",
+        null
+      ],
+      "M/both/within/IRR": [
+        "IRR",
+        1.441,
+        "*",
+        "above",
+        null
+      ],
+      "M/both/within/B": [
+        "B",
+        0.181,
+        "**",
+        "above",
+        null
+      ],
+      "M/both/between/IRR": [
+        "IRR",
+        1.286,
+        "",
+        "above",
+        null
+      ],
+      "M/both/between/B": [
+        "B",
+        0.292,
+        "",
+        "above",
+        null
+      ],
+      "F/in/within/IRR": [
+        "IRR",
+        1.171,
+        "",
+        "above",
+        null
+      ],
+      "F/in/within/B": [
+        "B",
+        0.066,
+        "",
+        "above",
+        null
+      ],
+      "F/in/between/IRR": [
+        "IRR",
+        2.245,
+        "**",
+        "above",
+        null
+      ],
+      "F/in/between/B": [
+        "B",
+        0.031,
+        "",
+        "above",
+        null
+      ],
+      "F/out/within/IRR": [
+        "IRR",
+        1.217,
+        "",
+        "above",
+        null
+      ],
+      "F/out/within/B": [
+        "B",
+        0.106,
+        "**",
+        "above",
+        null
+      ],
+      "F/out/between/IRR": [
+        "IRR",
+        2.041,
+        "",
+        "above",
+        null
+      ],
+      "F/out/between/B": [
+        "B",
+        -0.041,
+        "",
+        "below",
+        null
+      ],
+      "F/both/within/IRR": [
+        "IRR",
+        1.266,
+        "",
+        "above",
+        null
+      ],
+      "F/both/within/B": [
+        "B",
+        0.142,
+        "**",
+        "above",
+        null
+      ],
+      "F/both/between/IRR": [
+        "IRR",
+        2.34,
+        "",
+        "above",
+        null
+      ],
+      "F/both/between/B": [
+        "B",
+        0.112,
+        "",
+        "above",
+        null
+      ]
+    },
+    "H16": {
+      "mental_professional/CCT": [
+        true,
+        true,
+        "12months"
+      ],
+      "mental_professional/IK": [
+        true,
+        true,
+        "12months"
+      ],
+      "health_professional/CCT": [
+        true,
+        false,
+        "2weeks"
+      ],
+      "health_professional/IK": [
+        true,
+        false,
+        "2weeks"
+      ],
+      "medical_specialist/CCT": [
+        true,
+        false,
+        "12months"
+      ],
+      "medical_specialist/IK": [
+        true,
+        false,
+        "12months"
+      ]
+    },
+    "H22": [
+      3,
+      3,
+      {
+        "yes/child": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          null
+        ],
+        "yes/grandchild_no_child": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          false
+        ],
+        "yes/child_adult_grandchild": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ],
+          true
+        ],
+        "yes/child_young_grandchild": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ],
+          false
+        ],
+        "no/child": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          null
+        ],
+        "no/grandchild_no_child": [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          true
+        ],
+        "no/child_adult_grandchild": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ],
+          true
+        ],
+        "no/child_young_grandchild": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ],
+          false
+        ]
+      }
+    ],
+    "H24": [
+      true,
+      null,
+      {
+        "20_39/self_rated_health": [
+          "anxiety"
+        ],
+        "40_59/self_rated_health": [],
+        "60plus/self_rated_health": [
+          "resources"
+        ],
+        "20_39/depressive_symptoms": [
+          "anxiety",
+          "resources"
+        ],
+        "40_59/depressive_symptoms": [
+          "autonomy",
+          "anxiety"
+        ],
+        "60plus/depressive_symptoms": [
+          "autonomy",
+          "anxiety",
+          "resources"
+        ]
+      }
+    ],
+    "H30": [
+      [
+        true,
+        true,
+        false,
+        -0.15,
+        null
+      ],
+      [
+        true,
+        true,
+        false,
+        -0.29,
+        null
+      ]
+    ],
+    "H13_pairs": {
+      "in/within/IRR": [
+        "***",
+        "",
+        null
+      ],
+      "in/within/B": [
+        "",
+        "",
+        null
+      ],
+      "in/between/IRR": [
+        "***",
+        "**",
+        null
+      ],
+      "in/between/B": [
+        "",
+        "",
+        null
+      ],
+      "out/within/IRR": [
+        "",
+        "",
+        null
+      ],
+      "out/within/B": [
+        "",
+        "**",
+        null
+      ],
+      "out/between/IRR": [
+        "",
+        "",
+        null
+      ],
+      "out/between/B": [
+        "**",
+        "",
+        null
+      ],
+      "both/within/IRR": [
+        "*",
+        "",
+        null
+      ],
+      "both/within/B": [
+        "**",
+        "**",
+        null
+      ],
+      "both/between/IRR": [
+        "",
+        "",
+        null
+      ],
+      "both/between/B": [
+        "",
+        "",
+        null
+      ]
+    }
+  },
+  "paired_marked_mismatch_alternative_robust": {
+    "H02/2": [
+      57,
+      22,
+      3,
+      9,
+      3
+    ],
+    "H02/3": [
+      70,
+      26,
+      1,
+      18,
+      1
+    ],
+    "H02/4": [
+      118,
+      25,
+      2,
+      20,
+      2
+    ],
+    "H05/2": [
+      33,
+      18,
+      9,
+      0,
+      9
+    ],
+    "H05/3": [
+      66,
+      31,
+      22,
+      1,
+      22
+    ],
+    "H05/4": [
+      33,
+      16,
+      13,
+      1,
+      13
+    ]
+  }
+}

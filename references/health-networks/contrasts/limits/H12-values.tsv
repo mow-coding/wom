@@ -1,0 +1,19 @@
+id	page	table	predictor	model	contrast	mark_printed	IRR	SE
+H12	268	2	inbound_only	1	within	**	1.406	0.169
+H12	268	2	inbound_only	1	between	**	2.175	0.500
+H12	268	2	inbound_only	2	within	**	1.419	0.170
+H12	268	2	inbound_only	2	between	**	2.205	0.504
+H12	268	2	outbound_only	1	within		1.222	0.144
+H12	268	2	outbound_only	1	between		1.488	0.390
+H12	268	2	outbound_only	2	within	†	1.241	0.146
+H12	268	2	outbound_only	2	between		1.455	0.379
+H12	268	2	both	1	within		1.327	0.243
+H12	268	2	both	1	between		1.690	0.624
+H12	268	2	both	2	within		1.313	0.239
+H12	268	2	both	2	between		1.612	0.592
+H12	268	2	inbound_x_esteem	3	within		0.871	0.108
+H12	268	2	inbound_x_esteem	3	between		0.717	0.213
+H12	268	2	outbound_x_esteem	3	within		1.244	0.192
+H12	268	2	outbound_x_esteem	3	between		1.659	0.594
+H12	268	2	both_x_esteem	3	within		1.060	0.257
+H12	268	2	both_x_esteem	3	between		0.555	0.297

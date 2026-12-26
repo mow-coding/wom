@@ -140,3 +140,8 @@ python references/social-capital/twins.py
 Tras modificar las referencias, ejecuta el [generador](build.py) sin `--check`. Esta comprobación no evalúa las conclusiones de las obras ni verifica la disponibilidad actual de los enlaces externos.
 
 La persona responsable de la investigación definió el tema y delimitó el alcance del estudio. Tanto la sesión principal de OpenAI Codex como las tres sesiones de apoyo utilizaron `gpt-6.3-astra` con el nivel de razonamiento `ultra`. Se repartieron la selección de la bibliografía, el cotejo de las afirmaciones con las fuentes, el diseño de los ejemplos, la programación, la traducción y la revisión de su propio trabajo. En el momento de la publicación inicial de la versión 05, las revisiones independientes de Claude y de especialistas externos seguían pendientes. [Registro de investigación y configuración de la IA](../../RESEARCH.md#es)
+
+Tras la publicación de la versión 05, Anthropic Claude Code cotejó la implementación con las fuentes. `claude-fable-5-2` utilizó `max` para la revisión inicial y `medium` solo para interrumpir el trabajo y documentar su estado. `claude-opus-5-6` utilizó `high` para ampliar el cotejo, examinar contraejemplos y emitir el dictamen final. [Alcance del cotejo de fuentes de la versión 05](../../RESEARCH.md#es-05)
+
+- [Revisión de la versión 06 e implementación de la 07](../../RESEARCH.md#es-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Revisión independiente de la versión 07](../../RESEARCH.md#es-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

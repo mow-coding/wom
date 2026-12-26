@@ -160,3 +160,5 @@ Juyeon Kim · Jungtaek Lee (2024) · *Age-Specific Changes in the Effects of Soc
 元データによるモデルの再推定は行っていない。
 
 [OpenAI Codex · `gpt-6.3-astra` · `ultra` · 版ごとの検証範囲とAIの担当](../../../../RESEARCH.md#ja)
+
+[05版全体の検証過程](../../../../RESEARCH.md#ja-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (初期照合), `medium` (中断と進捗の記録) · `claude-opus-5-6` · `high` (追加照合と最終判断)

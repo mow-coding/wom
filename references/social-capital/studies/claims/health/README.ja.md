@@ -34,4 +34,6 @@
 python -B references/social-capital/studies/claims/health/check.py
 ```
 
-実装・翻訳・自己検証 · [OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../../../../RESEARCH.md#ja)
+- [06版の実装・解説・翻訳・自己検証](../../../../../RESEARCH.md#ja-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [06版の検証と07版の実装](../../../../../RESEARCH.md#ja-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [07版の独立検証](../../../../../RESEARCH.md#ja-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

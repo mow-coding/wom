@@ -27,7 +27,7 @@
 
 명단에 못 적은 경우, 관계가 없다고 답한 경우, 응답이 없는 경우를 구분한다. 명시적 거절에는 응답자의 의사도 담겨 있다. [N24](CATALOGUE.md#n24) 반복 조사에서는 어느 시점에 한 사람의 기록이 빠졌는지, 특정 관계만 관측되지 않았는지 구별한다. [N26](CATALOGUE.md#n26) 모의실험에서는 연결망, 결측 유형, 구하려는 지표에 따라 빠진 값을 가장 잘 추정하는 방법이 달랐다. [N25](CATALOGUE.md#n25)
 
-[← 한국어](README.md)
+[← 한국어](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
 
 <a name="en"></a>
 
@@ -56,7 +56,7 @@ Consider a fictional example inspired by asking for the total number of ties too
 
 Distinguish an omitted name, an explicit report of no ties and a missing response. Respect deliberate refusal as a choice. [N24](CATALOGUE.md#n24) At each survey wave, distinguish a missing person’s record from a missing tie observation. [N26](CATALOGUE.md#n26) In simulations, the best method for estimating missing values varied with the network, the missingness pattern and the measure of interest. [N25](CATALOGUE.md#n25)
 
-[← English](README.en.md)
+[← English](README.en.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
 
 <a name="ja"></a>
 
@@ -85,7 +85,7 @@ Distinguish an omitted name, an explicit report of no ties and a missing respons
 
 書ききれなかった場合、誰もいないと答えた場合、回答がない場合を区別する。明確な回答拒否は本人の意思として尊重する。[N24](CATALOGUE.md#n24) 各調査時点で、ある人の記録が丸ごと欠けた場合と特定の関係だけ観測されなかった場合を分ける。[N26](CATALOGUE.md#n26) シミュレーションでは、欠測値の推定に最も適した方法はネットワーク、欠測の仕方、求める指標によって異なった。[N25](CATALOGUE.md#n25)
 
-[← 日本語](README.ja.md)
+[← 日本語](README.ja.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ja-03)
 
 <a name="es"></a>
 
@@ -114,7 +114,7 @@ Ejemplo ficticio inspirado en la propuesta de preguntar también por el total de
 
 Conviene distinguir un nombre omitido, la ausencia declarada de vínculos y la falta de respuesta. Una negativa expresa merece respeto. [N24](CATALOGUE.md#n24) En cada ronda puede faltar el registro de una persona o la observación de un vínculo concreto. [N26](CATALOGUE.md#n26) En simulaciones, el mejor método para estimar los valores ausentes dependió de la red, el patrón de ausencia y el indicador estudiado. [N25](CATALOGUE.md#n25)
 
-[← Español](README.es.md)
+[← Español](README.es.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#es-03)
 
 <a name="pt-br"></a>
 
@@ -143,4 +143,4 @@ Exemplo fictício inspirado na proposta de perguntar também pelo total de vínc
 
 Convém distinguir um nome omitido, a declaração de que não há vínculos e a falta de resposta. Uma recusa explícita merece respeito. [N24](CATALOGUE.md#n24) Em cada rodada pode faltar o registro de uma pessoa ou a observação de um vínculo específico. [N26](CATALOGUE.md#n26) Nas simulações, o melhor método para estimar valores ausentes variou conforme a rede, o padrão de dados faltantes e o indicador estudado. [N25](CATALOGUE.md#n25)
 
-[← Português (Brasil)](README.pt-BR.md)
+[← Português (Brasil)](README.pt-BR.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#pt-br-03)

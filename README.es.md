@@ -6,6 +6,7 @@ wom es un proyecto abierto de investigación que compara la expresión de argume
 
 ## Materiales de investigación
 
+- [Relaciones sociales y salud](references/health-networks/README.es.md) · [34 obras y casos de prueba](references/health-networks/STUDIES.es.md) · [08](RESEARCH.md#es-08)
 - [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
 - [Argumentos y contraejemplos ejecutables](references/social-capital/studies/claims/README.es.md)
 - [120 argumentos de 28 obras](references/social-capital/studies/arguments/README.es.md)
@@ -27,6 +28,13 @@ Se comparan argumentos de 28 obras en Python y JavaScript, con contraejemplos y 
 ## Verificación y contribuciones
 
 [Alcance de la revisión y participación de la IA](RESEARCH.md#es) · [Cómo contribuir](CONTRIBUTING.md#es) · [Citación](CITATION.cff) · [Licencias](LICENSING.md#es)
+
+La distribución de las tareas de implementación y revisión varió según la versión.
+
+- [01](RESEARCH.md#es-01) · OpenAI Codex · `gpt-6.3-astra` · `high` → `ultra`
+- [02–08](RESEARCH.md#es-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [05](RESEARCH.md#es-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (solo cierre y traspaso)
+- [05–08](RESEARCH.md#es-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 Para citar un resultado, consulte la obra original y sus correcciones. Para citar el código, indique el identificador del commit y el del caso.
 

@@ -36,7 +36,7 @@ Sampson의 책 [C23](CATALOGUE.md#c23) 7장은 1995년 시카고 주민 조사�
 python references/social-capital/compare.py
 ```
 
-[← 한국어](README.md) · [wom](../../README.md)
+[← 한국어](README.md) · [wom](../../README.md) · [04 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-04)
 
 <a name="en"></a>
 
@@ -74,7 +74,7 @@ Of 64 assignments, 27 have complete affiliations and 37 have at least one missin
 python references/social-capital/compare.py
 ```
 
-[← English](README.en.md) · [wom](../../README.en.md)
+[← English](README.en.md) · [wom](../../README.en.md) · [04 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-04)
 
 <a name="ja"></a>
 
@@ -112,7 +112,7 @@ Sampsonの著書 [C23](CATALOGUE.md#c23) の第7章では、1995年のシカゴ�
 python references/social-capital/compare.py
 ```
 
-[← 日本語](README.ja.md) · [wom](../../README.ja.md)
+[← 日本語](README.ja.md) · [wom](../../README.ja.md) · [04 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ja-04)
 
 <a name="es"></a>
 
@@ -150,7 +150,7 @@ De las 64 combinaciones, 27 tienen afiliaciones completas y 37 presentan al meno
 python references/social-capital/compare.py
 ```
 
-[← Español](README.es.md) · [wom](../../README.es.md)
+[← Español](README.es.md) · [wom](../../README.es.md) · [04 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#es-04)
 
 <a name="pt-br"></a>
 
@@ -188,4 +188,4 @@ Das 64 combinações, 27 têm afiliações completas e 37 têm ao menos uma afil
 python references/social-capital/compare.py
 ```
 
-[← Português (Brasil)](README.pt-BR.md) · [wom](../../README.pt-BR.md)
+[← Português (Brasil)](README.pt-BR.md) · [wom](../../README.pt-BR.md) · [04 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#pt-br-04)

@@ -74,3 +74,5 @@ python -B check.py
 [Python](check.py)이 [JavaScript](claims.mjs)의 출력을 읽어 네 실험의 구조와 값을 비교한다. 소수의 절대 오차는 10⁻¹²까지 허용한다. 미상은 0과 구분한다. 네 실험 모두 일치했다. 원자료에서 모형을 재추정하지 않았다.
 
 [OpenAI Codex · `gpt-6.3-astra` · `ultra` · 판본별 검토와 AI 기여](../../../../RESEARCH.md#ko)
+
+[05판 전체의 검토 단계](../../../../RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (초기 대조), `medium` (작업 중단·상태 정리) · `claude-opus-5-6` · `high` (추가 대조·최종 판정)

@@ -51,3 +51,5 @@ En cada implementación hay 8 casos que cumplen la regla, 8 contraejemplos y 8 c
 **La siguiente pregunta para un estudio empírico.** Entre las personas que ocupaban la misma posición en la red, ¿a quiénes se les pidió que mediaran, quiénes lo intentaron y quiénes tenían autoridad para decidir? Son tres observaciones distintas.
 
 [Fuentes, comprobación de la edición y aportaciones de la IA](SOURCES.md#es) · [Volver a wom](../../README.es.md)
+
+[Implementación y revisión](../../RESEARCH.md#es-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · la sesión principal y cinco sesiones de apoyo

@@ -1,0 +1,34 @@
+study	file	functions	unit_and_scope
+H01	measurement.rt	roles	Person. Count qualifying roles. Count any number of children as one role.
+H02	overlap.rt	possible	Two changes for a common cohort. Require paired observations and valid margins.
+H03	indicators.rt	screen	Participant. Apply thresholds to estimated scores, keeping raw scores separate.
+H04	indicators.rt	marriage	Marriage history. Check the first dissolution and current status against the event count.
+H05	indicators.rt	ratio_gate	Two coefficients. Require the same sample, model and a nonzero denominator.
+H06	indicators.rt	visits	Predicted percentage by visit direction. Units are tenths of a percentage point.
+H07	measurement.rt	roster	Linked rosters. Distinguish turnover from a change in size.
+H08	measurement.rt	item	One interview. Keep nonreturn, ineligibility and item nonresponse distinct.
+H09	indicators.rt	resources	Household. Pool age categories of additional residents only without a partner or child.
+H10	indicators.rt	partner	Interview. Count a partner item only when both answered and linked.
+H11	measurement.rt	helpers	One potential helper per supported function. Feasibility under this assumption only.
+H12	measurement.rt	breadth	Person. Leave seven types unclassified under the literal threshold.
+H13	indicators.rt	interaction	Two observations. Compare centering before and after multiplication.
+H14	indicators.rt	mediation	Conditional indirect estimate. Keep sign reversal and zero inclusion separate.
+H15	measurement.rt	support	One meeting place. Count activity types among six, without classifying dyads.
+H16	measurement.rt	threshold	Age in months. Use the 312-month cutoff and observed enrollment.
+H17	indicators.rt	descriptions	Counterexample to exclusivity based on the abstract only.
+H18	indicators.rt	rest_choice	Person. Separate resting alone from preferring to do so.
+H19	households.rt	interval	Reported interval. Shift endpoints in thousandths by 1,000.
+H20	indicators.rt	period	Person-month. Compare timing on both sides of bereavement. Hold the event month.
+H21	indicators.rt	residence	Household. Cross partner presence with other residents.
+H22	indicators.rt	generations	Household. Use the youngest and oldest ages and the middle generation.
+H23	main.rt	rest_item	One item in the 19-item scale. Use printed choices 1 to 5.
+H24	main.rt	rest_sum	One person with 19 complete responses. Four aligned sums yield the numerator over 19.
+H25	main.rt	span,lesser,greater	Five nonnegative estimates in units of 0.0001. Include zeros and the quartic fit.
+H26	main.rt	orientation	One outcome. Interpret the direction of a reported change for that outcome.
+H27	indicators.rt	provider	One provider. Household and family boundaries can differ.
+H28	main.rt	contact_class	One contact. Use kinship to select the relevant eligibility flag.
+H29	main.rt,measurement.rt	adequate,class_of_rest	Two binary flags and two items. The adapter distinguishes missing code 0 from invalid input.
+H30	measurement.rt	outside	Five-slot roster. Subtract only named coresidents.
+H31	households.rt	a02	Web survey. Use the risk digit for items 1 and 3, holding item 2 constant.
+H33	indicators.rt	overlap	Main companion and three dimensions. Report both bounds.
+H34	households.rt	living	Household. Require observed flags for partner, own child and others.

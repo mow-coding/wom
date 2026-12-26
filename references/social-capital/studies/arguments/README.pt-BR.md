@@ -328,4 +328,6 @@ Essas verificações não detectam uma nota cujo sentido tenha sido invertido. O
 | 07 | Três revisões independentes | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
 | 07 | Mudanças após a revisão | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-O mesmo Claude revisou a versão anterior e implementou esta. O Codex revisou a versão 07 três vezes. A primeira revisão abrangeu os 120 itens e as demais, questões específicas. As mudanças posteriores à terceira passaram apenas por verificações internas.
+O mesmo Claude revisou a versão anterior e implementou esta. O Codex revisou a versão 07 três vezes. A primeira revisão abrangeu os 120 itens e as demais, questões específicas.
+
+Após a terceira revisão, o Opus fez correções e acrescentou a implementação de R08 em Rattle. Na versão publicada `03535d7`, a sessão principal do Codex e uma sessão de apoio verificaram alguns cálculos, parte da documentação e o código de R08 compatível com Rust. Não recompilaram o Rattle nem refizeram a conferência integral das fontes. [Contribuições por versão](../../../../RESEARCH.md#pt-br-07)

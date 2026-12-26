@@ -74,3 +74,5 @@ Para liderança, `true` indica concordância com o resumo em direção e sinal, 
 [Python](check.py) compara a estrutura e os valores dos quatro resultados com a saída de [JavaScript](claims.mjs). A tolerância absoluta para decimais é de 10⁻¹². Um valor desconhecido é diferente de 0. Os quatro coincidiram. A comparação começa com os sinais atribuídos ao ler as fontes. Os modelos não foram reestimados com os dados originais.
 
 [OpenAI Codex · `gpt-6.3-astra` · `ultra` · Escopo da revisão e participação da IA](../../../../RESEARCH.md#pt-br)
+
+[Etapas de revisão do conjunto da versão 05](../../../../RESEARCH.md#pt-br-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (conferência inicial), `medium` (interrupção e registro do andamento) · `claude-opus-5-6` · `high` (conferência complementar e parecer final)

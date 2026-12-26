@@ -1,0 +1,64 @@
+// SPDX-License-Identifier: Apache-2.0
+//! H02 (C16). Can two declines involve exactly k of the same people?
+#![dialect(Rust)]
+
+// n distinct people linked across two waves with BOTH measures observed.
+// a and b count decreases in contact frequency and loneliness, respectively.
+// The caller must establish a shared cohort and comparable measurements.
+// A regression coefficient or a change in a group mean is not a count.
+pub fn possible(paired: bool, n: u32, a: u32, b: u32, k: u32) -> Option<bool> {
+    if !paired || n == 0 || a > n || b > n {
+        return None;
+    }
+    if k > a || k > b {
+        return Some(false);
+    }
+    // The a-k people with only a contact decline must fit outside the b.
+    // Both subtractions are safe. Avoid forming a+b, which might overflow.
+    Some(a - k <= n - b)
+}
+
+// 0: input insufficient/inconsistent. 1: impossible. 2: possible.
+fn code(paired: bool, n: u32, a: u32, b: u32, k: u32) -> u8 {
+    match possible(paired, n, a, b, k) {
+        None => 0,
+        Some(false) => 1,
+        Some(true) => 2,
+    }
+}
+
+fn main() -> u8 {
+    // Identical margins admit disjoint, partly shared and identical pairs.
+    if code(true, 4, 2, 2, 0) != 2 { return 1; }
+    if code(true, 4, 2, 2, 1) != 2 { return 2; }
+    if code(true, 4, 2, 2, 2) != 2 { return 3; }
+    if code(true, 4, 2, 2, 3) != 1 { return 4; }
+    if code(false, 4, 2, 2, 2) != 0 { return 5; }
+    if code(true, 0, 0, 0, 0) != 0 { return 6; }
+    if code(true, 4, 5, 0, 0) != 0 { return 7; }
+    if code(true, 4, 0, 5, 0) != 0 { return 8; }
+    if code(true, 5, 4, 3, 1) != 1 { return 9; }
+    if code(true, 5, 4, 3, 2) != 2 { return 10; }
+    if code(true, 4294967295, 4294967295, 4294967295, 4294967295) != 2 { return 11; }
+    if code(true, 4294967295, 4294967295, 4294967295, 4294967294) != 1 { return 12; }
+    if code(true, 4294967295, 4294967295, 1, 0) != 1 { return 13; }
+    if code(true, 4294967295, 4294967295, 1, 1) != 2 { return 14; }
+
+    // Independently check the sum and the smaller margin on small counts.
+    let mut i: u32 = 0;
+    while i < 2401 {
+        let (n, a, b, k) = (i / 343, i / 49 % 7, i / 7 % 7, i % 7);
+        let upper = if a < b { a } else { b };
+        let expected = if n == 0 || a > n || b > n {
+            0
+        } else if a + b > n + k || k > upper {
+            1
+        } else {
+            2
+        };
+        if code(true, n, a, b, k) != expected { return 15; }
+        if code(false, n, a, b, k) != 0 { return 16; }
+        i += 1;
+    }
+    0
+}

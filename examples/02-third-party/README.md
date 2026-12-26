@@ -55,3 +55,5 @@ python examples/02-third-party/check.py
 **다음 실증 질문**은 같은 위치의 사람들 가운데 누가 조정을 부탁받았고, 누가 실제로 시도했으며, 누구에게 결정권이 있었는지입니다. 세 가지를 각각 관찰해야 합니다.
 
 [문헌·판본 대조와 AI 기여 기록](SOURCES.md#ko) · [wom 첫 화면](../../README.md)
+
+[구현과 검토](../../RESEARCH.md#ko-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · 주 세션과 보조 세션 5개
