@@ -1,8 +1,10 @@
-# wom
+# wom-research
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-wom（読み方は「オーム」）は、社会科学の文献に示された主張を前提条件や観察単位ごとに整理し、複数のプログラミング言語で同じ規則を実装して比較する公開研究プロジェクトです。現在は事例と検証方法を研究しており、独自言語の文法は未定です。
+wom-researchは、社会科学の文献に示された主張を前提条件や観察単位ごとに整理し、複数のプログラミング言語で同じ規則を実装して比較する公開研究リポジトリである。
+
+[wom](https://github.com/MOW-Basoon/wom) · 言語設計  |  [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al) · 引用関係と意味的類似度
 
 ## 研究資料
 
@@ -35,6 +37,7 @@ python -B references/social-capital/studies/claims/check.py
 - [02–08](RESEARCH.md#ja-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 - [05](RESEARCH.md#ja-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (中断・引き継ぎのみ)
 - [05–08](RESEARCH.md#ja-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [リポジトリの移行](RESEARCH.md#ja-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 研究上の主張を引用する際は、原著と訂正の有無を確認してください。コードの引用にはコミットと事例IDを明記してください。
 

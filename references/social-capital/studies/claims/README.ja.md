@@ -39,7 +39,7 @@ python -B references/social-capital/studies/claims/check.py
 
 主要28文献のうち、最初の照合を Fable が7件、Opus が12件担当した。Opus は先の7件の指摘を再確認し、追加11事例のうち3件も照合した。 [版ごとの担当記録](../../../../RESEARCH.md#ja-05)
 
-[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/mow-coding/wom/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
+[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/MOW-Basoon/wom-research/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
 
 | 05 | A | B | C | D | E | F |
 |---|---:|---:|---:|---:|---:|---:|

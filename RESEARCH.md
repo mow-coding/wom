@@ -1,4 +1,4 @@
-# wom · 연구 기록 / Research log · 2026-12-26
+# wom-research · 연구 기록 / Research log · 2026-12-26
 
 [한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
@@ -56,7 +56,7 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra` · 주 세션과 보조 세션 5개.
 
 05판 공개 후 Anthropic Claude Code가 원문과 구현을 대조했다. `claude-fable-5-2`는 `max`로 초기 검토를 맡았고 `medium`은 작업 중단과 진행 상황 정리에만 썼다. `claude-opus-5-6`는 `high`로 추가 대조와 반례 검사를 거쳐 최종 판정을 내렸다.
 
-Fable 보조 에이전트 45개 중 일부가 원문 17편의 판독 기록을 남겼다. 핵심 28편 중 해설·코드를 원문이나 다른 판본과 대조한 19편의 최초 대조 담당은 Fable 7편, Opus 12편이다. Opus는 추가 사례 11건 가운데 3건도 대조했다. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/mow-coding/wom/commit/770b0fd)
+Fable 보조 에이전트 45개 중 일부가 원문 17편의 판독 기록을 남겼다. 핵심 28편 중 해설·코드를 원문이나 다른 판본과 대조한 19편의 최초 대조 담당은 Fable 7편, Opus 12편이다. Opus는 추가 사례 11건 가운데 3건도 대조했다. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
 
 <a name="ko-06"></a>
 
@@ -98,7 +98,15 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 마지막 검토 뒤 Codex가 H20 저자 보고와 인쇄식으로 계산한 결과를 분리하고, 입력 사례 7개와 H29의 결측 처리 차이를 보완했다. 33개 규칙을 여덟 언어에서 각각 1,171건씩 검사했다. Rattle 실행 기록을 대조하고 Rust 호환 부분과 Lean 증명을 다시 실행했다. 수정본과 번역은 자체 검사만 마쳤다. 사람의 학술 검토와 번역 감수는 아직 없다.
 
-[← wom](README.md)
+<a name="ko-transfer"></a>
+
+### 저장소 이전 · 2026-12-26
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+연구자의 결정에 따라 기존 연구 자료와 이력을 보존하고 언어 설계와 인용 연결망 연구를 각각 별도 저장소에 두었다. 주 세션이 이전, 인용 정보 및 다섯 언어의 안내와 링크 수정을 담당했다. 기존 연구의 계산과 검토 범위는 그대로다. 이전 작업은 자체 검사했다.
+
+[← wom-research](README.md)
 
 <a name="en"></a>
 
@@ -154,7 +162,7 @@ The researcher defined the topic and scope. The lead OpenAI Codex session and th
 
 After revision 05 was published, Anthropic Claude Code checked the implementation against the sources. `claude-fable-5-2` used `max` for the initial review and `medium` only to stop work and record progress. `claude-opus-5-6` used `high` for further comparisons, counterexamples and the final assessment.
 
-Only some of the 45 supporting agents launched under Fable returned results. Their notes covered 17 works. Of the 28 core works, 19 were checked against the original text or another edition. Fable made the first comparison for 7 and Opus for 12. Opus also checked 3 of the 11 additional cases. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/mow-coding/wom/commit/770b0fd)
+Only some of the 45 supporting agents launched under Fable returned results. Their notes covered 17 works. Of the 28 core works, 19 were checked against the original text or another edition. Fable made the first comparison for 7 and Opus for 12. Opus also checked 3 of the 11 additional cases. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
 
 <a name="en-06"></a>
 
@@ -196,7 +204,15 @@ One reviewer conducted three rounds without supporting sessions. Follow-up revie
 
 After the last review, Codex separated the tests reported in H20 from calculations using the printed formula, added seven input cases and documented different treatments of missing values in H29. Each of the eight languages was tested on 1,171 cases across 33 rules. Stored Rattle runs were checked and the Rust-compatible subset and Lean proofs rerun. The revisions and translations received internal checks only. No human scholarly or translation review is on record.
 
-[← wom](README.en.md)
+<a name="en-transfer"></a>
+
+### Repository transfer · 2026-12-26
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+The researcher chose to retain the research archive and its history here, with language design and citation network research in separate repositories. The lead session transferred this repository and revised citation metadata, navigation and links in five languages. Calculations and prior review scopes are unchanged. Transfer checks were internal.
+
+[← wom-research](README.en.md)
 
 <a name="ja"></a>
 
@@ -252,7 +268,7 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra` · 主セッションと補助セッ�
 
 05版の初回公開後、Anthropic Claude Code が原文と実装を照合した。`claude-fable-5-2` は `max` で初期検証を担当し、`medium` は作業の中断と進捗の記録にのみ用いた。`claude-opus-5-6` は `high` で追加の照合と反例の検討を行い、最終判断を報告書にまとめた。
 
-Fable で起動した45の補助エージェントのうち、結果を返したのは一部で、17件の文献について読解記録が残った。主要28文献のうち、解説・コードを原文または別の版と照合した19文献について、最初の照合を Fable が7件、Opus が12件担当した。追加11事例のうち3件も Opus が照合した。 [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/mow-coding/wom/commit/770b0fd)
+Fable で起動した45の補助エージェントのうち、結果を返したのは一部で、17件の文献について読解記録が残った。主要28文献のうち、解説・コードを原文または別の版と照合した19文献について、最初の照合を Fable が7件、Opus が12件担当した。追加11事例のうち3件も Opus が照合した。 [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
 
 <a name="ja-06"></a>
 
@@ -294,7 +310,15 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 最終検証後、CodexはH20で著者が報告した検定結果と掲載式による計算を区別し、入力例を7件追加して、H29での欠測の扱いの違いを明記した。33の規則について8言語で各1,171件を検証した。Rattleの実行記録を照合し、Rust互換部分とLeanの証明を再実行した。修正と翻訳は内部で確認した。人による学術的な査読と翻訳監修はまだ行われていない。
 
-[← wom](README.ja.md)
+<a name="ja-transfer"></a>
+
+### リポジトリの移行 · 2026-12-26
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+研究者の決定により既存の研究資料と履歴をここに保持し、言語設計と引用ネットワーク研究をそれぞれ別のリポジトリに分けた。主セッションが移行、引用情報と5言語の案内およびリンクの更新を担当した。計算内容と既存の検証範囲に変更はない。移行は内部で点検した。
+
+[← wom-research](README.ja.md)
 
 <a name="es"></a>
 
@@ -350,7 +374,7 @@ La persona responsable de la investigación definió el tema y delimitó el alca
 
 Tras la publicación de la versión 05, Anthropic Claude Code cotejó la implementación con las fuentes. `claude-fable-5-2` utilizó `max` para la revisión inicial y `medium` solo para interrumpir el trabajo y documentar su estado. `claude-opus-5-6` utilizó `high` para ampliar el cotejo, examinar contraejemplos y emitir el dictamen final.
 
-De los 45 agentes auxiliares de Fable, solo algunos entregaron resultados. Sus notas de lectura abarcaron 17 obras. En 19 de las 28 obras principales se cotejaron las explicaciones y el código con el texto original u otra edición. Fable realizó el primer cotejo de 7 y Opus el de 12. Opus también cotejó 3 de los 11 casos adicionales. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/mow-coding/wom/commit/770b0fd)
+De los 45 agentes auxiliares de Fable, solo algunos entregaron resultados. Sus notas de lectura abarcaron 17 obras. En 19 de las 28 obras principales se cotejaron las explicaciones y el código con el texto original u otra edición. Fable realizó el primer cotejo de 7 y Opus el de 12. Opus también cotejó 3 de los 11 casos adicionales. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
 
 <a name="es-06"></a>
 
@@ -392,7 +416,15 @@ La revisión independiente se realizó en tres rondas sin sesiones auxiliares. E
 
 Tras la última revisión, Codex distinguió las pruebas descritas por los autores de H20 de los cálculos con la fórmula impresa, añadió siete casos y documentó las diferencias en el tratamiento de los datos faltantes en H29. Se probaron 33 reglas con 1.171 casos en cada uno de los ocho lenguajes. Se cotejaron las ejecuciones guardadas de Rattle y se volvieron a ejecutar el subconjunto compatible con Rust y las demostraciones de Lean. Las correcciones y traducciones solo pasaron comprobaciones internas. No consta una revisión académica ni lingüística por especialistas humanos.
 
-[← wom](README.es.md)
+<a name="es-transfer"></a>
+
+### Traslado del repositorio · 2026-12-26
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+Por decisión de la persona responsable de la investigación, se conservaron aquí el archivo y su historial. El diseño del lenguaje y la investigación sobre redes de citación tienen repositorios propios. La sesión principal trasladó el repositorio y actualizó los metadatos de citación, la navegación y los enlaces en cinco idiomas. Se mantienen los cálculos y el alcance de las revisiones anteriores. La comprobación del traslado fue interna.
+
+[← wom-research](README.es.md)
 
 <a name="pt-br"></a>
 
@@ -448,7 +480,7 @@ A pessoa responsável pela pesquisa definiu o tema e delimitou o escopo do estud
 
 Após a publicação da versão 05, o Anthropic Claude Code comparou a implementação com as fontes. O modelo `claude-fable-5-2` usou `max` na revisão inicial e `medium` apenas para interromper o trabalho e registrar o andamento da revisão. O modelo `claude-opus-5-6` usou `high` para ampliar a comparação, examinar contraexemplos e emitir o parecer final.
 
-Dos 45 agentes auxiliares do Fable, apenas alguns entregaram resultados. Seus registros de leitura abrangeram 17 obras. Em 19 das 28 obras principais, as explicações e o código foram comparados com o texto original ou outra edição. O Fable fez a primeira comparação em 7 obras e o Opus, em 12. O Opus também conferiu 3 dos 11 casos adicionais. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/mow-coding/wom/commit/770b0fd)
+Dos 45 agentes auxiliares do Fable, apenas alguns entregaram resultados. Seus registros de leitura abrangeram 17 obras. Em 19 das 28 obras principais, as explicações e o código foram comparados com o texto original ou outra edição. O Fable fez a primeira comparação em 7 obras e o Opus, em 12. O Opus também conferiu 3 dos 11 casos adicionais. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
 
 <a name="pt-br-06"></a>
 
@@ -490,7 +522,15 @@ A revisão independente ocorreu em três rodadas, sem sessões auxiliares. Nas r
 
 Após a última revisão, o Codex separou os testes relatados pelos autores de H20 dos cálculos com a fórmula impressa, acrescentou sete casos e documentou as diferenças no tratamento dos dados ausentes em H29. Foram testadas 33 regras com 1.171 casos em cada uma das oito linguagens. Conferiram-se as execuções salvas de Rattle e executaram-se novamente o subconjunto compatível com Rust e as provas em Lean. As correções e traduções passaram apenas por verificações internas. Não há registro de revisão acadêmica ou linguística por especialistas humanos.
 
-[← wom](README.pt-BR.md)
+<a name="pt-br-transfer"></a>
+
+### Transferência do repositório · 2026-12-26
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+Por decisão da pessoa responsável pela pesquisa, o acervo e seu histórico foram preservados aqui. O projeto da linguagem e a pesquisa sobre redes de citação têm repositórios próprios. A sessão principal transferiu o repositório e atualizou os metadados de citação, a navegação e os links em cinco idiomas. Os cálculos e o escopo das revisões anteriores permanecem inalterados. A transferência passou por verificação interna.
+
+[← wom-research](README.pt-BR.md)
 
 ---
 

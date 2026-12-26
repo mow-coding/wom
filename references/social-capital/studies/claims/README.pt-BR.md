@@ -39,7 +39,7 @@ Após a publicação da versão 05, o Anthropic Claude Code comparou a implement
 
 Das 28 obras principais, o Fable fez a primeira comparação em 7 e o Opus, em 12. O Opus conferiu os resultados das 7 obras anteriores e comparou também 3 dos 11 casos adicionais. [Contribuições por versão](../../../../RESEARCH.md#pt-br-05)
 
-[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/mow-coding/wom/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
+[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/MOW-Basoon/wom-research/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
 
 | 05 | A | B | C | D | E | F |
 |---|---:|---:|---:|---:|---:|---:|

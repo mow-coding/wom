@@ -39,7 +39,7 @@ python -B references/social-capital/studies/claims/check.py
 
 핵심 28편 중 최초 대조를 맡은 편수는 Fable 7편, Opus 12편이다. Opus는 앞선 7편의 지적을 재확인하고 추가 사례 11건 중 3건도 대조했다. [판본별 기여 기록](../../../../RESEARCH.md#ko-05)
 
-[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/mow-coding/wom/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
+[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/MOW-Basoon/wom-research/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
 
 | 05 | A | B | C | D | E | F |
 |---|---:|---:|---:|---:|---:|---:|

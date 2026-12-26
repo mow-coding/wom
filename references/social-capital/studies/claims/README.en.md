@@ -39,7 +39,7 @@ After revision 05 was published, Anthropic Claude Code checked the implementatio
 
 Of the 28 core works, Fable made the first comparison for 7 and Opus for 12. Opus checked the earlier findings for those 7 works and also compared 3 of the 11 additional cases. [Contributions by revision](../../../../RESEARCH.md#en-05)
 
-[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/mow-coding/wom/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
+[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/MOW-Basoon/wom-research/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
 
 | 05 | A | B | C | D | E | F |
 |---|---:|---:|---:|---:|---:|---:|

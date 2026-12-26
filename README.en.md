@@ -1,8 +1,10 @@
-# wom
+# wom-research
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-wom is an open research project that compares how programming languages express claims in the social sciences. Each example specifies its assumptions and units of observation. We are investigating cases and verification methods. The syntax of a future language remains open.
+wom-research compares how programming languages express claims in the social sciences. Each example specifies its assumptions and units of observation.
+
+[wom](https://github.com/MOW-Basoon/wom) · language design  |  [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al) · citation networks and semantic similarity
 
 ## Research materials
 
@@ -35,6 +37,7 @@ Implementation and review responsibilities changed across revisions.
 - [02–08](RESEARCH.md#en-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 - [05](RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (handoff only)
 - [05–08](RESEARCH.md#en-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Repository transfer](RESEARCH.md#en-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 For substantive claims, consult the original work and any corrections. For code, cite the commit and case ID.
 

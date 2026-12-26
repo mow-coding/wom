@@ -1,8 +1,10 @@
-# wom
+# wom-research
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-wom é um projeto aberto de pesquisa que compara como diferentes linguagens de programação representam argumentos das ciências sociais. Cada caso explicita os pressupostos e as unidades de observação. O trabalho atual se concentra nos casos e nos métodos de verificação. A sintaxe de uma futura linguagem permanece em aberto.
+wom-research é um repositório aberto que compara como diferentes linguagens de programação expressam afirmações das ciências sociais. Cada exemplo explicita os pressupostos e as unidades de observação.
+
+[wom](https://github.com/MOW-Basoon/wom) · projeto da linguagem  |  [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al) · redes de citação e similaridade semântica
 
 ## Materiais de pesquisa
 
@@ -35,6 +37,7 @@ A distribuição das tarefas de implementação e revisão variou conforme a ver
 - [02–08](RESEARCH.md#pt-br-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 - [05](RESEARCH.md#pt-br-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (apenas encerramento e transição)
 - [05–08](RESEARCH.md#pt-br-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Transferência do repositório](RESEARCH.md#pt-br-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 Ao citar resultados, consulte o trabalho original e as eventuais correções. Para citar o código, informe o identificador do commit e o do caso.
 

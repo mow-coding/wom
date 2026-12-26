@@ -1,8 +1,10 @@
-# wom
+# wom-research
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-사회과학 문헌의 주장을 가정과 관찰 단위별로 나누고, 같은 연구 규칙을 여러 프로그래밍 언어로 구현해 비교하는 공개 연구 프로젝트입니다. wom(옴)은 현재 사례와 검증 방법을 연구하고 있습니다. 독립 언어의 문법은 아직 확정하지 않았습니다.
+wom-research는 사회과학 문헌의 주장을 가정과 관찰 단위별로 나누고, 같은 연구 규칙을 여러 프로그래밍 언어로 구현해 비교하는 공개 연구 저장소다.
+
+[wom](https://github.com/MOW-Basoon/wom) · 언어 설계  |  [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al) · 인용 관계와 의미 유사도
 
 ## 연구 자료
 
@@ -35,6 +37,7 @@ python -B references/social-capital/studies/claims/check.py
 - [02–08](RESEARCH.md#ko-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 - [05](RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (중단·정리만)
 - [05–08](RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [저장소 이전](RESEARCH.md#ko-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 문헌을 인용할 때는 원저작과 정정을 함께 확인하세요. 코드를 인용할 때는 사용한 커밋과 사례 ID를 명시합니다.
 

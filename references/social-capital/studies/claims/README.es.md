@@ -39,7 +39,7 @@ Tras la publicación de la versión 05, Anthropic Claude Code cotejó la impleme
 
 De las 28 obras principales, Fable realizó el primer cotejo de 7 y Opus el de 12. Opus verificó los hallazgos de esas 7 obras y cotejó también 3 de los 11 casos adicionales. [Contribuciones por versión](../../../../RESEARCH.md#es-05)
 
-[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/mow-coding/wom/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
+[05 · TSV](../review-05.tsv) · [05 · c83327f](https://github.com/MOW-Basoon/wom-research/tree/c83327f9821a6bbaa1b7ba86896f985e209d8e30)
 
 | 05 | A | B | C | D | E | F |
 |---|---:|---:|---:|---:|---:|---:|
